@@ -66,7 +66,7 @@ class Target:
 class BazelBuilder:
     """Helper class for building with Bazel"""
 
-    def __init__(self, target_list, skip_list, out_dir, cache_dir, dry_run, gki_headers, module, project, variant, chipname, user_opts, kernel_only=False)):
+    def __init__(self, target_list, skip_list, out_dir, cache_dir, dry_run, gki_headers, module, project, variant, chipname, user_opts, kernel_only=False):
         BazelBuilder.targets_done = []
         self.workspace = os.path.realpath(
             os.path.join(os.path.dirname(os.path.realpath(__file__)), "..")
