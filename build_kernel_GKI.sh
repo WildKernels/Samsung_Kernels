@@ -1,16 +1,17 @@
 #!/bin/bash
 
 #1. target config
-BUILD_TARGET=$1
+BUILD_TARGET=a36xq_eur_open
 export MODEL=$(echo $BUILD_TARGET | cut -d'_' -f1)
 export PROJECT_NAME=${MODEL}
 export REGION=$(echo $BUILD_TARGET | cut -d'_' -f2)
 export CARRIER=$(echo $BUILD_TARGET | cut -d'_' -f3)
-export TARGET_BUILD_VARIANT=$2
+export TARGET_BUILD_VARIANT=user
+export BUILD_NUMBER=A366BXXU2AYE3
 		
 		
 #2. sm8650 common config
-CHIPSET_NAME=$3
+CHIPSET_NAME=parrot
 
 export ANDROID_BUILD_TOP=$(pwd)
 export TARGET_PRODUCT=perf
@@ -24,6 +25,10 @@ export KBUILD_EXTRA_SYMBOLS=${ANDROID_BUILD_TOP}/out/vendor/qcom/opensource/mmrm
 
 # for Audio(techpack) driver build
 export MODNAME=audio_dlkm
+
+# Set KERNEL_ONLY=1 to build only the kernel Image (no modules, dtbo, boot.img, etc.)
+# This significantly speeds up builds when you only need the kernel image
+export KERNEL_ONLY=1
 
 export KBUILD_EXT_MODULES="\
 	../vendor/qcom/opensource/mmrm-driver \
