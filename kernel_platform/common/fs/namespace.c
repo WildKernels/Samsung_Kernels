@@ -15,6 +15,9 @@
 #include <linux/user_namespace.h>
 #include <linux/namei.h>
 #include <linux/security.h>
+#ifdef CONFIG_PROC_STLOG
+#include <linux/fslog.h>
+#endif
 #include <linux/cred.h>
 #include <linux/idr.h>
 #include <linux/init.h>		/* init_rootfs */
@@ -36,12 +39,7 @@
 #include "pnode.h"
 #include "internal.h"
 #include <trace/hooks/blk.h>
-
 #include <trace/hooks/fs.h>
-
-#ifdef CONFIG_PROC_STLOG
-#include <linux/fslog.h>
-#endif
 
 /* Maximum number of mounts in a mount namespace */
 static unsigned int sysctl_mount_max __read_mostly = 100000;
