@@ -7,6 +7,7 @@ export PROJECT_NAME=${MODEL}
 export REGION=$(echo $BUILD_TARGET | cut -d'_' -f2)
 export CARRIER=$(echo $BUILD_TARGET | cut -d'_' -f3)
 export TARGET_BUILD_VARIANT=user
+export BUILD_NUMBER=S938BXXUCDZIF
 		
 		
 #2. Chipset common config
@@ -26,6 +27,10 @@ mkdir -p "${ANDROID_PRODUCT_OUT}"
 export KBUILD_EXTRA_SYMBOLS="${ANDROID_BUILD_TOP}/out/vendor/qcom/opensource/mmrm-driver/Module.symvers                                                                         ${ANDROID_BUILD_TOP}/out/vendor/qcom/opensource/mm-drivers/hw_fence/Module.symvers                                                                         ${ANDROID_BUILD_TOP}/out/vendor/qcom/opensource/mm-drivers/sync_fence/Module.symvers                                                                         ${ANDROID_BUILD_TOP}/out/vendor/qcom/opensource/mm-drivers/msm_ext_display/Module.symvers                                                                         ${ANDROID_BUILD_TOP}/out/vendor/qcom/opensource/securemsm-kernel/Module.symvers                                                                         "
 # for Audio(techpack) driver build
 export MODNAME=audio_dlkm
+
+# Set KERNEL_ONLY=1 to build only the kernel Image (no modules, dtbo, boot.img, etc.)
+# This significantly speeds up builds when you only need the kernel image
+export KERNEL_ONLY=1
 
 export KBUILD_EXT_MODULES="../vendor/qcom/opensource/mm-drivers/msm_ext_display                           ../vendor/qcom/opensource/mm-drivers/sync_fence                           ../vendor/qcom/opensource/mm-drivers/hw_fence                           ../vendor/qcom/opensource/mmrm-driver                           ../vendor/qcom/opensource/securemsm-kernel                           ../vendor/qcom/opensource/display-drivers/msm                           ../vendor/qcom/opensource/audio-kernel                           ../vendor/qcom/opensource/camera-kernel                           "
 
