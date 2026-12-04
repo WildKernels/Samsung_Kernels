@@ -20,6 +20,9 @@
 #include <linux/kernel.h>
 #include <linux/slab.h>
 #include <linux/fs.h>
+#ifdef CONFIG_SECURITY_DEFEX
+#include <linux/defex.h>
+#endif
 #include <linux/filelock.h>
 #include <linux/namei.h>
 #include <linux/pagemap.h>
@@ -41,10 +44,6 @@
 #include <linux/bitops.h>
 #include <linux/init_task.h>
 #include <linux/uaccess.h>
-
-#ifdef CONFIG_SECURITY_DEFEX
-#include <linux/defex.h>
-#endif
 
 #include "internal.h"
 #include "mount.h"
@@ -538,7 +537,7 @@ int inode_permission(struct mnt_idmap *idmap,
 	if (retval)
 		return retval;
 
-	return security_inode_permission(inode, mask);
+	return inode_permission(inode, mask);
 }
 EXPORT_SYMBOL(inode_permission);
 
@@ -1800,7 +1799,7 @@ static const char *pick_link(struct nameidata *nd, struct path *link,
 		touch_atime(&last->link);
 	}
 
-	error = security_inode_follow_link(link->dentry, inode,
+	error = inode_follow_link(link->dentry, inode,
 					   nd->flags & LOOKUP_RCU);
 	if (unlikely(error))
 		return ERR_PTR(error);
