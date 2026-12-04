@@ -277,7 +277,7 @@ unsigned char read_byte(void)
 //                       in the global ROM, CRC8 valid
 //            FALSE (0): OWReset did not have presence or CRC8 invalid
 //
-int OWReadROM(void)
+int OWReadROM(unsigned char Device_NO)
 {
    uchar buf[16];
    int i;

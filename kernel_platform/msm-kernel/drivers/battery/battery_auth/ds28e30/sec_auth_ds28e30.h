@@ -131,7 +131,6 @@ typedef struct sec_auth_ds28e30_platform_data {
 	unsigned int control_and_data_bit[2];
 	unsigned int rw_delay_ns[2];
 	struct pinctrl *p;
-	struct pinctrl_state *pin_init;
 	unsigned int base_phys_addr_and_size2[2];
 	unsigned int control_and_data_offset2[5];
 	unsigned int control_and_data_bit2[2];

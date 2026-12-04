@@ -89,10 +89,11 @@ void write_bit(unsigned char bit_value);
 unsigned char read_bit(void);
 unsigned char read_byte(void);
 //int OWBlock(unsigned char *tran_buf, int tran_len);
-int OWReadROM(void);
+int OWReadROM(unsigned char Device_NO);
 int OWSkipROM(void);
 void set_1wire_ow_gpio(struct sec_auth_ds28e30_platform_data *pdata);
 
 extern int Active_Device;
+extern struct mutex ds_cmd_lock;
 #endif
 

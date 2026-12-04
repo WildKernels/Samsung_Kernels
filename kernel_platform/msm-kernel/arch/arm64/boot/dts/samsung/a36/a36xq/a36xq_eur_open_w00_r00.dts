@@ -509,7 +509,7 @@
 					fuelgauge3,zadj_data = <0x02 0x00 0x01 0x02 0x00 0x01 0x02 0x00 0x01 0x02 0x00 0x01 0x02 0x00 0x01>;
 					fuelgauge2,zadj_data = <0x02 0x00 0x01 0x02 0x00 0x01 0x02 0x00 0x01 0x02 0x00 0x01 0x02 0x00 0x01>;
 					fuelgauge1,zadj_data = <0x00 0x02 0x00 0x00 0x02 0x00 0x00 0x02 0x00 0x00 0x02 0x00 0x00 0x02 0x00>;
-					fuelgauge0,zadj_data = <0x02 0x00 0x01 0x02 0x00 0x01 0x02 0x00 0x01 0x02 0x00 0x01 0x02 0x00 0x01>;
+					fuelgauge0,zadj_data = <0x03 0x02 0x00 0x03 0x02 0x00 0x03 0x02 0x00 0x03 0x02 0x00 0x03 0x02 0x00>;
 					phandle = <0x96>;
 				};
 
@@ -719,7 +719,7 @@
 					battery3,battery_data = <0x97 0x0b 0x28 0x0b 0xbf 0x0a 0x49 0x0a 0xcb 0x09 0x4f 0x09 0xd8 0x08 0x6b 0x08 0x08 0x08 0x97 0x07 0x23 0x07 0xe2 0x06 0xad 0x06 0x83 0x06 0x60 0x06 0x3b 0x06 0x07 0x06 0xcf 0x05 0x8e 0x05 0x74 0x05 0xac 0x02 0xe7 0x00 0x00 0x08 0x9a 0x07 0x34 0x07 0xce 0x06 0x68 0x06 0x02 0x06 0x9c 0x05 0x36 0x05 0xd0 0x04 0x6a 0x04 0x04 0x04 0x9e 0x03 0x38 0x03 0xd2 0x02 0x6c 0x02 0x06 0x02 0xa0 0x01 0x39 0x01 0xd4 0x00 0x6e 0x00 0x07 0x00 0xf5 0x0f 0x0d 0x0d 0x0d 0x0d 0x1a 0x1a 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1b 0x1b 0x1b 0x1b 0x1b 0x1c 0x9a 0xf8 0x51 0xb8 0x0b 0xf8 0x51 0xf9 0x51 0x2710 0x251e 0x232b 0x2139 0x1f47 0x1d55 0x1b63 0x1971 0x177e 0x158c 0x139a 0x11a8 0xfb6 0xdc3 0xbd1 0x9df 0x7ed 0x5fb 0x409 0x217 0x25 0xffffffcb 0xadc6 0xaba7 0xa9a7 0xa769 0xa502 0xa2a2 0xa060 0x9e49 0x9c66 0x9a3e 0x980a 0x96ca 0x95ca 0x94fc 0x9452 0x939a 0x929c 0x918b 0x9051 0x8fd1 0x823d 0x7996 0x13 0x97 0x0b 0x28 0x0b 0xbf 0x0a 0x49 0x0a 0xcb 0x09 0x4f 0x09 0xd8 0x08 0x6b 0x08 0x08 0x08 0x97 0x07 0x23 0x07 0xe2 0x06 0xad 0x06 0x83 0x06 0x60 0x06 0x3b 0x06 0x07 0x06 0xcf 0x05 0x8e 0x05 0x74 0x05 0xac 0x02 0xe7 0x00 0x1f 0x08 0xb7 0x07 0x50 0x07 0xe8 0x06 0x81 0x06 0x19 0x06 0xb2 0x05 0x4a 0x05 0xe2 0x04 0x7b 0x04 0x13 0x04 0xac 0x03 0x44 0x03 0xdd 0x02 0x75 0x02 0x0d 0x02 0xa6 0x01 0x3e 0x01 0xd7 0x00 0x6f 0x00 0x08 0x00 0xf5 0x0f 0x0d 0x0d 0x0d 0x0d 0x1a 0x1a 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1b 0x1b 0x1b 0x1b 0x1b 0x1c 0x9a 0x30 0x4d 0x82 0x0d 0x30 0x4d 0x31 0x4d 0x27a8 0x25ae 0x23b4 0x21ba 0x1fc1 0x1dc7 0x1bcd 0x19d3 0x17d9 0x15e0 0x13e6 0x11ec 0xff3 0xdf9 0xbff 0xa06 0x80c 0x612 0x418 0x21f 0x25 0xffffffcb 0xadc6 0xaba7 0xa9a7 0xa769 0xa502 0xa2a2 0xa060 0x9e49 0x9c66 0x9a3e 0x980a 0x96ca 0x95ca 0x94fc 0x9452 0x939a 0x929c 0x918b 0x9051 0x8fd1 0x823d 0x7996 0x13 0x97 0x0b 0x28 0x0b 0xbf 0x0a 0x49 0x0a 0xcb 0x09 0x4f 0x09 0xd8 0x08 0x6b 0x08 0x08 0x08 0x97 0x07 0x23 0x07 0xe2 0x06 0xad 0x06 0x83 0x06 0x60 0x06 0x3b 0x06 0x07 0x06 0xcf 0x05 0x8e 0x05 0x74 0x05 0xac 0x02 0xe7 0x00 0x48 0x08 0xde 0x07 0x74 0x07 0x0b 0x07 0xa1 0x06 0x38 0x06 0xce 0x05 0x65 0x05 0xfb 0x04 0x91 0x04 0x28 0x04 0xbe 0x03 0x55 0x03 0xeb 0x02 0x81 0x02 0x18 0x02 0xae 0x01 0x44 0x01 0xdb 0x00 0x71 0x00 0x08 0x00 0xf5 0x0f 0x0d 0x0d 0x0d 0x0d 0x1a 0x1a 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1b 0x1b 0x1b 0x1b 0x1b 0x1c 0x9a 0xb4 0x4b 0x3f 0x0d 0xb4 0x4b 0xb5 0x4b 0x286e 0x266b 0x2467 0x2263 0x2060 0x1e5c 0x1c59 0x1a55 0x1851 0x164e 0x144a 0x1246 0x1043 0xe3f 0xc3b 0xa38 0x834 0x630 0x42d 0x22a 0x26 0xffffffca 0xadc6 0xaba7 0xa9a7 0xa769 0xa502 0xa2a2 0xa060 0x9e49 0x9c66 0x9a3e 0x980a 0x96ca 0x95ca 0x94fc 0x9452 0x939a 0x929c 0x918b 0x9051 0x8fd1 0x823d 0x7996 0x13 0x97 0x0b 0x28 0x0b 0xbf 0x0a 0x49 0x0a 0xcb 0x09 0x4f 0x09 0xd8 0x08 0x6b 0x08 0x08 0x08 0x97 0x07 0x23 0x07 0xe2 0x06 0xad 0x06 0x83 0x06 0x60 0x06 0x3b 0x06 0x07 0x06 0xcf 0x05 0x8e 0x05 0x74 0x05 0xac 0x02 0xe7 0x00 0x72 0x08 0x06 0x08 0x9b 0x07 0x2f 0x07 0xc3 0x06 0x58 0x06 0xec 0x05 0x80 0x05 0x14 0x05 0xa9 0x04 0x3d 0x04 0xd1 0x03 0x66 0x03 0xfa 0x02 0x8e 0x02 0x22 0x02 0xb7 0x01 0x4b 0x01 0xdf 0x00 0x74 0x00 0x08 0x00 0xf5 0x0f 0x0d 0x0d 0x0d 0x0d 0x1a 0x1a 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1b 0x1b 0x1b 0x1b 0x1b 0x1c 0x9a 0x3c 0x4a 0xfd 0x0c 0x3c 0x4a 0x3d 0x4a 0x293d 0x272f 0x2521 0x2313 0x2106 0x1ef7 0x1cea 0x1adc 0x18cd 0x16c0 0x14b2 0x12a3 0x1096 0xe88 0xc7a 0xa6c 0x85e 0x650 0x442 0x235 0x27 0xffffffc9 0xadc6 0xaba7 0xa9a7 0xa769 0xa502 0xa2a2 0xa060 0x9e49 0x9c66 0x9a3e 0x980a 0x96ca 0x95ca 0x94fc 0x9452 0x939a 0x929c 0x918b 0x9051 0x8fd1 0x823d 0x7996 0x13 0x97 0x0b 0x28 0x0b 0xbf 0x0a 0x49 0x0a 0xcb 0x09 0x4f 0x09 0xd8 0x08 0x6b 0x08 0x08 0x08 0x97 0x07 0x23 0x07 0xe2 0x06 0xad 0x06 0x83 0x06 0x60 0x06 0x3b 0x06 0x07 0x06 0xcf 0x05 0x8e 0x05 0x74 0x05 0xac 0x02 0xe7 0x00 0xe3 0x08 0x71 0x08 0x00 0x08 0x8f 0x07 0x1d 0x07 0xac 0x06 0x3b 0x06 0xc9 0x05 0x58 0x05 0xe7 0x04 0x75 0x04 0x04 0x04 0x93 0x03 0x21 0x03 0xb0 0x02 0x3f 0x02 0xce 0x01 0x5c 0x01 0xeb 0x00 0x7a 0x00 0x08 0x00 0xf4 0x0f 0x0d 0x0d 0x0d 0x0d 0x0d 0x1a 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1b 0x1b 0x1b 0x1b 0x1b 0x1c 0x9a 0x90 0x46 0x59 0x0c 0x90 0x46 0x91 0x46 0x2b62 0x2939 0x270f 0x24e6 0x22bd 0x2094 0x1e6b 0x1c41 0x1a17 0x17ef 0x15c5 0x139b 0x1172 0xf49 0xd20 0xaf7 0x8ce 0x6a4 0x47b 0x252 0x29 0xffffffc6 0xadc6 0xaba7 0xa9a7 0xa769 0xa502 0xa2a2 0xa060 0x9e49 0x9c66 0x9a3e 0x980a 0x96ca 0x95ca 0x94fc 0x9452 0x939a 0x929c 0x918b 0x9051 0x8fd1 0x823d 0x7996 0x13>;
 					battery2,battery_data = <0x97 0x0b 0x28 0x0b 0xbf 0x0a 0x49 0x0a 0xcb 0x09 0x4f 0x09 0xd8 0x08 0x6b 0x08 0x08 0x08 0x97 0x07 0x23 0x07 0xe2 0x06 0xad 0x06 0x83 0x06 0x60 0x06 0x3b 0x06 0x07 0x06 0xcf 0x05 0x8e 0x05 0x74 0x05 0xac 0x02 0xe7 0x00 0x00 0x08 0x9a 0x07 0x34 0x07 0xce 0x06 0x68 0x06 0x02 0x06 0x9c 0x05 0x36 0x05 0xd0 0x04 0x6a 0x04 0x04 0x04 0x9e 0x03 0x38 0x03 0xd2 0x02 0x6c 0x02 0x06 0x02 0xa0 0x01 0x39 0x01 0xd4 0x00 0x6e 0x00 0x07 0x00 0xf5 0x0f 0x0d 0x0d 0x0d 0x0d 0x1a 0x1a 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1b 0x1b 0x1b 0x1b 0x1b 0x1c 0x9a 0xf8 0x51 0xb8 0x0b 0xf8 0x51 0xf9 0x51 0x2710 0x251e 0x232b 0x2139 0x1f47 0x1d55 0x1b63 0x1971 0x177e 0x158c 0x139a 0x11a8 0xfb6 0xdc3 0xbd1 0x9df 0x7ed 0x5fb 0x409 0x217 0x25 0xffffffcb 0xadc6 0xaba7 0xa9a7 0xa769 0xa502 0xa2a2 0xa060 0x9e49 0x9c66 0x9a3e 0x980a 0x96ca 0x95ca 0x94fc 0x9452 0x939a 0x929c 0x918b 0x9051 0x8fd1 0x823d 0x7996 0x13 0x97 0x0b 0x28 0x0b 0xbf 0x0a 0x49 0x0a 0xcb 0x09 0x4f 0x09 0xd8 0x08 0x6b 0x08 0x08 0x08 0x97 0x07 0x23 0x07 0xe2 0x06 0xad 0x06 0x83 0x06 0x60 0x06 0x3b 0x06 0x07 0x06 0xcf 0x05 0x8e 0x05 0x74 0x05 0xac 0x02 0xe7 0x00 0x1f 0x08 0xb7 0x07 0x50 0x07 0xe8 0x06 0x81 0x06 0x19 0x06 0xb2 0x05 0x4a 0x05 0xe2 0x04 0x7b 0x04 0x13 0x04 0xac 0x03 0x44 0x03 0xdd 0x02 0x75 0x02 0x0d 0x02 0xa6 0x01 0x3e 0x01 0xd7 0x00 0x6f 0x00 0x08 0x00 0xf5 0x0f 0x0d 0x0d 0x0d 0x0d 0x1a 0x1a 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1b 0x1b 0x1b 0x1b 0x1b 0x1c 0x9a 0x30 0x4d 0x82 0x0d 0x30 0x4d 0x31 0x4d 0x27a8 0x25ae 0x23b4 0x21ba 0x1fc1 0x1dc7 0x1bcd 0x19d3 0x17d9 0x15e0 0x13e6 0x11ec 0xff3 0xdf9 0xbff 0xa06 0x80c 0x612 0x418 0x21f 0x25 0xffffffcb 0xadc6 0xaba7 0xa9a7 0xa769 0xa502 0xa2a2 0xa060 0x9e49 0x9c66 0x9a3e 0x980a 0x96ca 0x95ca 0x94fc 0x9452 0x939a 0x929c 0x918b 0x9051 0x8fd1 0x823d 0x7996 0x13 0x97 0x0b 0x28 0x0b 0xbf 0x0a 0x49 0x0a 0xcb 0x09 0x4f 0x09 0xd8 0x08 0x6b 0x08 0x08 0x08 0x97 0x07 0x23 0x07 0xe2 0x06 0xad 0x06 0x83 0x06 0x60 0x06 0x3b 0x06 0x07 0x06 0xcf 0x05 0x8e 0x05 0x74 0x05 0xac 0x02 0xe7 0x00 0x48 0x08 0xde 0x07 0x74 0x07 0x0b 0x07 0xa1 0x06 0x38 0x06 0xce 0x05 0x65 0x05 0xfb 0x04 0x91 0x04 0x28 0x04 0xbe 0x03 0x55 0x03 0xeb 0x02 0x81 0x02 0x18 0x02 0xae 0x01 0x44 0x01 0xdb 0x00 0x71 0x00 0x08 0x00 0xf5 0x0f 0x0d 0x0d 0x0d 0x0d 0x1a 0x1a 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1b 0x1b 0x1b 0x1b 0x1b 0x1c 0x9a 0xb4 0x4b 0x3f 0x0d 0xb4 0x4b 0xb5 0x4b 0x286e 0x266b 0x2467 0x2263 0x2060 0x1e5c 0x1c59 0x1a55 0x1851 0x164e 0x144a 0x1246 0x1043 0xe3f 0xc3b 0xa38 0x834 0x630 0x42d 0x22a 0x26 0xffffffca 0xadc6 0xaba7 0xa9a7 0xa769 0xa502 0xa2a2 0xa060 0x9e49 0x9c66 0x9a3e 0x980a 0x96ca 0x95ca 0x94fc 0x9452 0x939a 0x929c 0x918b 0x9051 0x8fd1 0x823d 0x7996 0x13 0x97 0x0b 0x28 0x0b 0xbf 0x0a 0x49 0x0a 0xcb 0x09 0x4f 0x09 0xd8 0x08 0x6b 0x08 0x08 0x08 0x97 0x07 0x23 0x07 0xe2 0x06 0xad 0x06 0x83 0x06 0x60 0x06 0x3b 0x06 0x07 0x06 0xcf 0x05 0x8e 0x05 0x74 0x05 0xac 0x02 0xe7 0x00 0x72 0x08 0x06 0x08 0x9b 0x07 0x2f 0x07 0xc3 0x06 0x58 0x06 0xec 0x05 0x80 0x05 0x14 0x05 0xa9 0x04 0x3d 0x04 0xd1 0x03 0x66 0x03 0xfa 0x02 0x8e 0x02 0x22 0x02 0xb7 0x01 0x4b 0x01 0xdf 0x00 0x74 0x00 0x08 0x00 0xf5 0x0f 0x0d 0x0d 0x0d 0x0d 0x1a 0x1a 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1b 0x1b 0x1b 0x1b 0x1b 0x1c 0x9a 0x3c 0x4a 0xfd 0x0c 0x3c 0x4a 0x3d 0x4a 0x293d 0x272f 0x2521 0x2313 0x2106 0x1ef7 0x1cea 0x1adc 0x18cd 0x16c0 0x14b2 0x12a3 0x1096 0xe88 0xc7a 0xa6c 0x85e 0x650 0x442 0x235 0x27 0xffffffc9 0xadc6 0xaba7 0xa9a7 0xa769 0xa502 0xa2a2 0xa060 0x9e49 0x9c66 0x9a3e 0x980a 0x96ca 0x95ca 0x94fc 0x9452 0x939a 0x929c 0x918b 0x9051 0x8fd1 0x823d 0x7996 0x13 0x97 0x0b 0x28 0x0b 0xbf 0x0a 0x49 0x0a 0xcb 0x09 0x4f 0x09 0xd8 0x08 0x6b 0x08 0x08 0x08 0x97 0x07 0x23 0x07 0xe2 0x06 0xad 0x06 0x83 0x06 0x60 0x06 0x3b 0x06 0x07 0x06 0xcf 0x05 0x8e 0x05 0x74 0x05 0xac 0x02 0xe7 0x00 0xe3 0x08 0x71 0x08 0x00 0x08 0x8f 0x07 0x1d 0x07 0xac 0x06 0x3b 0x06 0xc9 0x05 0x58 0x05 0xe7 0x04 0x75 0x04 0x04 0x04 0x93 0x03 0x21 0x03 0xb0 0x02 0x3f 0x02 0xce 0x01 0x5c 0x01 0xeb 0x00 0x7a 0x00 0x08 0x00 0xf4 0x0f 0x0d 0x0d 0x0d 0x0d 0x0d 0x1a 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1b 0x1b 0x1b 0x1b 0x1b 0x1c 0x9a 0x90 0x46 0x59 0x0c 0x90 0x46 0x91 0x46 0x2b62 0x2939 0x270f 0x24e6 0x22bd 0x2094 0x1e6b 0x1c41 0x1a17 0x17ef 0x15c5 0x139b 0x1172 0xf49 0xd20 0xaf7 0x8ce 0x6a4 0x47b 0x252 0x29 0xffffffc6 0xadc6 0xaba7 0xa9a7 0xa769 0xa502 0xa2a2 0xa060 0x9e49 0x9c66 0x9a3e 0x980a 0x96ca 0x95ca 0x94fc 0x9452 0x939a 0x929c 0x918b 0x9051 0x8fd1 0x823d 0x7996 0x13>;
 					battery1,battery_data = <0x98 0x0b 0x21 0x0b 0xb9 0x0a 0x43 0x0a 0xc5 0x09 0x49 0x09 0xd2 0x08 0x65 0x08 0x03 0x08 0x9d 0x07 0x21 0x07 0xde 0x06 0xaa 0x06 0x81 0x06 0x5f 0x06 0x3b 0x06 0x0a 0x06 0xda 0x05 0x92 0x05 0x7d 0x05 0xa8 0x03 0x18 0x02 0x00 0x08 0x9a 0x07 0x34 0x07 0xce 0x06 0x69 0x06 0x03 0x06 0x9d 0x05 0x37 0x05 0xd1 0x04 0x6b 0x04 0x05 0x04 0xa0 0x03 0x3a 0x03 0xd4 0x02 0x6e 0x02 0x08 0x02 0xa2 0x01 0x3c 0x01 0xd6 0x00 0x70 0x00 0x0b 0x00 0xef 0x0f 0x0e 0x0e 0x0e 0x0d 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x1a 0x1a 0x1b 0x1c 0x5a 0x3f 0x51 0x37 0x0e 0x3f 0x51 0x3f 0x51 0x2710 0x251f 0x232d 0x213c 0x1f4b 0x1d59 0x1b68 0x1976 0x1785 0x1594 0x13a2 0x11b1 0xfbf 0xdce 0xbdc 0x9eb 0x7fa 0x608 0x417 0x225 0x34 0xffffffab 0xadcd 0xab89 0xa98a 0xa74b 0xa4e4 0xa285 0xa043 0x9e2e 0x9c4f 0x9a5f 0x97fd 0x96ba 0x95bc 0x94f0 0x944e 0x939d 0x92ae 0x91c1 0x9061 0x8ffb 0x870c 0x7f69 0x12 0x98 0x0b 0x21 0x0b 0xb9 0x0a 0x43 0x0a 0xc5 0x09 0x49 0x09 0xd2 0x08 0x65 0x08 0x03 0x08 0x9d 0x07 0x21 0x07 0xde 0x06 0xaa 0x06 0x81 0x06 0x5f 0x06 0x3b 0x06 0x0a 0x06 0xda 0x05 0x92 0x05 0x7d 0x05 0xa8 0x03 0x18 0x02 0x1c 0x08 0xb5 0x07 0x4d 0x07 0xe6 0x06 0x7f 0x06 0x18 0x06 0xb0 0x05 0x49 0x05 0xe2 0x04 0x7a 0x04 0x13 0x04 0xac 0x03 0x45 0x03 0xdd 0x02 0x76 0x02 0x0f 0x02 0xa8 0x01 0x40 0x01 0xd9 0x00 0x72 0x00 0x0b 0x00 0xee 0x0f 0x0e 0x0e 0x0e 0x0d 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x1a 0x1a 0x1b 0x1c 0x5a 0x26 0x50 0x06 0x0e 0x26 0x50 0x27 0x50 0x2798 0x25a0 0x23a8 0x21af 0x1fb7 0x1dbf 0x1bc7 0x19cf 0x17d7 0x15de 0x13e6 0x11ee 0xff6 0xdfd 0xc05 0xa0d 0x815 0x61d 0x425 0x22c 0x34 0xffffffaa 0xadcd 0xab89 0xa98a 0xa74b 0xa4e4 0xa285 0xa043 0x9e2e 0x9c4f 0x9a5f 0x97fd 0x96ba 0x95bc 0x94f0 0x944e 0x939d 0x92ae 0x91c1 0x9061 0x8ffb 0x870c 0x7f69 0x12 0x98 0x0b 0x21 0x0b 0xb9 0x0a 0x43 0x0a 0xc5 0x09 0x49 0x09 0xd2 0x08 0x65 0x08 0x03 0x08 0x9d 0x07 0x21 0x07 0xde 0x06 0xaa 0x06 0x81 0x06 0x5f 0x06 0x3b 0x06 0x0a 0x06 0xda 0x05 0x92 0x05 0x7d 0x05 0xa8 0x03 0x18 0x02 0x3e 0x08 0xd5 0x07 0x6c 0x07 0x03 0x07 0x9a 0x06 0x31 0x06 0xc8 0x05 0x5f 0x05 0xf6 0x04 0x8d 0x04 0x24 0x04 0xbb 0x03 0x53 0x03 0xea 0x02 0x81 0x02 0x18 0x02 0xaf 0x01 0x46 0x01 0xdd 0x00 0x74 0x00 0x0b 0x00 0xee 0x0f 0x0e 0x0e 0x0e 0x0d 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x1a 0x1a 0x1b 0x1c 0x5a 0xdb 0x4e 0xcc 0x0d 0xdb 0x4e 0xdb 0x4e 0x283f 0x263e 0x243e 0x223d 0x203d 0x1e3c 0x1c3c 0x1a3c 0x183b 0x163a 0x143a 0x1239 0x1039 0xe39 0xc38 0xa37 0x837 0x636 0x436 0x235 0x35 0xffffffa8 0xadcd 0xab89 0xa98a 0xa74b 0xa4e4 0xa285 0xa043 0x9e2e 0x9c4f 0x9a5f 0x97fd 0x96ba 0x95bc 0x94f0 0x944e 0x939d 0x92ae 0x91c1 0x9061 0x8ffb 0x870c 0x7f69 0x12 0x98 0x0b 0x21 0x0b 0xb9 0x0a 0x43 0x0a 0xc5 0x09 0x49 0x09 0xd2 0x08 0x65 0x08 0x03 0x08 0x9d 0x07 0x21 0x07 0xde 0x06 0xaa 0x06 0x81 0x06 0x5f 0x06 0x3b 0x06 0x0a 0x06 0xda 0x05 0x92 0x05 0x7d 0x05 0xa8 0x03 0x18 0x02 0x68 0x08 0xfd 0x07 0x92 0x07 0x27 0x07 0xbc 0x06 0x51 0x06 0xe6 0x05 0x7b 0x05 0x10 0x05 0xa5 0x04 0x3a 0x04 0xce 0x03 0x63 0x03 0xf8 0x02 0x8d 0x02 0x22 0x02 0xb7 0x01 0x4c 0x01 0xe1 0x00 0x76 0x00 0x0b 0x00 0xee 0x0f 0x0e 0x0e 0x0e 0x0d 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x1a 0x1a 0x1b 0x1c 0x5a 0x52 0x4d 0x87 0x0d 0x52 0x4d 0x52 0x4d 0x290c 0x2701 0x24f6 0x22ec 0x20e1 0x1ed6 0x1ccc 0x1ac1 0x18b6 0x16ac 0x14a1 0x1296 0x108b 0xe81 0xc76 0xa6b 0x861 0x656 0x44c 0x241 0x36 0xffffffa7 0xadcd 0xab89 0xa98a 0xa74b 0xa4e4 0xa285 0xa043 0x9e2e 0x9c4f 0x9a5f 0x97fd 0x96ba 0x95bc 0x94f0 0x944e 0x939d 0x92ae 0x91c1 0x9061 0x8ffb 0x870c 0x7f69 0x12 0x98 0x0b 0x21 0x0b 0xb9 0x0a 0x43 0x0a 0xc5 0x09 0x49 0x09 0xd2 0x08 0x65 0x08 0x03 0x08 0x9d 0x07 0x21 0x07 0xde 0x06 0xaa 0x06 0x81 0x06 0x5f 0x06 0x3b 0x06 0x0a 0x06 0xda 0x05 0x92 0x05 0x7d 0x05 0xa8 0x03 0x18 0x02 0xd4 0x08 0x63 0x08 0xf3 0x07 0x82 0x07 0x12 0x07 0xa2 0x06 0x31 0x06 0xc1 0x05 0x50 0x05 0xe0 0x04 0x6f 0x04 0xff 0x03 0x8f 0x03 0x1e 0x03 0xae 0x02 0x3e 0x02 0xcd 0x01 0x5d 0x01 0xec 0x00 0x7c 0x00 0x0c 0x00 0xed 0x0f 0x0e 0x0e 0x0e 0x0d 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x1a 0x1a 0x1b 0x1c 0x5a 0xa5 0x49 0xe2 0x0c 0xa5 0x49 0xa5 0x49 0x2b19 0x28f4 0x26cf 0x24aa 0x2285 0x2061 0x1e3c 0x1c17 0x19f2 0x17cd 0x15a8 0x1384 0x115f 0xf3a 0xd15 0xaf1 0x8cc 0x6a7 0x482 0x25d 0x39 0xffffffa2 0xadcd 0xab89 0xa98a 0xa74b 0xa4e4 0xa285 0xa043 0x9e2e 0x9c4f 0x9a5f 0x97fd 0x96ba 0x95bc 0x94f0 0x944e 0x939d 0x92ae 0x91c1 0x9061 0x8ffb 0x870c 0x7f69 0x12>;
-					battery0,battery_data = <0x97 0x0b 0x28 0x0b 0xbf 0x0a 0x49 0x0a 0xcb 0x09 0x4f 0x09 0xd8 0x08 0x6b 0x08 0x08 0x08 0x97 0x07 0x23 0x07 0xe2 0x06 0xad 0x06 0x83 0x06 0x60 0x06 0x3b 0x06 0x07 0x06 0xcf 0x05 0x8e 0x05 0x74 0x05 0xac 0x02 0xe7 0x00 0x00 0x08 0x9a 0x07 0x34 0x07 0xce 0x06 0x68 0x06 0x02 0x06 0x9c 0x05 0x36 0x05 0xd0 0x04 0x6a 0x04 0x04 0x04 0x9e 0x03 0x38 0x03 0xd2 0x02 0x6c 0x02 0x06 0x02 0xa0 0x01 0x39 0x01 0xd4 0x00 0x6e 0x00 0x07 0x00 0xf5 0x0f 0x0d 0x0d 0x0d 0x0d 0x1a 0x1a 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1b 0x1b 0x1b 0x1b 0x1b 0x1c 0x9a 0xf8 0x51 0xb8 0x0b 0xf8 0x51 0xf9 0x51 0x2710 0x251e 0x232b 0x2139 0x1f47 0x1d55 0x1b63 0x1971 0x177e 0x158c 0x139a 0x11a8 0xfb6 0xdc3 0xbd1 0x9df 0x7ed 0x5fb 0x409 0x217 0x25 0xffffffcb 0xadc6 0xaba7 0xa9a7 0xa769 0xa502 0xa2a2 0xa060 0x9e49 0x9c66 0x9a3e 0x980a 0x96ca 0x95ca 0x94fc 0x9452 0x939a 0x929c 0x918b 0x9051 0x8fd1 0x823d 0x7996 0x13 0x97 0x0b 0x28 0x0b 0xbf 0x0a 0x49 0x0a 0xcb 0x09 0x4f 0x09 0xd8 0x08 0x6b 0x08 0x08 0x08 0x97 0x07 0x23 0x07 0xe2 0x06 0xad 0x06 0x83 0x06 0x60 0x06 0x3b 0x06 0x07 0x06 0xcf 0x05 0x8e 0x05 0x74 0x05 0xac 0x02 0xe7 0x00 0x1f 0x08 0xb7 0x07 0x50 0x07 0xe8 0x06 0x81 0x06 0x19 0x06 0xb2 0x05 0x4a 0x05 0xe2 0x04 0x7b 0x04 0x13 0x04 0xac 0x03 0x44 0x03 0xdd 0x02 0x75 0x02 0x0d 0x02 0xa6 0x01 0x3e 0x01 0xd7 0x00 0x6f 0x00 0x08 0x00 0xf5 0x0f 0x0d 0x0d 0x0d 0x0d 0x1a 0x1a 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1b 0x1b 0x1b 0x1b 0x1b 0x1c 0x9a 0x30 0x4d 0x82 0x0d 0x30 0x4d 0x31 0x4d 0x27a8 0x25ae 0x23b4 0x21ba 0x1fc1 0x1dc7 0x1bcd 0x19d3 0x17d9 0x15e0 0x13e6 0x11ec 0xff3 0xdf9 0xbff 0xa06 0x80c 0x612 0x418 0x21f 0x25 0xffffffcb 0xadc6 0xaba7 0xa9a7 0xa769 0xa502 0xa2a2 0xa060 0x9e49 0x9c66 0x9a3e 0x980a 0x96ca 0x95ca 0x94fc 0x9452 0x939a 0x929c 0x918b 0x9051 0x8fd1 0x823d 0x7996 0x13 0x97 0x0b 0x28 0x0b 0xbf 0x0a 0x49 0x0a 0xcb 0x09 0x4f 0x09 0xd8 0x08 0x6b 0x08 0x08 0x08 0x97 0x07 0x23 0x07 0xe2 0x06 0xad 0x06 0x83 0x06 0x60 0x06 0x3b 0x06 0x07 0x06 0xcf 0x05 0x8e 0x05 0x74 0x05 0xac 0x02 0xe7 0x00 0x48 0x08 0xde 0x07 0x74 0x07 0x0b 0x07 0xa1 0x06 0x38 0x06 0xce 0x05 0x65 0x05 0xfb 0x04 0x91 0x04 0x28 0x04 0xbe 0x03 0x55 0x03 0xeb 0x02 0x81 0x02 0x18 0x02 0xae 0x01 0x44 0x01 0xdb 0x00 0x71 0x00 0x08 0x00 0xf5 0x0f 0x0d 0x0d 0x0d 0x0d 0x1a 0x1a 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1b 0x1b 0x1b 0x1b 0x1b 0x1c 0x9a 0xb4 0x4b 0x3f 0x0d 0xb4 0x4b 0xb5 0x4b 0x286e 0x266b 0x2467 0x2263 0x2060 0x1e5c 0x1c59 0x1a55 0x1851 0x164e 0x144a 0x1246 0x1043 0xe3f 0xc3b 0xa38 0x834 0x630 0x42d 0x22a 0x26 0xffffffca 0xadc6 0xaba7 0xa9a7 0xa769 0xa502 0xa2a2 0xa060 0x9e49 0x9c66 0x9a3e 0x980a 0x96ca 0x95ca 0x94fc 0x9452 0x939a 0x929c 0x918b 0x9051 0x8fd1 0x823d 0x7996 0x13 0x97 0x0b 0x28 0x0b 0xbf 0x0a 0x49 0x0a 0xcb 0x09 0x4f 0x09 0xd8 0x08 0x6b 0x08 0x08 0x08 0x97 0x07 0x23 0x07 0xe2 0x06 0xad 0x06 0x83 0x06 0x60 0x06 0x3b 0x06 0x07 0x06 0xcf 0x05 0x8e 0x05 0x74 0x05 0xac 0x02 0xe7 0x00 0x72 0x08 0x06 0x08 0x9b 0x07 0x2f 0x07 0xc3 0x06 0x58 0x06 0xec 0x05 0x80 0x05 0x14 0x05 0xa9 0x04 0x3d 0x04 0xd1 0x03 0x66 0x03 0xfa 0x02 0x8e 0x02 0x22 0x02 0xb7 0x01 0x4b 0x01 0xdf 0x00 0x74 0x00 0x08 0x00 0xf5 0x0f 0x0d 0x0d 0x0d 0x0d 0x1a 0x1a 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1b 0x1b 0x1b 0x1b 0x1b 0x1c 0x9a 0x3c 0x4a 0xfd 0x0c 0x3c 0x4a 0x3d 0x4a 0x293d 0x272f 0x2521 0x2313 0x2106 0x1ef7 0x1cea 0x1adc 0x18cd 0x16c0 0x14b2 0x12a3 0x1096 0xe88 0xc7a 0xa6c 0x85e 0x650 0x442 0x235 0x27 0xffffffc9 0xadc6 0xaba7 0xa9a7 0xa769 0xa502 0xa2a2 0xa060 0x9e49 0x9c66 0x9a3e 0x980a 0x96ca 0x95ca 0x94fc 0x9452 0x939a 0x929c 0x918b 0x9051 0x8fd1 0x823d 0x7996 0x13 0x97 0x0b 0x28 0x0b 0xbf 0x0a 0x49 0x0a 0xcb 0x09 0x4f 0x09 0xd8 0x08 0x6b 0x08 0x08 0x08 0x97 0x07 0x23 0x07 0xe2 0x06 0xad 0x06 0x83 0x06 0x60 0x06 0x3b 0x06 0x07 0x06 0xcf 0x05 0x8e 0x05 0x74 0x05 0xac 0x02 0xe7 0x00 0xe3 0x08 0x71 0x08 0x00 0x08 0x8f 0x07 0x1d 0x07 0xac 0x06 0x3b 0x06 0xc9 0x05 0x58 0x05 0xe7 0x04 0x75 0x04 0x04 0x04 0x93 0x03 0x21 0x03 0xb0 0x02 0x3f 0x02 0xce 0x01 0x5c 0x01 0xeb 0x00 0x7a 0x00 0x08 0x00 0xf4 0x0f 0x0d 0x0d 0x0d 0x0d 0x0d 0x1a 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1b 0x1b 0x1b 0x1b 0x1b 0x1c 0x9a 0x90 0x46 0x59 0x0c 0x90 0x46 0x91 0x46 0x2b62 0x2939 0x270f 0x24e6 0x22bd 0x2094 0x1e6b 0x1c41 0x1a17 0x17ef 0x15c5 0x139b 0x1172 0xf49 0xd20 0xaf7 0x8ce 0x6a4 0x47b 0x252 0x29 0xffffffc6 0xadc6 0xaba7 0xa9a7 0xa769 0xa502 0xa2a2 0xa060 0x9e49 0x9c66 0x9a3e 0x980a 0x96ca 0x95ca 0x94fc 0x9452 0x939a 0x929c 0x918b 0x9051 0x8fd1 0x823d 0x7996 0x13>;
+					battery0,battery_data = <0x91 0x0b 0x15 0x0b 0xa7 0x0a 0x2d 0x0a 0xae 0x09 0x32 0x09 0xbc 0x08 0x51 0x08 0xf1 0x07 0x8e 0x07 0x15 0x07 0xd3 0x06 0xa1 0x06 0x79 0x06 0x5a 0x06 0x3c 0x06 0x0e 0x06 0xe0 0x05 0x96 0x05 0x7f 0x05 0xdd 0x03 0xc4 0x02 0x00 0x08 0x9b 0x07 0x35 0x07 0xcf 0x06 0x6a 0x06 0x04 0x06 0x9f 0x05 0x39 0x05 0xd3 0x04 0x6e 0x04 0x08 0x04 0xa3 0x03 0x3d 0x03 0xd7 0x02 0x72 0x02 0x0c 0x02 0xa7 0x01 0x41 0x01 0xdc 0x00 0x76 0x00 0x10 0x00 0xf8 0x0f 0x0d 0x0d 0x0d 0x0d 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1c 0x13 0x11 0x34 0xd4 0x50 0xa0 0x0f 0xd4 0x50 0xd5 0x50 0x2710 0x2521 0x2330 0x2140 0x1f50 0x1d60 0x1b70 0x1980 0x1790 0x15a0 0x13b0 0x11c0 0xfd0 0xde0 0xbf0 0xa00 0x810 0x620 0x430 0x240 0x50 0xffffffd9 0xadac 0xab4d 0xa934 0xa6e1 0xa473 0xa214 0x9fd7 0x9dca 0x9bf5 0x9a13 0x97c2 0x9684 0x9590 0x94cd 0x9435 0x93a3 0x92bf 0x91e0 0x9075 0x9004 0x880c 0x82b1 0x13 0x91 0x0b 0x15 0x0b 0xa7 0x0a 0x2d 0x0a 0xae 0x09 0x32 0x09 0xbc 0x08 0x51 0x08 0xf1 0x07 0x8e 0x07 0x15 0x07 0xd3 0x06 0xa1 0x06 0x79 0x06 0x5a 0x06 0x3c 0x06 0x0e 0x06 0xe0 0x05 0x96 0x05 0x7f 0x05 0xdd 0x03 0xc4 0x02 0x17 0x08 0xb0 0x07 0x49 0x07 0xe3 0x06 0x7c 0x06 0x15 0x06 0xae 0x05 0x48 0x05 0xe1 0x04 0x7a 0x04 0x14 0x04 0xad 0x03 0x46 0x03 0xdf 0x02 0x79 0x02 0x12 0x02 0xab 0x01 0x45 0x01 0xde 0x00 0x77 0x00 0x11 0x00 0xf8 0x0f 0x0d 0x0d 0x0d 0x0d 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1c 0x13 0x11 0x34 0xf4 0x4f 0x64 0x0f 0xf4 0x4f 0xf5 0x4f 0x277e 0x2589 0x2394 0x219e 0x1fa9 0x1db3 0x1bbe 0x19c8 0x17d3 0x15dd 0x13e8 0x11f2 0xffd 0xe07 0xc12 0xa1c 0x827 0x631 0x43c 0x246 0x51 0xffffffd9 0xadac 0xab4d 0xa934 0xa6e1 0xa473 0xa214 0x9fd7 0x9dca 0x9bf5 0x9a13 0x97c2 0x9684 0x9590 0x94cd 0x9435 0x93a3 0x92bf 0x91e0 0x9075 0x9004 0x880c 0x82b1 0x13 0x91 0x0b 0x15 0x0b 0xa7 0x0a 0x2d 0x0a 0xae 0x09 0x32 0x09 0xbc 0x08 0x51 0x08 0xf1 0x07 0x8e 0x07 0x15 0x07 0xd3 0x06 0xa1 0x06 0x79 0x06 0x5a 0x06 0x3c 0x06 0x0e 0x06 0xe0 0x05 0x96 0x05 0x7f 0x05 0xdd 0x03 0xc4 0x02 0x32 0x08 0xca 0x07 0x62 0x07 0xfa 0x06 0x92 0x06 0x2a 0x06 0xc2 0x05 0x5a 0x05 0xf2 0x04 0x89 0x04 0x21 0x04 0xb9 0x03 0x51 0x03 0xe9 0x02 0x81 0x02 0x19 0x02 0xb1 0x01 0x49 0x01 0xe1 0x00 0x79 0x00 0x11 0x00 0xf8 0x0f 0x0d 0x0d 0x0d 0x0d 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1c 0x13 0x11 0x34 0xec 0x4e 0x31 0x0f 0xec 0x4e 0xed 0x4e 0x2804 0x2608 0x240c 0x2210 0x2014 0x1e18 0x1c1c 0x1a20 0x1823 0x1627 0x142b 0x122f 0x1033 0xe37 0xc3b 0xa3e 0x842 0x646 0x44a 0x24e 0x52 0xffffffd8 0xadac 0xab4d 0xa934 0xa6e1 0xa473 0xa214 0x9fd7 0x9dca 0x9bf5 0x9a13 0x97c2 0x9684 0x9590 0x94cd 0x9435 0x93a3 0x92bf 0x91e0 0x9075 0x9004 0x880c 0x82b1 0x13 0x91 0x0b 0x15 0x0b 0xa7 0x0a 0x2d 0x0a 0xae 0x09 0x32 0x09 0xbc 0x08 0x51 0x08 0xf1 0x07 0x8e 0x07 0x15 0x07 0xd3 0x06 0xa1 0x06 0x79 0x06 0x5a 0x06 0x3c 0x06 0x0e 0x06 0xe0 0x05 0x96 0x05 0x7f 0x05 0xdd 0x03 0xc4 0x02 0x59 0x08 0xef 0x07 0x85 0x07 0x1b 0x07 0xb1 0x06 0x47 0x06 0xdd 0x05 0x73 0x05 0x09 0x05 0x9f 0x04 0x35 0x04 0xcb 0x03 0x61 0x03 0xf7 0x02 0x8d 0x02 0x23 0x02 0xb9 0x01 0x4f 0x01 0xe5 0x00 0x7b 0x00 0x11 0x00 0xf8 0x0f 0x0d 0x0d 0x0d 0x0d 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1c 0x13 0x11 0x34 0x78 0x4d 0xe9 0x0e 0x78 0x4d 0x79 0x4d 0x28c3 0x26be 0x24b8 0x22b3 0x20ad 0x1ea7 0x1ca2 0x1a9c 0x1897 0x1691 0x148b 0x1286 0x1080 0xe7b 0xc75 0xa6f 0x86a 0x664 0x45f 0x259 0x53 0xffffffd8 0xadac 0xab4d 0xa934 0xa6e1 0xa473 0xa214 0x9fd7 0x9dca 0x9bf5 0x9a13 0x97c2 0x9684 0x9590 0x94cd 0x9435 0x93a3 0x92bf 0x91e0 0x9075 0x9004 0x880c 0x82b1 0x13 0x91 0x0b 0x15 0x0b 0xa7 0x0a 0x2d 0x0a 0xae 0x09 0x32 0x09 0xbc 0x08 0x51 0x08 0xf1 0x07 0x8e 0x07 0x15 0x07 0xd3 0x06 0xa1 0x06 0x79 0x06 0x5a 0x06 0x3c 0x06 0x0e 0x06 0xe0 0x05 0x96 0x05 0x7f 0x05 0xdd 0x03 0xc4 0x02 0xc4 0x08 0x55 0x08 0xe5 0x07 0x76 0x07 0x07 0x07 0x98 0x06 0x28 0x06 0xb9 0x05 0x4a 0x05 0xda 0x04 0x6b 0x04 0xfc 0x03 0x8c 0x03 0x1d 0x03 0xae 0x02 0x3e 0x02 0xcf 0x01 0x60 0x01 0xf1 0x00 0x81 0x00 0x12 0x00 0xf7 0x0f 0x0d 0x0d 0x0d 0x0d 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x19 0x1a 0x1a 0x1a 0x1a 0x1a 0x1b 0x1c 0x13 0x11 0x34 0xc8 0x49 0x34 0x0e 0xc8 0x49 0xc9 0x49 0x2acd 0x28ae 0x268e 0x246f 0x224f 0x2030 0x1e10 0x1bf1 0x19d1 0x17b2 0x1592 0x1373 0x1153 0xf34 0xd14 0xaf5 0x8d5 0x6b6 0x497 0x277 0x58 0xffffffd6 0xadac 0xab4d 0xa934 0xa6e1 0xa473 0xa214 0x9fd7 0x9dca 0x9bf5 0x9a13 0x97c2 0x9684 0x9590 0x94cd 0x9435 0x93a3 0x92bf 0x91e0 0x9075 0x9004 0x880c 0x82b1 0x13>;
 					phandle = <0x98>;
 				};
 
@@ -7802,6 +7802,30 @@
 		target = <0xffffffff>;
 
 		__overlay__ {
+			status = "disabled";
+		};
+	};
+
+	fragment@51 {
+		target = <0xffffffff>;
+
+		__overlay__ {
+			status = "disabled";
+		};
+	};
+
+	fragment@52 {
+		target = <0xffffffff>;
+
+		__overlay__ {
+			status = "disabled";
+		};
+	};
+
+	fragment@53 {
+		target = <0xffffffff>;
+
+		__overlay__ {
 
 			A36_S6E3FC5_AMS663FS01 {
 				qcom,mdss-dsi-panel-name = "A36_S6E3FC5_AMS663FS01";
@@ -8079,7 +8103,7 @@
 		};
 	};
 
-	fragment@51 {
+	fragment@54 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8088,7 +8112,7 @@
 		};
 	};
 
-	fragment@52 {
+	fragment@55 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8097,7 +8121,7 @@
 		};
 	};
 
-	fragment@53 {
+	fragment@56 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8136,7 +8160,7 @@
 		};
 	};
 
-	fragment@54 {
+	fragment@57 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8173,7 +8197,7 @@
 		};
 	};
 
-	fragment@55 {
+	fragment@58 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8244,7 +8268,7 @@
 		};
 	};
 
-	fragment@56 {
+	fragment@59 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8261,7 +8285,7 @@
 		};
 	};
 
-	fragment@57 {
+	fragment@60 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8274,7 +8298,7 @@
 		};
 	};
 
-	fragment@58 {
+	fragment@61 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8468,7 +8492,7 @@
 		};
 	};
 
-	fragment@59 {
+	fragment@62 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8477,7 +8501,7 @@
 		};
 	};
 
-	fragment@60 {
+	fragment@63 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8486,7 +8510,7 @@
 		};
 	};
 
-	fragment@61 {
+	fragment@64 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8525,7 +8549,7 @@
 		};
 	};
 
-	fragment@62 {
+	fragment@65 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8562,7 +8586,7 @@
 		};
 	};
 
-	fragment@63 {
+	fragment@66 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8599,7 +8623,7 @@
 		};
 	};
 
-	fragment@64 {
+	fragment@67 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8669,7 +8693,7 @@
 		};
 	};
 
-	fragment@65 {
+	fragment@68 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8681,7 +8705,7 @@
 		};
 	};
 
-	fragment@66 {
+	fragment@69 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8689,7 +8713,7 @@
 		};
 	};
 
-	fragment@67 {
+	fragment@70 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8760,7 +8784,7 @@
 		};
 	};
 
-	fragment@68 {
+	fragment@71 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8786,7 +8810,7 @@
 		};
 	};
 
-	fragment@69 {
+	fragment@72 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -8801,7 +8825,7 @@
 		};
 	};
 
-	fragment@70 {
+	fragment@73 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9000,7 +9024,7 @@
 		};
 	};
 
-	fragment@71 {
+	fragment@74 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9012,7 +9036,7 @@
 		};
 	};
 
-	fragment@72 {
+	fragment@75 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9036,7 +9060,7 @@
 		};
 	};
 
-	fragment@73 {
+	fragment@76 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9065,7 +9089,7 @@
 		};
 	};
 
-	fragment@74 {
+	fragment@77 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9088,7 +9112,7 @@
 		};
 	};
 
-	fragment@75 {
+	fragment@78 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9117,7 +9141,7 @@
 		};
 	};
 
-	fragment@76 {
+	fragment@79 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9179,7 +9203,7 @@
 		};
 	};
 
-	fragment@77 {
+	fragment@80 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9187,7 +9211,7 @@
 		};
 	};
 
-	fragment@78 {
+	fragment@81 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9195,7 +9219,7 @@
 		};
 	};
 
-	fragment@79 {
+	fragment@82 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9227,7 +9251,7 @@
 		};
 	};
 
-	fragment@80 {
+	fragment@83 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9470,7 +9494,7 @@
 		};
 	};
 
-	fragment@81 {
+	fragment@84 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9478,7 +9502,7 @@
 		};
 	};
 
-	fragment@82 {
+	fragment@85 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9532,7 +9556,7 @@
 		};
 	};
 
-	fragment@83 {
+	fragment@86 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9543,7 +9567,7 @@
 		};
 	};
 
-	fragment@84 {
+	fragment@87 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9564,7 +9588,7 @@
 		};
 	};
 
-	fragment@85 {
+	fragment@88 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9575,7 +9599,7 @@
 		};
 	};
 
-	fragment@86 {
+	fragment@89 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9586,7 +9610,7 @@
 		};
 	};
 
-	fragment@87 {
+	fragment@90 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9605,7 +9629,7 @@
 		};
 	};
 
-	fragment@88 {
+	fragment@91 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9654,7 +9678,7 @@
 		};
 	};
 
-	fragment@89 {
+	fragment@92 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9667,7 +9691,7 @@
 		};
 	};
 
-	fragment@90 {
+	fragment@93 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9675,7 +9699,7 @@
 		};
 	};
 
-	fragment@91 {
+	fragment@94 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9698,7 +9722,7 @@
 		};
 	};
 
-	fragment@92 {
+	fragment@95 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9771,7 +9795,7 @@
 		};
 	};
 
-	fragment@93 {
+	fragment@96 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9787,7 +9811,7 @@
 		};
 	};
 
-	fragment@94 {
+	fragment@97 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9803,7 +9827,7 @@
 		};
 	};
 
-	fragment@95 {
+	fragment@98 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9811,7 +9835,7 @@
 		};
 	};
 
-	fragment@96 {
+	fragment@99 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9819,7 +9843,7 @@
 		};
 	};
 
-	fragment@97 {
+	fragment@100 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9827,7 +9851,7 @@
 		};
 	};
 
-	fragment@98 {
+	fragment@101 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9835,7 +9859,7 @@
 		};
 	};
 
-	fragment@99 {
+	fragment@102 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9843,7 +9867,7 @@
 		};
 	};
 
-	fragment@100 {
+	fragment@103 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9851,7 +9875,7 @@
 		};
 	};
 
-	fragment@101 {
+	fragment@104 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9868,7 +9892,7 @@
 		};
 	};
 
-	fragment@102 {
+	fragment@105 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9876,7 +9900,7 @@
 		};
 	};
 
-	fragment@103 {
+	fragment@106 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9905,7 +9929,7 @@
 		};
 	};
 
-	fragment@104 {
+	fragment@107 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -9978,7 +10002,7 @@
 		};
 	};
 
-	fragment@105 {
+	fragment@108 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -10051,7 +10075,7 @@
 		};
 	};
 
-	fragment@106 {
+	fragment@109 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -10211,7 +10235,7 @@
 		};
 	};
 
-	fragment@107 {
+	fragment@110 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -10389,7 +10413,7 @@
 		};
 	};
 
-	fragment@108 {
+	fragment@111 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -10400,7 +10424,7 @@
 		};
 	};
 
-	fragment@109 {
+	fragment@112 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -10409,7 +10433,7 @@
 		};
 	};
 
-	fragment@110 {
+	fragment@113 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -10463,7 +10487,7 @@
 		};
 	};
 
-	fragment@111 {
+	fragment@114 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -10482,7 +10506,7 @@
 		};
 	};
 
-	fragment@112 {
+	fragment@115 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -10490,7 +10514,7 @@
 		};
 	};
 
-	fragment@113 {
+	fragment@116 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -10575,7 +10599,7 @@
 		};
 	};
 
-	fragment@114 {
+	fragment@117 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -10584,14 +10608,14 @@
 		};
 	};
 
-	fragment@115 {
+	fragment@118 {
 		target = <0xffffffff>;
 
 		__overlay__ {
 		};
 	};
 
-	fragment@116 {
+	fragment@119 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -10973,217 +10997,217 @@
 	};
 
 	__symbols__ {
-		ss_qupv3_se2_i2c_scl_active = "/fragment@137/__overlay__/ss_qupv3_se2_i2c_scl_active";
-		ss_qupv3_se2_i2c_sda_active = "/fragment@137/__overlay__/ss_qupv3_se2_i2c_sda_active";
-		fm_rtc6226 = "/fragment@134/__overlay__/nq@64";
-		tfa98xx_top = "/fragment@134/__overlay__/tfa98xx@35";
-		tfa98xx_bottom = "/fragment@134/__overlay__/tfa98xx@34";
-		micbias_vreg = "/fragment@133/__overlay__/micbias_gpio_regulator";
-		cdc_sen_mi2s_gpios = "/fragment@132/__overlay__/sen_mi2s_gpios";
-		tdm2_sd1_sleep = "/fragment@129/__overlay__/tdm2_sd1_sleep";
-		tdm2_sd1_active = "/fragment@129/__overlay__/tdm2_sd1_active";
-		tdm2_sd0_sleep = "/fragment@129/__overlay__/tdm2_sd0_sleep";
-		tdm2_sd0_active = "/fragment@129/__overlay__/tdm2_sd0_active";
-		tdm2_ws_sleep = "/fragment@129/__overlay__/tdm2_ws_sleep";
-		tdm2_ws_active = "/fragment@129/__overlay__/tdm2_ws_active";
-		tdm2_clk_sleep = "/fragment@129/__overlay__/tdm2_clk_sleep";
-		tdm2_clk_active = "/fragment@129/__overlay__/tdm2_clk_active";
-		mic_ldo_en_default = "/fragment@128/__overlay__/mic_ldo_en_default";
-		tfa98xx_irq_gpio_default = "/fragment@128/__overlay__/tfa98xx_irq_gpio_default";
-		tfa98xx_rst_gpio_default = "/fragment@128/__overlay__/tfa98xx_rst_gpio_default";
-		clock_audio_rx_mclk2_2x_clk = "/fragment@126/__overlay__/rx_mclk2_2x_clk";
-		clock_audio_wsa2_tx = "/fragment@126/__overlay__/wsa2_core_tx_clk";
-		clock_audio_wsa_tx = "/fragment@126/__overlay__/wsa_core_tx_clk";
-		clock_audio_tx_1 = "/fragment@126/__overlay__/tx_core_clk";
-		clock_audio_rx_tx = "/fragment@126/__overlay__/rx_core_tx_clk";
-		clock_audio_rx_1 = "/fragment@126/__overlay__/rx_core_clk";
-		clock_audio_wsa_2 = "/fragment@126/__overlay__/wsa2_core_clk";
-		clock_audio_wsa_1 = "/fragment@126/__overlay__/wsa_core_clk";
-		clock_audio_va_1 = "/fragment@126/__overlay__/va_core_clk";
-		wcd_rst_gpio = "/fragment@126/__overlay__/msm_cdc_pinctrl@54";
-		wsa2_spkr_en2 = "/fragment@126/__overlay__/wsa2_spkr_en2_pinctrl";
-		wsa2_spkr_en1 = "/fragment@126/__overlay__/wsa2_spkr_en1_pinctrl";
-		wsa_spkr_en2 = "/fragment@126/__overlay__/wsa_spkr_en2_pinctrl";
-		wsa_spkr_en1 = "/fragment@126/__overlay__/wsa_spkr_en1_pinctrl";
-		cdc_dmic67_gpios = "/fragment@124/__overlay__/cdc_dmic67_pinctrl";
-		cdc_dmic45_gpios = "/fragment@124/__overlay__/cdc_dmic45_pinctrl";
-		cdc_dmic23_gpios = "/fragment@124/__overlay__/cdc_dmic23_pinctrl";
-		cdc_dmic01_gpios = "/fragment@124/__overlay__/cdc_dmic01_pinctrl";
-		va_swr_gpios = "/fragment@124/__overlay__/tx_swr_clk_data_pinctrl";
-		rx_swr_gpios = "/fragment@124/__overlay__/rx_swr_clk_data_pinctrl";
-		wsa2_swr_gpios = "/fragment@124/__overlay__/wsa2_swr_clk_data_pinctrl";
-		wsa_swr_gpios = "/fragment@124/__overlay__/wsa_swr_clk_data_pinctrl";
-		fm_i2s0_gpios = "/fragment@124/__overlay__/fm_i2s0_pinctrl";
-		waipio_snd = "/fragment@124/__overlay__/sound";
-		wcd938x_codec = "/fragment@123/__overlay__/wcd938x-codec";
-		wcd937x_codec = "/fragment@123/__overlay__/wcd937x-codec";
-		wsa883x_2_0222 = "/fragment@123/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170222";
-		wsa883x_2_0221 = "/fragment@123/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170221";
-		swr3 = "/fragment@123/__overlay__/wsa2-macro@31E0000/wsa2_swr_master";
-		wsa2_macro = "/fragment@123/__overlay__/wsa2-macro@31E0000";
-		wsa883x_0222 = "/fragment@123/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170222";
-		wsa883x_0221 = "/fragment@123/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170221";
-		swr0 = "/fragment@123/__overlay__/wsa-macro@3240000/wsa_swr_master";
-		wsa_macro = "/fragment@123/__overlay__/wsa-macro@3240000";
-		wcd937x_rx_slave = "/fragment@123/__overlay__/rx-macro@3200000/rx_swr_master/wcd937x-rx-slave";
-		wcd938x_rx_slave = "/fragment@123/__overlay__/rx-macro@3200000/rx_swr_master/wcd938x-rx-slave";
-		swr1 = "/fragment@123/__overlay__/rx-macro@3200000/rx_swr_master";
-		rx_macro = "/fragment@123/__overlay__/rx-macro@3200000";
-		tx_macro = "/fragment@123/__overlay__/tx-macro@3220000";
-		wcd937x_tx_slave = "/fragment@123/__overlay__/va-macro@33F0000/va_swr_master/wcd937x-tx-slave";
-		wcd938x_tx_slave = "/fragment@123/__overlay__/va-macro@33F0000/va_swr_master/wcd938x-tx-slave";
-		swr2 = "/fragment@123/__overlay__/va-macro@33F0000/va_swr_master";
-		va_macro = "/fragment@123/__overlay__/va-macro@33F0000";
-		cdc_dmic67_data_sleep = "/fragment@122/__overlay__/dmic67_data_sleep";
-		cdc_dmic67_data_active = "/fragment@122/__overlay__/dmic67_data_active";
-		cdc_dmic67_clk_sleep = "/fragment@122/__overlay__/dmic67_clk_sleep";
-		cdc_dmic67_clk_active = "/fragment@122/__overlay__/dmic67_clk_active";
-		cdc_dmic45_data_sleep = "/fragment@122/__overlay__/dmic45_data_sleep";
-		cdc_dmic45_data_active = "/fragment@122/__overlay__/dmic45_data_active";
-		cdc_dmic45_clk_sleep = "/fragment@122/__overlay__/dmic45_clk_sleep";
-		cdc_dmic45_clk_active = "/fragment@122/__overlay__/dmic45_clk_active";
-		cdc_dmic23_data_sleep = "/fragment@122/__overlay__/dmic23_data_sleep";
-		cdc_dmic23_data_active = "/fragment@122/__overlay__/dmic23_data_active";
-		cdc_dmic23_clk_sleep = "/fragment@122/__overlay__/dmic23_clk_sleep";
-		cdc_dmic23_clk_active = "/fragment@122/__overlay__/dmic23_clk_active";
-		cdc_dmic01_data_sleep = "/fragment@122/__overlay__/dmic01_data_sleep";
-		cdc_dmic01_data_active = "/fragment@122/__overlay__/dmic01_data_active";
-		cdc_dmic01_clk_sleep = "/fragment@122/__overlay__/dmic01_clk_sleep";
-		cdc_dmic01_clk_active = "/fragment@122/__overlay__/dmic01_clk_active";
-		rx_swr_data1_active = "/fragment@122/__overlay__/rx_swr_data1_active";
-		rx_swr_data1_sleep = "/fragment@122/__overlay__/rx_swr_data1_sleep";
-		rx_swr_data_active = "/fragment@122/__overlay__/rx_swr_data_active";
-		rx_swr_data_sleep = "/fragment@122/__overlay__/rx_swr_data_sleep";
-		rx_swr_clk_active = "/fragment@122/__overlay__/rx_swr_clk_active";
-		rx_swr_clk_sleep = "/fragment@122/__overlay__/rx_swr_clk_sleep";
-		tx_swr_data2_active = "/fragment@122/__overlay__/tx_swr_data2_active";
-		tx_swr_data2_sleep = "/fragment@122/__overlay__/tx_swr_data2_sleep";
-		tx_swr_data1_active = "/fragment@122/__overlay__/tx_swr_data1_active";
-		tx_swr_data1_sleep = "/fragment@122/__overlay__/tx_swr_data1_sleep";
-		tx_swr_data0_active = "/fragment@122/__overlay__/tx_swr_data0_active";
-		tx_swr_data0_sleep = "/fragment@122/__overlay__/tx_swr_data0_sleep";
-		tx_swr_clk_active = "/fragment@122/__overlay__/tx_swr_clk_active";
-		tx_swr_clk_sleep = "/fragment@122/__overlay__/tx_swr_clk_sleep";
-		spkr_3_sd_n_active = "/fragment@122/__overlay__/spkr_3_sd_n/spkr_3_sd_n_active";
-		spkr_3_sd_n_sleep = "/fragment@122/__overlay__/spkr_3_sd_n/spkr_3_sd_n_sleep";
-		spkr_0_sd_n_active = "/fragment@122/__overlay__/spkr_0_sd_n/spkr_0_sd_n_active";
-		spkr_0_sd_n_sleep = "/fragment@122/__overlay__/spkr_0_sd_n/spkr_0_sd_n_sleep";
-		wsa2_swr_data_active = "/fragment@122/__overlay__/wsa2_swr_data_pin/wsa2_swr_data_active";
-		wsa2_swr_data_sleep = "/fragment@122/__overlay__/wsa2_swr_data_pin/wsa2_swr_data_sleep";
-		wsa2_swr_clk_active = "/fragment@122/__overlay__/wsa2_swr_clk_pin/wsa2_swr_clk_active";
-		wsa2_swr_clk_sleep = "/fragment@122/__overlay__/wsa2_swr_clk_pin/wsa2_swr_clk_sleep";
-		wsa_swr_data_active = "/fragment@122/__overlay__/wsa_swr_data_pin/wsa_swr_data_active";
-		wsa_swr_data_sleep = "/fragment@122/__overlay__/wsa_swr_data_pin/wsa_swr_data_sleep";
-		wsa_swr_clk_active = "/fragment@122/__overlay__/wsa_swr_clk_pin/wsa_swr_clk_active";
-		wsa_swr_clk_sleep = "/fragment@122/__overlay__/wsa_swr_clk_pin/wsa_swr_clk_sleep";
-		lpi_aux3_sd1_active = "/fragment@122/__overlay__/lpi_aux3_sd1/lpi_aux3_sd1_active";
-		lpi_aux3_sd1_sleep = "/fragment@122/__overlay__/lpi_aux3_sd1/lpi_aux3_sd1_sleep";
-		lpi_aux3_sd0_active = "/fragment@122/__overlay__/lpi_aux3_sd0/lpi_aux3_sd0_active";
-		lpi_aux3_sd0_sleep = "/fragment@122/__overlay__/lpi_aux3_sd0/lpi_aux3_sd0_sleep";
-		lpi_aux3_ws_active = "/fragment@122/__overlay__/lpi_aux3_ws/lpi_aux3_ws_active";
-		lpi_aux3_ws_sleep = "/fragment@122/__overlay__/lpi_aux3_ws/lpi_aux3_ws_sleep";
-		lpi_aux3_sck_active = "/fragment@122/__overlay__/lpi_aux3_sck/lpi_aux3_sck_active";
-		lpi_aux3_sck_sleep = "/fragment@122/__overlay__/lpi_aux3_sck/lpi_aux3_sck_sleep";
-		lpi_aux2_sd1_active = "/fragment@122/__overlay__/lpi_aux2_sd1/lpi_aux2_sd1_active";
-		lpi_aux2_sd1_sleep = "/fragment@122/__overlay__/lpi_aux2_sd1/lpi_aux2_sd1_sleep";
-		lpi_aux2_sd0_active = "/fragment@122/__overlay__/lpi_aux2_sd0/lpi_aux2_sd0_active";
-		lpi_aux2_sd0_sleep = "/fragment@122/__overlay__/lpi_aux2_sd0/lpi_aux2_sd0_sleep";
-		lpi_aux2_ws_active = "/fragment@122/__overlay__/lpi_aux2_ws/lpi_aux2_ws_active";
-		lpi_aux2_ws_sleep = "/fragment@122/__overlay__/lpi_aux2_ws/lpi_aux2_ws_sleep";
-		lpi_aux2_sck_active = "/fragment@122/__overlay__/lpi_aux2_sck/lpi_aux2_sck_active";
-		lpi_aux2_sck_sleep = "/fragment@122/__overlay__/lpi_aux2_sck/lpi_aux2_sck_sleep";
-		lpi_aux1_sd1_active = "/fragment@122/__overlay__/lpi_aux1_sd1/lpi_aux1_sd1_active";
-		lpi_aux1_sd1_sleep = "/fragment@122/__overlay__/lpi_aux1_sd1/lpi_aux1_sd1_sleep";
-		lpi_aux1_sd0_active = "/fragment@122/__overlay__/lpi_aux1_sd0/lpi_aux1_sd0_active";
-		lpi_aux1_sd0_sleep = "/fragment@122/__overlay__/lpi_aux1_sd0/lpi_aux1_sd0_sleep";
-		lpi_aux1_ws_active = "/fragment@122/__overlay__/lpi_aux1_ws/lpi_aux1_ws_active";
-		lpi_aux1_ws_sleep = "/fragment@122/__overlay__/lpi_aux1_ws/lpi_aux1_ws_sleep";
-		lpi_aux1_sck_active = "/fragment@122/__overlay__/lpi_aux1_sck/lpi_aux1_sck_active";
-		lpi_aux1_sck_sleep = "/fragment@122/__overlay__/lpi_aux1_sck/lpi_aux1_sck_sleep";
-		quat_aux_sd3_active = "/fragment@122/__overlay__/quat_aux_sd3/quat_aux_sd3_active";
-		quat_aux_sd3_sleep = "/fragment@122/__overlay__/quat_aux_sd3/quat_aux_sd3_sleep";
-		quat_aux_sd2_active = "/fragment@122/__overlay__/quat_aux_sd2/quat_aux_sd2_active";
-		quat_aux_sd2_sleep = "/fragment@122/__overlay__/quat_aux_sd2/quat_aux_sd2_sleep";
-		quat_aux_sd1_active = "/fragment@122/__overlay__/quat_aux_sd1/quat_aux_sd1_active";
-		quat_aux_sd1_sleep = "/fragment@122/__overlay__/quat_aux_sd1/quat_aux_sd1_sleep";
-		quat_aux_sd0_active = "/fragment@122/__overlay__/quat_aux_sd0/quat_aux_sd0_active";
-		quat_aux_sd0_sleep = "/fragment@122/__overlay__/quat_aux_sd0/quat_aux_sd0_sleep";
-		quat_aux_ws_active = "/fragment@122/__overlay__/quat_aux_ws/quat_aux_ws_active";
-		quat_aux_ws_sleep = "/fragment@122/__overlay__/quat_aux_ws/quat_aux_ws_sleep";
-		quat_aux_sck_active = "/fragment@122/__overlay__/quat_aux_sck/quat_aux_sck_active";
-		quat_aux_sck_sleep = "/fragment@122/__overlay__/quat_aux_sck/quat_aux_sck_sleep";
-		lpi_tdm3_sd1_active = "/fragment@122/__overlay__/lpi_tdm3_sd1/lpi_tdm3_sd1_active";
-		lpi_tdm3_sd1_sleep = "/fragment@122/__overlay__/lpi_tdm3_sd1/lpi_tdm3_sd1_sleep";
-		lpi_tdm3_sd0_active = "/fragment@122/__overlay__/lpi_tdm3_sd0/lpi_tdm3_sd0_active";
-		lpi_tdm3_sd0_sleep = "/fragment@122/__overlay__/lpi_tdm3_sd0/lpi_tdm3_sd0_sleep";
-		lpi_tdm3_ws_active = "/fragment@122/__overlay__/lpi_tdm3_ws/lpi_tdm3_ws_active";
-		lpi_tdm3_ws_sleep = "/fragment@122/__overlay__/lpi_tdm3_ws/lpi_tdm3_ws_sleep";
-		lpi_tdm3_sck_active = "/fragment@122/__overlay__/lpi_tdm3_sck/lpi_tdm3_sck_active";
-		lpi_tdm3_sck_sleep = "/fragment@122/__overlay__/lpi_tdm3_sck/lpi_tdm3_sck_sleep";
-		lpi_tdm2_sd1_active = "/fragment@122/__overlay__/lpi_tdm2_sd1/lpi_tdm2_sd1_active";
-		lpi_tdm2_sd1_sleep = "/fragment@122/__overlay__/lpi_tdm2_sd1/lpi_tdm2_sd1_sleep";
-		lpi_tdm2_sd0_active = "/fragment@122/__overlay__/lpi_tdm2_sd0/lpi_tdm2_sd0_active";
-		lpi_tdm2_sd0_sleep = "/fragment@122/__overlay__/lpi_tdm2_sd0/lpi_tdm2_sd0_sleep";
-		lpi_tdm2_ws_active = "/fragment@122/__overlay__/lpi_tdm2_ws/lpi_tdm2_ws_active";
-		lpi_tdm2_ws_sleep = "/fragment@122/__overlay__/lpi_tdm2_ws/lpi_tdm2_ws_sleep";
-		lpi_tdm2_sck_active = "/fragment@122/__overlay__/lpi_tdm2_sck/lpi_tdm2_sck_active";
-		lpi_tdm2_sck_sleep = "/fragment@122/__overlay__/lpi_tdm2_sck/lpi_tdm2_sck_sleep";
-		lpi_tdm1_sd1_active = "/fragment@122/__overlay__/lpi_tdm1_sd1/lpi_tdm1_sd1_active";
-		lpi_tdm1_sd1_sleep = "/fragment@122/__overlay__/lpi_tdm1_sd1/lpi_tdm1_sd1_sleep";
-		lpi_tdm1_sd0_active = "/fragment@122/__overlay__/lpi_tdm1_sd0/lpi_tdm1_sd0_active";
-		lpi_tdm1_sd0_sleep = "/fragment@122/__overlay__/lpi_tdm1_sd0/lpi_tdm1_sd0_sleep";
-		lpi_tdm1_ws_active = "/fragment@122/__overlay__/lpi_tdm1_ws/lpi_tdm1_ws_active";
-		lpi_tdm1_ws_sleep = "/fragment@122/__overlay__/lpi_tdm1_ws/lpi_tdm1_ws_sleep";
-		lpi_tdm1_sck_active = "/fragment@122/__overlay__/lpi_tdm1_sck/lpi_tdm1_sck_active";
-		lpi_tdm1_sck_sleep = "/fragment@122/__overlay__/lpi_tdm1_sck/lpi_tdm1_sck_sleep";
-		quat_tdm_sd3_active = "/fragment@122/__overlay__/quat_tdm_sd3/quat_tdm_sd3_active";
-		quat_tdm_sd3_sleep = "/fragment@122/__overlay__/quat_tdm_sd3/quat_tdm_sd3_sleep";
-		quat_tdm_sd2_active = "/fragment@122/__overlay__/quat_tdm_sd2/quat_tdm_sd2_active";
-		quat_tdm_sd2_sleep = "/fragment@122/__overlay__/quat_tdm_sd2/quat_tdm_sd2_sleep";
-		quat_tdm_sd1_active = "/fragment@122/__overlay__/quat_tdm_sd1/quat_tdm_sd1_active";
-		quat_tdm_sd1_sleep = "/fragment@122/__overlay__/quat_tdm_sd1/quat_tdm_sd1_sleep";
-		quat_tdm_sd0_active = "/fragment@122/__overlay__/quat_tdm_sd0/quat_tdm_sd0_active";
-		quat_tdm_sd0_sleep = "/fragment@122/__overlay__/quat_tdm_sd0/quat_tdm_sd0_sleep";
-		quat_tdm_ws_active = "/fragment@122/__overlay__/quat_tdm_ws/quat_tdm_ws_active";
-		quat_tdm_ws_sleep = "/fragment@122/__overlay__/quat_tdm_ws/quat_tdm_ws_sleep";
-		quat_tdm_sck_active = "/fragment@122/__overlay__/quat_tdm_sck/quat_tdm_sck_active";
-		quat_tdm_sck_sleep = "/fragment@122/__overlay__/quat_tdm_sck/quat_tdm_sck_sleep";
-		lpi_i2s3_sd1_active = "/fragment@122/__overlay__/lpi_i2s3_sd1/lpi_i2s3_sd1_active";
-		lpi_i2s3_sd1_sleep = "/fragment@122/__overlay__/lpi_i2s3_sd1/lpi_i2s3_sd1_sleep";
-		lpi_i2s3_sd0_active = "/fragment@122/__overlay__/lpi_i2s3_sd0/lpi_i2s3_sd0_active";
-		lpi_i2s3_sd0_sleep = "/fragment@122/__overlay__/lpi_i2s3_sd0/lpi_i2s3_sd0_sleep";
-		lpi_i2s3_ws_active = "/fragment@122/__overlay__/lpi_i2s3_ws/lpi_i2s3_ws_active";
-		lpi_i2s3_ws_sleep = "/fragment@122/__overlay__/lpi_i2s3_ws/lpi_i2s3_ws_sleep";
-		lpi_i2s3_sck_active = "/fragment@122/__overlay__/lpi_i2s3_sck/lpi_i2s3_sck_active";
-		lpi_i2s3_sck_sleep = "/fragment@122/__overlay__/lpi_i2s3_sck/lpi_i2s3_sck_sleep";
-		lpi_i2s2_sd1_active = "/fragment@122/__overlay__/lpi_i2s2_sd1/lpi_i2s2_sd1_active";
-		lpi_i2s2_sd1_sleep = "/fragment@122/__overlay__/lpi_i2s2_sd1/lpi_i2s2_sd1_sleep";
-		lpi_i2s2_sd0_active = "/fragment@122/__overlay__/lpi_i2s2_sd0/lpi_i2s2_sd0_active";
-		lpi_i2s2_sd0_sleep = "/fragment@122/__overlay__/lpi_i2s2_sd0/lpi_i2s2_sd0_sleep";
-		lpi_i2s2_ws_active = "/fragment@122/__overlay__/lpi_i2s2_ws/lpi_i2s2_ws_active";
-		lpi_i2s2_ws_sleep = "/fragment@122/__overlay__/lpi_i2s2_ws/lpi_i2s2_ws_sleep";
-		lpi_i2s2_sck_active = "/fragment@122/__overlay__/lpi_i2s2_sck/lpi_i2s2_sck_active";
-		lpi_i2s2_sck_sleep = "/fragment@122/__overlay__/lpi_i2s2_sck/lpi_i2s2_sck_sleep";
-		lpi_i2s1_sd1_active = "/fragment@122/__overlay__/lpi_i2s1_sd1/lpi_i2s1_sd1_active";
-		lpi_i2s1_sd1_sleep = "/fragment@122/__overlay__/lpi_i2s1_sd1/lpi_i2s1_sd1_sleep";
-		lpi_i2s1_sd0_active = "/fragment@122/__overlay__/lpi_i2s1_sd0/lpi_i2s1_sd0_active";
-		lpi_i2s1_sd0_sleep = "/fragment@122/__overlay__/lpi_i2s1_sd0/lpi_i2s1_sd0_sleep";
-		lpi_i2s1_ws_active = "/fragment@122/__overlay__/lpi_i2s1_ws/lpi_i2s1_ws_active";
-		lpi_i2s1_ws_sleep = "/fragment@122/__overlay__/lpi_i2s1_ws/lpi_i2s1_ws_sleep";
-		lpi_i2s1_sck_active = "/fragment@122/__overlay__/lpi_i2s1_sck/lpi_i2s1_sck_active";
-		lpi_i2s1_sck_sleep = "/fragment@122/__overlay__/lpi_i2s1_sck/lpi_i2s1_sck_sleep";
-		quat_mi2s_sd3_active = "/fragment@122/__overlay__/quat_mi2s_sd3/quat_mi2s_sd3_active";
-		quat_mi2s_sd3_sleep = "/fragment@122/__overlay__/quat_mi2s_sd3/quat_mi2s_sd3_sleep";
-		quat_mi2s_sd2_active = "/fragment@122/__overlay__/quat_mi2s_sd2/quat_mi2s_sd2_active";
-		quat_mi2s_sd2_sleep = "/fragment@122/__overlay__/quat_mi2s_sd2/quat_mi2s_sd2_sleep";
-		quat_mi2s_sd1_active = "/fragment@122/__overlay__/quat_mi2s_sd1/quat_mi2s_sd1_active";
-		quat_mi2s_sd1_sleep = "/fragment@122/__overlay__/quat_mi2s_sd1/quat_mi2s_sd1_sleep";
-		quat_mi2s_sd0_active = "/fragment@122/__overlay__/quat_mi2s_sd0/quat_mi2s_sd0_active";
-		quat_mi2s_sd0_sleep = "/fragment@122/__overlay__/quat_mi2s_sd0/quat_mi2s_sd0_sleep";
-		quat_mi2s_ws_active = "/fragment@122/__overlay__/quat_mi2s_ws/quat_mi2s_ws_active";
-		quat_mi2s_ws_sleep = "/fragment@122/__overlay__/quat_mi2s_ws/quat_mi2s_ws_sleep";
-		quat_mi2s_sck_active = "/fragment@122/__overlay__/quat_mi2s_sck/quat_mi2s_sck_active";
-		quat_mi2s_sck_sleep = "/fragment@122/__overlay__/quat_mi2s_sck/quat_mi2s_sck_sleep";
+		ss_qupv3_se2_i2c_scl_active = "/fragment@140/__overlay__/ss_qupv3_se2_i2c_scl_active";
+		ss_qupv3_se2_i2c_sda_active = "/fragment@140/__overlay__/ss_qupv3_se2_i2c_sda_active";
+		fm_rtc6226 = "/fragment@137/__overlay__/nq@64";
+		tfa98xx_top = "/fragment@137/__overlay__/tfa98xx@35";
+		tfa98xx_bottom = "/fragment@137/__overlay__/tfa98xx@34";
+		micbias_vreg = "/fragment@136/__overlay__/micbias_gpio_regulator";
+		cdc_sen_mi2s_gpios = "/fragment@135/__overlay__/sen_mi2s_gpios";
+		tdm2_sd1_sleep = "/fragment@132/__overlay__/tdm2_sd1_sleep";
+		tdm2_sd1_active = "/fragment@132/__overlay__/tdm2_sd1_active";
+		tdm2_sd0_sleep = "/fragment@132/__overlay__/tdm2_sd0_sleep";
+		tdm2_sd0_active = "/fragment@132/__overlay__/tdm2_sd0_active";
+		tdm2_ws_sleep = "/fragment@132/__overlay__/tdm2_ws_sleep";
+		tdm2_ws_active = "/fragment@132/__overlay__/tdm2_ws_active";
+		tdm2_clk_sleep = "/fragment@132/__overlay__/tdm2_clk_sleep";
+		tdm2_clk_active = "/fragment@132/__overlay__/tdm2_clk_active";
+		mic_ldo_en_default = "/fragment@131/__overlay__/mic_ldo_en_default";
+		tfa98xx_irq_gpio_default = "/fragment@131/__overlay__/tfa98xx_irq_gpio_default";
+		tfa98xx_rst_gpio_default = "/fragment@131/__overlay__/tfa98xx_rst_gpio_default";
+		clock_audio_rx_mclk2_2x_clk = "/fragment@129/__overlay__/rx_mclk2_2x_clk";
+		clock_audio_wsa2_tx = "/fragment@129/__overlay__/wsa2_core_tx_clk";
+		clock_audio_wsa_tx = "/fragment@129/__overlay__/wsa_core_tx_clk";
+		clock_audio_tx_1 = "/fragment@129/__overlay__/tx_core_clk";
+		clock_audio_rx_tx = "/fragment@129/__overlay__/rx_core_tx_clk";
+		clock_audio_rx_1 = "/fragment@129/__overlay__/rx_core_clk";
+		clock_audio_wsa_2 = "/fragment@129/__overlay__/wsa2_core_clk";
+		clock_audio_wsa_1 = "/fragment@129/__overlay__/wsa_core_clk";
+		clock_audio_va_1 = "/fragment@129/__overlay__/va_core_clk";
+		wcd_rst_gpio = "/fragment@129/__overlay__/msm_cdc_pinctrl@54";
+		wsa2_spkr_en2 = "/fragment@129/__overlay__/wsa2_spkr_en2_pinctrl";
+		wsa2_spkr_en1 = "/fragment@129/__overlay__/wsa2_spkr_en1_pinctrl";
+		wsa_spkr_en2 = "/fragment@129/__overlay__/wsa_spkr_en2_pinctrl";
+		wsa_spkr_en1 = "/fragment@129/__overlay__/wsa_spkr_en1_pinctrl";
+		cdc_dmic67_gpios = "/fragment@127/__overlay__/cdc_dmic67_pinctrl";
+		cdc_dmic45_gpios = "/fragment@127/__overlay__/cdc_dmic45_pinctrl";
+		cdc_dmic23_gpios = "/fragment@127/__overlay__/cdc_dmic23_pinctrl";
+		cdc_dmic01_gpios = "/fragment@127/__overlay__/cdc_dmic01_pinctrl";
+		va_swr_gpios = "/fragment@127/__overlay__/tx_swr_clk_data_pinctrl";
+		rx_swr_gpios = "/fragment@127/__overlay__/rx_swr_clk_data_pinctrl";
+		wsa2_swr_gpios = "/fragment@127/__overlay__/wsa2_swr_clk_data_pinctrl";
+		wsa_swr_gpios = "/fragment@127/__overlay__/wsa_swr_clk_data_pinctrl";
+		fm_i2s0_gpios = "/fragment@127/__overlay__/fm_i2s0_pinctrl";
+		waipio_snd = "/fragment@127/__overlay__/sound";
+		wcd938x_codec = "/fragment@126/__overlay__/wcd938x-codec";
+		wcd937x_codec = "/fragment@126/__overlay__/wcd937x-codec";
+		wsa883x_2_0222 = "/fragment@126/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170222";
+		wsa883x_2_0221 = "/fragment@126/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170221";
+		swr3 = "/fragment@126/__overlay__/wsa2-macro@31E0000/wsa2_swr_master";
+		wsa2_macro = "/fragment@126/__overlay__/wsa2-macro@31E0000";
+		wsa883x_0222 = "/fragment@126/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170222";
+		wsa883x_0221 = "/fragment@126/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170221";
+		swr0 = "/fragment@126/__overlay__/wsa-macro@3240000/wsa_swr_master";
+		wsa_macro = "/fragment@126/__overlay__/wsa-macro@3240000";
+		wcd937x_rx_slave = "/fragment@126/__overlay__/rx-macro@3200000/rx_swr_master/wcd937x-rx-slave";
+		wcd938x_rx_slave = "/fragment@126/__overlay__/rx-macro@3200000/rx_swr_master/wcd938x-rx-slave";
+		swr1 = "/fragment@126/__overlay__/rx-macro@3200000/rx_swr_master";
+		rx_macro = "/fragment@126/__overlay__/rx-macro@3200000";
+		tx_macro = "/fragment@126/__overlay__/tx-macro@3220000";
+		wcd937x_tx_slave = "/fragment@126/__overlay__/va-macro@33F0000/va_swr_master/wcd937x-tx-slave";
+		wcd938x_tx_slave = "/fragment@126/__overlay__/va-macro@33F0000/va_swr_master/wcd938x-tx-slave";
+		swr2 = "/fragment@126/__overlay__/va-macro@33F0000/va_swr_master";
+		va_macro = "/fragment@126/__overlay__/va-macro@33F0000";
+		cdc_dmic67_data_sleep = "/fragment@125/__overlay__/dmic67_data_sleep";
+		cdc_dmic67_data_active = "/fragment@125/__overlay__/dmic67_data_active";
+		cdc_dmic67_clk_sleep = "/fragment@125/__overlay__/dmic67_clk_sleep";
+		cdc_dmic67_clk_active = "/fragment@125/__overlay__/dmic67_clk_active";
+		cdc_dmic45_data_sleep = "/fragment@125/__overlay__/dmic45_data_sleep";
+		cdc_dmic45_data_active = "/fragment@125/__overlay__/dmic45_data_active";
+		cdc_dmic45_clk_sleep = "/fragment@125/__overlay__/dmic45_clk_sleep";
+		cdc_dmic45_clk_active = "/fragment@125/__overlay__/dmic45_clk_active";
+		cdc_dmic23_data_sleep = "/fragment@125/__overlay__/dmic23_data_sleep";
+		cdc_dmic23_data_active = "/fragment@125/__overlay__/dmic23_data_active";
+		cdc_dmic23_clk_sleep = "/fragment@125/__overlay__/dmic23_clk_sleep";
+		cdc_dmic23_clk_active = "/fragment@125/__overlay__/dmic23_clk_active";
+		cdc_dmic01_data_sleep = "/fragment@125/__overlay__/dmic01_data_sleep";
+		cdc_dmic01_data_active = "/fragment@125/__overlay__/dmic01_data_active";
+		cdc_dmic01_clk_sleep = "/fragment@125/__overlay__/dmic01_clk_sleep";
+		cdc_dmic01_clk_active = "/fragment@125/__overlay__/dmic01_clk_active";
+		rx_swr_data1_active = "/fragment@125/__overlay__/rx_swr_data1_active";
+		rx_swr_data1_sleep = "/fragment@125/__overlay__/rx_swr_data1_sleep";
+		rx_swr_data_active = "/fragment@125/__overlay__/rx_swr_data_active";
+		rx_swr_data_sleep = "/fragment@125/__overlay__/rx_swr_data_sleep";
+		rx_swr_clk_active = "/fragment@125/__overlay__/rx_swr_clk_active";
+		rx_swr_clk_sleep = "/fragment@125/__overlay__/rx_swr_clk_sleep";
+		tx_swr_data2_active = "/fragment@125/__overlay__/tx_swr_data2_active";
+		tx_swr_data2_sleep = "/fragment@125/__overlay__/tx_swr_data2_sleep";
+		tx_swr_data1_active = "/fragment@125/__overlay__/tx_swr_data1_active";
+		tx_swr_data1_sleep = "/fragment@125/__overlay__/tx_swr_data1_sleep";
+		tx_swr_data0_active = "/fragment@125/__overlay__/tx_swr_data0_active";
+		tx_swr_data0_sleep = "/fragment@125/__overlay__/tx_swr_data0_sleep";
+		tx_swr_clk_active = "/fragment@125/__overlay__/tx_swr_clk_active";
+		tx_swr_clk_sleep = "/fragment@125/__overlay__/tx_swr_clk_sleep";
+		spkr_3_sd_n_active = "/fragment@125/__overlay__/spkr_3_sd_n/spkr_3_sd_n_active";
+		spkr_3_sd_n_sleep = "/fragment@125/__overlay__/spkr_3_sd_n/spkr_3_sd_n_sleep";
+		spkr_0_sd_n_active = "/fragment@125/__overlay__/spkr_0_sd_n/spkr_0_sd_n_active";
+		spkr_0_sd_n_sleep = "/fragment@125/__overlay__/spkr_0_sd_n/spkr_0_sd_n_sleep";
+		wsa2_swr_data_active = "/fragment@125/__overlay__/wsa2_swr_data_pin/wsa2_swr_data_active";
+		wsa2_swr_data_sleep = "/fragment@125/__overlay__/wsa2_swr_data_pin/wsa2_swr_data_sleep";
+		wsa2_swr_clk_active = "/fragment@125/__overlay__/wsa2_swr_clk_pin/wsa2_swr_clk_active";
+		wsa2_swr_clk_sleep = "/fragment@125/__overlay__/wsa2_swr_clk_pin/wsa2_swr_clk_sleep";
+		wsa_swr_data_active = "/fragment@125/__overlay__/wsa_swr_data_pin/wsa_swr_data_active";
+		wsa_swr_data_sleep = "/fragment@125/__overlay__/wsa_swr_data_pin/wsa_swr_data_sleep";
+		wsa_swr_clk_active = "/fragment@125/__overlay__/wsa_swr_clk_pin/wsa_swr_clk_active";
+		wsa_swr_clk_sleep = "/fragment@125/__overlay__/wsa_swr_clk_pin/wsa_swr_clk_sleep";
+		lpi_aux3_sd1_active = "/fragment@125/__overlay__/lpi_aux3_sd1/lpi_aux3_sd1_active";
+		lpi_aux3_sd1_sleep = "/fragment@125/__overlay__/lpi_aux3_sd1/lpi_aux3_sd1_sleep";
+		lpi_aux3_sd0_active = "/fragment@125/__overlay__/lpi_aux3_sd0/lpi_aux3_sd0_active";
+		lpi_aux3_sd0_sleep = "/fragment@125/__overlay__/lpi_aux3_sd0/lpi_aux3_sd0_sleep";
+		lpi_aux3_ws_active = "/fragment@125/__overlay__/lpi_aux3_ws/lpi_aux3_ws_active";
+		lpi_aux3_ws_sleep = "/fragment@125/__overlay__/lpi_aux3_ws/lpi_aux3_ws_sleep";
+		lpi_aux3_sck_active = "/fragment@125/__overlay__/lpi_aux3_sck/lpi_aux3_sck_active";
+		lpi_aux3_sck_sleep = "/fragment@125/__overlay__/lpi_aux3_sck/lpi_aux3_sck_sleep";
+		lpi_aux2_sd1_active = "/fragment@125/__overlay__/lpi_aux2_sd1/lpi_aux2_sd1_active";
+		lpi_aux2_sd1_sleep = "/fragment@125/__overlay__/lpi_aux2_sd1/lpi_aux2_sd1_sleep";
+		lpi_aux2_sd0_active = "/fragment@125/__overlay__/lpi_aux2_sd0/lpi_aux2_sd0_active";
+		lpi_aux2_sd0_sleep = "/fragment@125/__overlay__/lpi_aux2_sd0/lpi_aux2_sd0_sleep";
+		lpi_aux2_ws_active = "/fragment@125/__overlay__/lpi_aux2_ws/lpi_aux2_ws_active";
+		lpi_aux2_ws_sleep = "/fragment@125/__overlay__/lpi_aux2_ws/lpi_aux2_ws_sleep";
+		lpi_aux2_sck_active = "/fragment@125/__overlay__/lpi_aux2_sck/lpi_aux2_sck_active";
+		lpi_aux2_sck_sleep = "/fragment@125/__overlay__/lpi_aux2_sck/lpi_aux2_sck_sleep";
+		lpi_aux1_sd1_active = "/fragment@125/__overlay__/lpi_aux1_sd1/lpi_aux1_sd1_active";
+		lpi_aux1_sd1_sleep = "/fragment@125/__overlay__/lpi_aux1_sd1/lpi_aux1_sd1_sleep";
+		lpi_aux1_sd0_active = "/fragment@125/__overlay__/lpi_aux1_sd0/lpi_aux1_sd0_active";
+		lpi_aux1_sd0_sleep = "/fragment@125/__overlay__/lpi_aux1_sd0/lpi_aux1_sd0_sleep";
+		lpi_aux1_ws_active = "/fragment@125/__overlay__/lpi_aux1_ws/lpi_aux1_ws_active";
+		lpi_aux1_ws_sleep = "/fragment@125/__overlay__/lpi_aux1_ws/lpi_aux1_ws_sleep";
+		lpi_aux1_sck_active = "/fragment@125/__overlay__/lpi_aux1_sck/lpi_aux1_sck_active";
+		lpi_aux1_sck_sleep = "/fragment@125/__overlay__/lpi_aux1_sck/lpi_aux1_sck_sleep";
+		quat_aux_sd3_active = "/fragment@125/__overlay__/quat_aux_sd3/quat_aux_sd3_active";
+		quat_aux_sd3_sleep = "/fragment@125/__overlay__/quat_aux_sd3/quat_aux_sd3_sleep";
+		quat_aux_sd2_active = "/fragment@125/__overlay__/quat_aux_sd2/quat_aux_sd2_active";
+		quat_aux_sd2_sleep = "/fragment@125/__overlay__/quat_aux_sd2/quat_aux_sd2_sleep";
+		quat_aux_sd1_active = "/fragment@125/__overlay__/quat_aux_sd1/quat_aux_sd1_active";
+		quat_aux_sd1_sleep = "/fragment@125/__overlay__/quat_aux_sd1/quat_aux_sd1_sleep";
+		quat_aux_sd0_active = "/fragment@125/__overlay__/quat_aux_sd0/quat_aux_sd0_active";
+		quat_aux_sd0_sleep = "/fragment@125/__overlay__/quat_aux_sd0/quat_aux_sd0_sleep";
+		quat_aux_ws_active = "/fragment@125/__overlay__/quat_aux_ws/quat_aux_ws_active";
+		quat_aux_ws_sleep = "/fragment@125/__overlay__/quat_aux_ws/quat_aux_ws_sleep";
+		quat_aux_sck_active = "/fragment@125/__overlay__/quat_aux_sck/quat_aux_sck_active";
+		quat_aux_sck_sleep = "/fragment@125/__overlay__/quat_aux_sck/quat_aux_sck_sleep";
+		lpi_tdm3_sd1_active = "/fragment@125/__overlay__/lpi_tdm3_sd1/lpi_tdm3_sd1_active";
+		lpi_tdm3_sd1_sleep = "/fragment@125/__overlay__/lpi_tdm3_sd1/lpi_tdm3_sd1_sleep";
+		lpi_tdm3_sd0_active = "/fragment@125/__overlay__/lpi_tdm3_sd0/lpi_tdm3_sd0_active";
+		lpi_tdm3_sd0_sleep = "/fragment@125/__overlay__/lpi_tdm3_sd0/lpi_tdm3_sd0_sleep";
+		lpi_tdm3_ws_active = "/fragment@125/__overlay__/lpi_tdm3_ws/lpi_tdm3_ws_active";
+		lpi_tdm3_ws_sleep = "/fragment@125/__overlay__/lpi_tdm3_ws/lpi_tdm3_ws_sleep";
+		lpi_tdm3_sck_active = "/fragment@125/__overlay__/lpi_tdm3_sck/lpi_tdm3_sck_active";
+		lpi_tdm3_sck_sleep = "/fragment@125/__overlay__/lpi_tdm3_sck/lpi_tdm3_sck_sleep";
+		lpi_tdm2_sd1_active = "/fragment@125/__overlay__/lpi_tdm2_sd1/lpi_tdm2_sd1_active";
+		lpi_tdm2_sd1_sleep = "/fragment@125/__overlay__/lpi_tdm2_sd1/lpi_tdm2_sd1_sleep";
+		lpi_tdm2_sd0_active = "/fragment@125/__overlay__/lpi_tdm2_sd0/lpi_tdm2_sd0_active";
+		lpi_tdm2_sd0_sleep = "/fragment@125/__overlay__/lpi_tdm2_sd0/lpi_tdm2_sd0_sleep";
+		lpi_tdm2_ws_active = "/fragment@125/__overlay__/lpi_tdm2_ws/lpi_tdm2_ws_active";
+		lpi_tdm2_ws_sleep = "/fragment@125/__overlay__/lpi_tdm2_ws/lpi_tdm2_ws_sleep";
+		lpi_tdm2_sck_active = "/fragment@125/__overlay__/lpi_tdm2_sck/lpi_tdm2_sck_active";
+		lpi_tdm2_sck_sleep = "/fragment@125/__overlay__/lpi_tdm2_sck/lpi_tdm2_sck_sleep";
+		lpi_tdm1_sd1_active = "/fragment@125/__overlay__/lpi_tdm1_sd1/lpi_tdm1_sd1_active";
+		lpi_tdm1_sd1_sleep = "/fragment@125/__overlay__/lpi_tdm1_sd1/lpi_tdm1_sd1_sleep";
+		lpi_tdm1_sd0_active = "/fragment@125/__overlay__/lpi_tdm1_sd0/lpi_tdm1_sd0_active";
+		lpi_tdm1_sd0_sleep = "/fragment@125/__overlay__/lpi_tdm1_sd0/lpi_tdm1_sd0_sleep";
+		lpi_tdm1_ws_active = "/fragment@125/__overlay__/lpi_tdm1_ws/lpi_tdm1_ws_active";
+		lpi_tdm1_ws_sleep = "/fragment@125/__overlay__/lpi_tdm1_ws/lpi_tdm1_ws_sleep";
+		lpi_tdm1_sck_active = "/fragment@125/__overlay__/lpi_tdm1_sck/lpi_tdm1_sck_active";
+		lpi_tdm1_sck_sleep = "/fragment@125/__overlay__/lpi_tdm1_sck/lpi_tdm1_sck_sleep";
+		quat_tdm_sd3_active = "/fragment@125/__overlay__/quat_tdm_sd3/quat_tdm_sd3_active";
+		quat_tdm_sd3_sleep = "/fragment@125/__overlay__/quat_tdm_sd3/quat_tdm_sd3_sleep";
+		quat_tdm_sd2_active = "/fragment@125/__overlay__/quat_tdm_sd2/quat_tdm_sd2_active";
+		quat_tdm_sd2_sleep = "/fragment@125/__overlay__/quat_tdm_sd2/quat_tdm_sd2_sleep";
+		quat_tdm_sd1_active = "/fragment@125/__overlay__/quat_tdm_sd1/quat_tdm_sd1_active";
+		quat_tdm_sd1_sleep = "/fragment@125/__overlay__/quat_tdm_sd1/quat_tdm_sd1_sleep";
+		quat_tdm_sd0_active = "/fragment@125/__overlay__/quat_tdm_sd0/quat_tdm_sd0_active";
+		quat_tdm_sd0_sleep = "/fragment@125/__overlay__/quat_tdm_sd0/quat_tdm_sd0_sleep";
+		quat_tdm_ws_active = "/fragment@125/__overlay__/quat_tdm_ws/quat_tdm_ws_active";
+		quat_tdm_ws_sleep = "/fragment@125/__overlay__/quat_tdm_ws/quat_tdm_ws_sleep";
+		quat_tdm_sck_active = "/fragment@125/__overlay__/quat_tdm_sck/quat_tdm_sck_active";
+		quat_tdm_sck_sleep = "/fragment@125/__overlay__/quat_tdm_sck/quat_tdm_sck_sleep";
+		lpi_i2s3_sd1_active = "/fragment@125/__overlay__/lpi_i2s3_sd1/lpi_i2s3_sd1_active";
+		lpi_i2s3_sd1_sleep = "/fragment@125/__overlay__/lpi_i2s3_sd1/lpi_i2s3_sd1_sleep";
+		lpi_i2s3_sd0_active = "/fragment@125/__overlay__/lpi_i2s3_sd0/lpi_i2s3_sd0_active";
+		lpi_i2s3_sd0_sleep = "/fragment@125/__overlay__/lpi_i2s3_sd0/lpi_i2s3_sd0_sleep";
+		lpi_i2s3_ws_active = "/fragment@125/__overlay__/lpi_i2s3_ws/lpi_i2s3_ws_active";
+		lpi_i2s3_ws_sleep = "/fragment@125/__overlay__/lpi_i2s3_ws/lpi_i2s3_ws_sleep";
+		lpi_i2s3_sck_active = "/fragment@125/__overlay__/lpi_i2s3_sck/lpi_i2s3_sck_active";
+		lpi_i2s3_sck_sleep = "/fragment@125/__overlay__/lpi_i2s3_sck/lpi_i2s3_sck_sleep";
+		lpi_i2s2_sd1_active = "/fragment@125/__overlay__/lpi_i2s2_sd1/lpi_i2s2_sd1_active";
+		lpi_i2s2_sd1_sleep = "/fragment@125/__overlay__/lpi_i2s2_sd1/lpi_i2s2_sd1_sleep";
+		lpi_i2s2_sd0_active = "/fragment@125/__overlay__/lpi_i2s2_sd0/lpi_i2s2_sd0_active";
+		lpi_i2s2_sd0_sleep = "/fragment@125/__overlay__/lpi_i2s2_sd0/lpi_i2s2_sd0_sleep";
+		lpi_i2s2_ws_active = "/fragment@125/__overlay__/lpi_i2s2_ws/lpi_i2s2_ws_active";
+		lpi_i2s2_ws_sleep = "/fragment@125/__overlay__/lpi_i2s2_ws/lpi_i2s2_ws_sleep";
+		lpi_i2s2_sck_active = "/fragment@125/__overlay__/lpi_i2s2_sck/lpi_i2s2_sck_active";
+		lpi_i2s2_sck_sleep = "/fragment@125/__overlay__/lpi_i2s2_sck/lpi_i2s2_sck_sleep";
+		lpi_i2s1_sd1_active = "/fragment@125/__overlay__/lpi_i2s1_sd1/lpi_i2s1_sd1_active";
+		lpi_i2s1_sd1_sleep = "/fragment@125/__overlay__/lpi_i2s1_sd1/lpi_i2s1_sd1_sleep";
+		lpi_i2s1_sd0_active = "/fragment@125/__overlay__/lpi_i2s1_sd0/lpi_i2s1_sd0_active";
+		lpi_i2s1_sd0_sleep = "/fragment@125/__overlay__/lpi_i2s1_sd0/lpi_i2s1_sd0_sleep";
+		lpi_i2s1_ws_active = "/fragment@125/__overlay__/lpi_i2s1_ws/lpi_i2s1_ws_active";
+		lpi_i2s1_ws_sleep = "/fragment@125/__overlay__/lpi_i2s1_ws/lpi_i2s1_ws_sleep";
+		lpi_i2s1_sck_active = "/fragment@125/__overlay__/lpi_i2s1_sck/lpi_i2s1_sck_active";
+		lpi_i2s1_sck_sleep = "/fragment@125/__overlay__/lpi_i2s1_sck/lpi_i2s1_sck_sleep";
+		quat_mi2s_sd3_active = "/fragment@125/__overlay__/quat_mi2s_sd3/quat_mi2s_sd3_active";
+		quat_mi2s_sd3_sleep = "/fragment@125/__overlay__/quat_mi2s_sd3/quat_mi2s_sd3_sleep";
+		quat_mi2s_sd2_active = "/fragment@125/__overlay__/quat_mi2s_sd2/quat_mi2s_sd2_active";
+		quat_mi2s_sd2_sleep = "/fragment@125/__overlay__/quat_mi2s_sd2/quat_mi2s_sd2_sleep";
+		quat_mi2s_sd1_active = "/fragment@125/__overlay__/quat_mi2s_sd1/quat_mi2s_sd1_active";
+		quat_mi2s_sd1_sleep = "/fragment@125/__overlay__/quat_mi2s_sd1/quat_mi2s_sd1_sleep";
+		quat_mi2s_sd0_active = "/fragment@125/__overlay__/quat_mi2s_sd0/quat_mi2s_sd0_active";
+		quat_mi2s_sd0_sleep = "/fragment@125/__overlay__/quat_mi2s_sd0/quat_mi2s_sd0_sleep";
+		quat_mi2s_ws_active = "/fragment@125/__overlay__/quat_mi2s_ws/quat_mi2s_ws_active";
+		quat_mi2s_ws_sleep = "/fragment@125/__overlay__/quat_mi2s_ws/quat_mi2s_ws_sleep";
+		quat_mi2s_sck_active = "/fragment@125/__overlay__/quat_mi2s_sck/quat_mi2s_sck_active";
+		quat_mi2s_sck_sleep = "/fragment@125/__overlay__/quat_mi2s_sck/quat_mi2s_sck_sleep";
 		smd = "/fragment@smd/__overlay__/samsung_mobile_device";
 		vib_info = "/fragment@smd/__overlay__/samsung_mobile_device/vibrator_info";
 		fixed_regulator1 = "/fragment@smd/__overlay__/samsung_mobile_device/fixed_regulator@1";
@@ -11390,180 +11414,180 @@
 		dio8018_0_hw_reset = "/fragment@47/__overlay__/dio8018_0_hw_reset";
 		sec_auth_gpio_init = "/fragment@49/__overlay__/sec_auth_gpio_init";
 		sec_auth_gpio_sleep = "/fragment@49/__overlay__/sec_auth_gpio_sleep";
-		A36_S6E3FC5_AMS663FS01 = "/fragment@50/__overlay__/A36_S6E3FC5_AMS663FS01";
-		panel_a36_fs01_te_active = "/fragment@53/__overlay__/panel_a36_fs01_te_active";
-		panel_a36_fs01_te_suspend = "/fragment@53/__overlay__/panel_a36_fs01_te_suspend";
-		panel_a36_fs01_reset_active = "/fragment@54/__overlay__/panel_a36_fs01_reset_active";
-		panel_a36_fs01_reset_suspend = "/fragment@54/__overlay__/panel_a36_fs01_reset_suspend";
-		snvm_i2c_sda_active = "/fragment@55/__overlay__/snvm_i2c_sda_active";
-		snvm_i2c_scl_active = "/fragment@55/__overlay__/snvm_i2c_scl_active";
-		snvm_i2c_sda_sleep = "/fragment@55/__overlay__/snvm_i2c_sda_sleep";
-		snvm_i2c_scl_sleep = "/fragment@55/__overlay__/snvm_i2c_scl_sleep";
-		A36_ANA6710_AMS663FS02 = "/fragment@58/__overlay__/A36_ANA6710_AMS663FS02";
-		panel_a36_fs02_te_active = "/fragment@61/__overlay__/panel_a36_fs02_te_active";
-		panel_a36_fs02_te_suspend = "/fragment@61/__overlay__/panel_a36_fs02_te_suspend";
-		panel_a36_fs02_reset_active = "/fragment@62/__overlay__/panel_a36_fs02_reset_active";
-		panel_a36_fs02_reset_suspend = "/fragment@62/__overlay__/panel_a36_fs02_reset_suspend";
-		berlin_attn_irq = "/fragment@63/__overlay__/berlin_attn_irq";
-		berlin_attn_irq_suspend = "/fragment@63/__overlay__/berlin_attn_irq_suspend";
-		tsp_goodix = "/fragment@64/__overlay__/touchscreen@5d";
-		nfc_i2c_sda_active = "/fragment@67/__overlay__/nfc_i2c_sda_active";
-		nfc_i2c_scl_active = "/fragment@67/__overlay__/nfc_i2c_scl_active";
-		nfc_i2c_sda_sleep = "/fragment@67/__overlay__/nfc_i2c_sda_sleep";
-		nfc_i2c_scl_sleep = "/fragment@67/__overlay__/nfc_i2c_scl_sleep";
-		nfc = "/fragment@68/__overlay__/pn547@28";
-		ese_spi_cs_pd_gpio = "/fragment@70/__overlay__/ese_spi_cs_pd_gpio";
-		ese_spi_clk_pd_gpio = "/fragment@70/__overlay__/ese_spi_clk_pd_gpio";
-		ese_spi_mosi_pd_gpio = "/fragment@70/__overlay__/ese_spi_mosi_pd_gpio";
-		ese_spi_miso_pd_gpio = "/fragment@70/__overlay__/ese_spi_miso_pd_gpio";
-		ese_spi_cs_pu_gpio = "/fragment@70/__overlay__/ese_spi_cs_pu_gpio";
-		ese_spi_clk_pu_gpio = "/fragment@70/__overlay__/ese_spi_clk_pu_gpio";
-		ese_spi_mosi_pu_gpio = "/fragment@70/__overlay__/ese_spi_mosi_pu_gpio";
-		ese_spi_miso_pu_gpio = "/fragment@70/__overlay__/ese_spi_miso_pu_gpio";
-		ese_spi_cs_pu_func = "/fragment@70/__overlay__/ese_spi_cs_pu_func";
-		ese_spi_clk_pu_func = "/fragment@70/__overlay__/ese_spi_clk_pu_func";
-		ese_spi_mosi_pu_func = "/fragment@70/__overlay__/ese_spi_mosi_pu_func";
-		ese_spi_miso_pu_func = "/fragment@70/__overlay__/ese_spi_miso_pu_func";
-		self_display_dtsi = "/fragment@73/__overlay__/self_display_dtsi";
-		ss_mafpc_dtsi = "/fragment@74/__overlay__/ss_mafpc_dtsi";
-		sec_param = "/fragment@75/__overlay__/samsung,param";
-		sec_qcom_param = "/fragment@75/__overlay__/samsung,qcom-param";
-		sec_reloc_gpio = "/fragment@75/__overlay__/samsung,reloc_gpio";
-		sec_debug_region_pool = "/fragment@76/__overlay__/sec_debug_region_pool@8801FD000";
-		google_debug_kinfo_region = "/fragment@76/__overlay__/google_debug_kinfo_region@8801FE000";
-		sec_rst_ex_info_region = "/fragment@76/__overlay__/sec_rst_ex_info_region@8801FF000";
-		sec_log_buf_region = "/fragment@76/__overlay__/sec_log_buf_region@880200000";
-		sec_debug_bl_region = "/fragment@76/__overlay__/sec_debug_bl_region@880400000";
-		sec_pmsg_region = "/fragment@76/__overlay__/sec_pmsg_region@880900000";
-		sec_rdx_bootdev_region = "/fragment@76/__overlay__/sec_rdx_bootdev_region@880C00000";
-		sec_xbl_ramdump_mem = "/fragment@76/__overlay__/sec_xbl_ramdump@A0000000";
-		google_debug_kinfo = "/fragment@79/__overlay__/google,debug-kinfo";
-		sec_debug = "/fragment@80/__overlay__/samsung,sec_debug";
-		sec_debug_region = "/fragment@80/__overlay__/samsung,debug_region";
-		sec_vh_ipi_stop = "/fragment@80/__overlay__/samsung,ap_context-sec_vh_ipi_stop";
-		sec_qcom_sched_log = "/fragment@80/__overlay__/samsung,qcom-sched_log";
-		sec_qcom_irq_log = "/fragment@80/__overlay__/samsung,qcom-irq_log";
-		sec_qcom_irq_exit_log = "/fragment@80/__overlay__/samsung,qcom-irq_exit_log";
-		sec_fsimd_debug = "/fragment@80/__overlay__/samsung,fsimd_debug";
-		sec_reboot_cmd = "/fragment@80/__overlay__/samsung,reboot_cmd";
-		sec_qcom_reboot_cmd = "/fragment@80/__overlay__/samsung,qcom-reboot_cmd";
-		sec_upload_cause = "/fragment@80/__overlay__/samsung,upload_cause";
-		sec_qc_upload_cause = "/fragment@80/__overlay__/samsung,qcom-upload_cause";
-		sec_log_buf = "/fragment@80/__overlay__/samsung,kernel_log_buf";
-		sec_crashkey = "/fragment@80/__overlay__/samsung,crashkey";
-		sec_crashkey_user = "/fragment@80/__overlay__/samsung,crashkey-user";
-		sec_crashkey_long = "/fragment@80/__overlay__/samsung,crashkey-long";
-		sec_boot_stat = "/fragment@80/__overlay__/samsung,boot_stat";
-		sec_pmsg = "/fragment@80/__overlay__/samsung,pstore_pmsg";
-		sec_qcom_wdt_core = "/fragment@80/__overlay__/samsung,qcom-wdt_core";
-		sec_qcom_reboot_reason = "/fragment@80/__overlay__/samsung,qcom-qcom_reboot_reason";
-		sec_qcom_debug_partition = "/fragment@80/__overlay__/samsung,qcom-debug_partition";
-		sec_qcom_summary = "/fragment@80/__overlay__/samsung,qcom-summary";
-		sec_qcom_debug = "/fragment@80/__overlay__/samsung,qcom-debug";
-		sec_qcom_user_reset = "/fragment@80/__overlay__/samsung,qcom-user_reset";
-		sec_qcom_smem = "/fragment@80/__overlay__/samsung,qcom-smem";
-		sec_qcom_hw_param = "/fragment@80/__overlay__/samsung,qcom-hw_param";
-		sec_qcom_rst_exinfo = "/fragment@80/__overlay__/samsung,qcom-rst_exinfo";
-		sec_qcom_soc_id = "/fragment@80/__overlay__/samsung,qcom-soc_id";
-		sec_rdx_bootdev = "/fragment@80/__overlay__/samsung,rdx_bootdev";
-		sec_arm64_debug = "/fragment@80/__overlay__/samsung,arm64-debug";
-		qupv3_se3_hsuart_pins = "/fragment@92/__overlay__/qupv3_se3_hsuart_pins";
-		qupv3_se3_hsuart_tx_active = "/fragment@92/__overlay__/qupv3_se3_hsuart_pins/qupv3_se3_hsuart_tx_active";
-		qupv3_se3_hsuart_rx_active = "/fragment@92/__overlay__/qupv3_se3_hsuart_pins/qupv3_se3_hsuart_rx_active";
-		qupv3_se3_hsuart_tx_sleep = "/fragment@92/__overlay__/qupv3_se3_hsuart_pins/qupv3_se3_hsuart_tx_sleep";
-		qupv3_se3_hsuart_rx_sleep = "/fragment@92/__overlay__/qupv3_se3_hsuart_pins/qupv3_se3_hsuart_rx_sleep";
-		rbin = "/fragment@94/__overlay__/rbin";
-		ois_rear_wide = "/fragment@104/__overlay__/qcom,camera-ois0";
-		ois_rear = "/fragment@104/__overlay__/qcom,camera-ois0/qcom,ois@62";
-		led_flash_rear_wide = "/fragment@104/__overlay__/qcom,camera-flash0";
-		led_flash_rear_macro = "/fragment@104/__overlay__/qcom,camera-flash7";
-		eeprom_rear_wide = "/fragment@105/__overlay__/qcom,eeprom@50";
-		eeprom_front = "/fragment@105/__overlay__/qcom,eeprom@51";
-		actuator_rear_wide = "/fragment@105/__overlay__/qcom,actuator0";
-		sensor_rear_wide = "/fragment@106/__overlay__/qcom,cam-sensor@0";
-		sensor_front = "/fragment@106/__overlay__/qcom,cam-sensor@1";
-		sensor_front_full = "/fragment@106/__overlay__/qcom,cam-sensor@12";
-		sensor_rear_uw = "/fragment@107/__overlay__/qcom,cam-sensor@2";
-		sensor_rear_macro = "/fragment@107/__overlay__/qcom,cam-sensor@7";
-		eeprom_rear_uw = "/fragment@107/__overlay__/qcom,eeprom2";
-		eeprom_rear_macro = "/fragment@107/__overlay__/qcom,eeprom7";
-		bluetooth = "/fragment@110/__overlay__/bt_wcn6750\0/fragment@118/__overlay__/bt_wcn3990";
-		slim_msm = "/fragment@110/__overlay__/slim@3340000\0/fragment@118/__overlay__/slim@3340000";
-		slimbus = "/fragment@110/__overlay__/slim@3340000/ngd@1/btfmslim-driver\0/fragment@118/__overlay__/slim@3340000/ngd@1/btfmslim-driver";
-		smp2p_wlan_2_in = "/fragment@113/__overlay__/qcom,smp2p-wpss/qcom,smp2p-wlan-2-in";
-		smp2p_wlan_2_out = "/fragment@113/__overlay__/qcom,smp2p-wpss/qcom,smp2p-wlan-2-out";
-		smp2p_wlan_3_out = "/fragment@113/__overlay__/qcom,smp2p-wpss/qcom,smp2p-wlan-3-out";
-		wpss_pas = "/fragment@113/__overlay__/remoteproc-wpss@8a00000";
-		icnss2 = "/fragment@113/__overlay__/qcom,wcn6750";
-		icnss_cdev_apss = "/fragment@113/__overlay__/qcom,wcn6750/qcom,icnss_cdev1";
-		icnss_cdev_wpss = "/fragment@113/__overlay__/qcom,wcn6750/qcom,icnss_cdev2";
-		flash_led_active = "/fragment@116/__overlay__/flash_led_active";
-		flash_led_suspend = "/fragment@116/__overlay__/flash_led_suspend";
-		rcam1_mclk_active = "/fragment@116/__overlay__/rcam1_mclk_active";
-		rcam1_mclk_suspend = "/fragment@116/__overlay__/rcam1_mclk_suspend";
-		rcam1_rst_active = "/fragment@116/__overlay__/rcam1_rst_active";
-		rcam1_rst_suspend = "/fragment@116/__overlay__/rcam1_rst_suspend";
-		rcam2_mclk_active = "/fragment@116/__overlay__/rcam2_mclk_active";
-		rcam2_mclk_suspend = "/fragment@116/__overlay__/rcam2_mclk_suspend";
-		rcam2_rst_active = "/fragment@116/__overlay__/rcam2_rst_active";
-		rcam2_rst_suspend = "/fragment@116/__overlay__/rcam2_rst_suspend";
-		rcam2_vdig_active = "/fragment@116/__overlay__/rcam2_vdig_active";
-		rcam2_vdig_suspend = "/fragment@116/__overlay__/rcam2_vdig_suspend";
-		rcam3_mclk_active = "/fragment@116/__overlay__/rcam3_mclk_active";
-		rcam3_mclk_suspend = "/fragment@116/__overlay__/rcam3_mclk_suspend";
-		rcam3_rst_active = "/fragment@116/__overlay__/rcam3_rst_active";
-		rcam3_rst_suspend = "/fragment@116/__overlay__/rcam3_rst_suspend";
-		rcam3_vdig_active = "/fragment@116/__overlay__/rcam3_vdig_active";
-		rcam3_vdig_suspend = "/fragment@116/__overlay__/rcam3_vdig_suspend";
-		fcam_mclk_active = "/fragment@116/__overlay__/fcam_mclk_active";
-		fcam_mclk_suspend = "/fragment@116/__overlay__/fcam_mclk_suspend";
-		fcam_rst_active = "/fragment@116/__overlay__/fcam_rst_active";
-		fcam_rst_suspend = "/fragment@116/__overlay__/fcam_rst_suspend";
-		vois_active = "/fragment@116/__overlay__/vois_active";
-		vois_suspend = "/fragment@116/__overlay__/vois_suspend";
+		A36_S6E3FC5_AMS663FS01 = "/fragment@53/__overlay__/A36_S6E3FC5_AMS663FS01";
+		panel_a36_fs01_te_active = "/fragment@56/__overlay__/panel_a36_fs01_te_active";
+		panel_a36_fs01_te_suspend = "/fragment@56/__overlay__/panel_a36_fs01_te_suspend";
+		panel_a36_fs01_reset_active = "/fragment@57/__overlay__/panel_a36_fs01_reset_active";
+		panel_a36_fs01_reset_suspend = "/fragment@57/__overlay__/panel_a36_fs01_reset_suspend";
+		snvm_i2c_sda_active = "/fragment@58/__overlay__/snvm_i2c_sda_active";
+		snvm_i2c_scl_active = "/fragment@58/__overlay__/snvm_i2c_scl_active";
+		snvm_i2c_sda_sleep = "/fragment@58/__overlay__/snvm_i2c_sda_sleep";
+		snvm_i2c_scl_sleep = "/fragment@58/__overlay__/snvm_i2c_scl_sleep";
+		A36_ANA6710_AMS663FS02 = "/fragment@61/__overlay__/A36_ANA6710_AMS663FS02";
+		panel_a36_fs02_te_active = "/fragment@64/__overlay__/panel_a36_fs02_te_active";
+		panel_a36_fs02_te_suspend = "/fragment@64/__overlay__/panel_a36_fs02_te_suspend";
+		panel_a36_fs02_reset_active = "/fragment@65/__overlay__/panel_a36_fs02_reset_active";
+		panel_a36_fs02_reset_suspend = "/fragment@65/__overlay__/panel_a36_fs02_reset_suspend";
+		berlin_attn_irq = "/fragment@66/__overlay__/berlin_attn_irq";
+		berlin_attn_irq_suspend = "/fragment@66/__overlay__/berlin_attn_irq_suspend";
+		tsp_goodix = "/fragment@67/__overlay__/touchscreen@5d";
+		nfc_i2c_sda_active = "/fragment@70/__overlay__/nfc_i2c_sda_active";
+		nfc_i2c_scl_active = "/fragment@70/__overlay__/nfc_i2c_scl_active";
+		nfc_i2c_sda_sleep = "/fragment@70/__overlay__/nfc_i2c_sda_sleep";
+		nfc_i2c_scl_sleep = "/fragment@70/__overlay__/nfc_i2c_scl_sleep";
+		nfc = "/fragment@71/__overlay__/pn547@28";
+		ese_spi_cs_pd_gpio = "/fragment@73/__overlay__/ese_spi_cs_pd_gpio";
+		ese_spi_clk_pd_gpio = "/fragment@73/__overlay__/ese_spi_clk_pd_gpio";
+		ese_spi_mosi_pd_gpio = "/fragment@73/__overlay__/ese_spi_mosi_pd_gpio";
+		ese_spi_miso_pd_gpio = "/fragment@73/__overlay__/ese_spi_miso_pd_gpio";
+		ese_spi_cs_pu_gpio = "/fragment@73/__overlay__/ese_spi_cs_pu_gpio";
+		ese_spi_clk_pu_gpio = "/fragment@73/__overlay__/ese_spi_clk_pu_gpio";
+		ese_spi_mosi_pu_gpio = "/fragment@73/__overlay__/ese_spi_mosi_pu_gpio";
+		ese_spi_miso_pu_gpio = "/fragment@73/__overlay__/ese_spi_miso_pu_gpio";
+		ese_spi_cs_pu_func = "/fragment@73/__overlay__/ese_spi_cs_pu_func";
+		ese_spi_clk_pu_func = "/fragment@73/__overlay__/ese_spi_clk_pu_func";
+		ese_spi_mosi_pu_func = "/fragment@73/__overlay__/ese_spi_mosi_pu_func";
+		ese_spi_miso_pu_func = "/fragment@73/__overlay__/ese_spi_miso_pu_func";
+		self_display_dtsi = "/fragment@76/__overlay__/self_display_dtsi";
+		ss_mafpc_dtsi = "/fragment@77/__overlay__/ss_mafpc_dtsi";
+		sec_param = "/fragment@78/__overlay__/samsung,param";
+		sec_qcom_param = "/fragment@78/__overlay__/samsung,qcom-param";
+		sec_reloc_gpio = "/fragment@78/__overlay__/samsung,reloc_gpio";
+		sec_debug_region_pool = "/fragment@79/__overlay__/sec_debug_region_pool@8801FD000";
+		google_debug_kinfo_region = "/fragment@79/__overlay__/google_debug_kinfo_region@8801FE000";
+		sec_rst_ex_info_region = "/fragment@79/__overlay__/sec_rst_ex_info_region@8801FF000";
+		sec_log_buf_region = "/fragment@79/__overlay__/sec_log_buf_region@880200000";
+		sec_debug_bl_region = "/fragment@79/__overlay__/sec_debug_bl_region@880400000";
+		sec_pmsg_region = "/fragment@79/__overlay__/sec_pmsg_region@880900000";
+		sec_rdx_bootdev_region = "/fragment@79/__overlay__/sec_rdx_bootdev_region@880C00000";
+		sec_xbl_ramdump_mem = "/fragment@79/__overlay__/sec_xbl_ramdump@A0000000";
+		google_debug_kinfo = "/fragment@82/__overlay__/google,debug-kinfo";
+		sec_debug = "/fragment@83/__overlay__/samsung,sec_debug";
+		sec_debug_region = "/fragment@83/__overlay__/samsung,debug_region";
+		sec_vh_ipi_stop = "/fragment@83/__overlay__/samsung,ap_context-sec_vh_ipi_stop";
+		sec_qcom_sched_log = "/fragment@83/__overlay__/samsung,qcom-sched_log";
+		sec_qcom_irq_log = "/fragment@83/__overlay__/samsung,qcom-irq_log";
+		sec_qcom_irq_exit_log = "/fragment@83/__overlay__/samsung,qcom-irq_exit_log";
+		sec_fsimd_debug = "/fragment@83/__overlay__/samsung,fsimd_debug";
+		sec_reboot_cmd = "/fragment@83/__overlay__/samsung,reboot_cmd";
+		sec_qcom_reboot_cmd = "/fragment@83/__overlay__/samsung,qcom-reboot_cmd";
+		sec_upload_cause = "/fragment@83/__overlay__/samsung,upload_cause";
+		sec_qc_upload_cause = "/fragment@83/__overlay__/samsung,qcom-upload_cause";
+		sec_log_buf = "/fragment@83/__overlay__/samsung,kernel_log_buf";
+		sec_crashkey = "/fragment@83/__overlay__/samsung,crashkey";
+		sec_crashkey_user = "/fragment@83/__overlay__/samsung,crashkey-user";
+		sec_crashkey_long = "/fragment@83/__overlay__/samsung,crashkey-long";
+		sec_boot_stat = "/fragment@83/__overlay__/samsung,boot_stat";
+		sec_pmsg = "/fragment@83/__overlay__/samsung,pstore_pmsg";
+		sec_qcom_wdt_core = "/fragment@83/__overlay__/samsung,qcom-wdt_core";
+		sec_qcom_reboot_reason = "/fragment@83/__overlay__/samsung,qcom-qcom_reboot_reason";
+		sec_qcom_debug_partition = "/fragment@83/__overlay__/samsung,qcom-debug_partition";
+		sec_qcom_summary = "/fragment@83/__overlay__/samsung,qcom-summary";
+		sec_qcom_debug = "/fragment@83/__overlay__/samsung,qcom-debug";
+		sec_qcom_user_reset = "/fragment@83/__overlay__/samsung,qcom-user_reset";
+		sec_qcom_smem = "/fragment@83/__overlay__/samsung,qcom-smem";
+		sec_qcom_hw_param = "/fragment@83/__overlay__/samsung,qcom-hw_param";
+		sec_qcom_rst_exinfo = "/fragment@83/__overlay__/samsung,qcom-rst_exinfo";
+		sec_qcom_soc_id = "/fragment@83/__overlay__/samsung,qcom-soc_id";
+		sec_rdx_bootdev = "/fragment@83/__overlay__/samsung,rdx_bootdev";
+		sec_arm64_debug = "/fragment@83/__overlay__/samsung,arm64-debug";
+		qupv3_se3_hsuart_pins = "/fragment@95/__overlay__/qupv3_se3_hsuart_pins";
+		qupv3_se3_hsuart_tx_active = "/fragment@95/__overlay__/qupv3_se3_hsuart_pins/qupv3_se3_hsuart_tx_active";
+		qupv3_se3_hsuart_rx_active = "/fragment@95/__overlay__/qupv3_se3_hsuart_pins/qupv3_se3_hsuart_rx_active";
+		qupv3_se3_hsuart_tx_sleep = "/fragment@95/__overlay__/qupv3_se3_hsuart_pins/qupv3_se3_hsuart_tx_sleep";
+		qupv3_se3_hsuart_rx_sleep = "/fragment@95/__overlay__/qupv3_se3_hsuart_pins/qupv3_se3_hsuart_rx_sleep";
+		rbin = "/fragment@97/__overlay__/rbin";
+		ois_rear_wide = "/fragment@107/__overlay__/qcom,camera-ois0";
+		ois_rear = "/fragment@107/__overlay__/qcom,camera-ois0/qcom,ois@62";
+		led_flash_rear_wide = "/fragment@107/__overlay__/qcom,camera-flash0";
+		led_flash_rear_macro = "/fragment@107/__overlay__/qcom,camera-flash7";
+		eeprom_rear_wide = "/fragment@108/__overlay__/qcom,eeprom@50";
+		eeprom_front = "/fragment@108/__overlay__/qcom,eeprom@51";
+		actuator_rear_wide = "/fragment@108/__overlay__/qcom,actuator0";
+		sensor_rear_wide = "/fragment@109/__overlay__/qcom,cam-sensor@0";
+		sensor_front = "/fragment@109/__overlay__/qcom,cam-sensor@1";
+		sensor_front_full = "/fragment@109/__overlay__/qcom,cam-sensor@12";
+		sensor_rear_uw = "/fragment@110/__overlay__/qcom,cam-sensor@2";
+		sensor_rear_macro = "/fragment@110/__overlay__/qcom,cam-sensor@7";
+		eeprom_rear_uw = "/fragment@110/__overlay__/qcom,eeprom2";
+		eeprom_rear_macro = "/fragment@110/__overlay__/qcom,eeprom7";
+		bluetooth = "/fragment@113/__overlay__/bt_wcn6750\0/fragment@121/__overlay__/bt_wcn3990";
+		slim_msm = "/fragment@113/__overlay__/slim@3340000\0/fragment@121/__overlay__/slim@3340000";
+		slimbus = "/fragment@113/__overlay__/slim@3340000/ngd@1/btfmslim-driver\0/fragment@121/__overlay__/slim@3340000/ngd@1/btfmslim-driver";
+		smp2p_wlan_2_in = "/fragment@116/__overlay__/qcom,smp2p-wpss/qcom,smp2p-wlan-2-in";
+		smp2p_wlan_2_out = "/fragment@116/__overlay__/qcom,smp2p-wpss/qcom,smp2p-wlan-2-out";
+		smp2p_wlan_3_out = "/fragment@116/__overlay__/qcom,smp2p-wpss/qcom,smp2p-wlan-3-out";
+		wpss_pas = "/fragment@116/__overlay__/remoteproc-wpss@8a00000";
+		icnss2 = "/fragment@116/__overlay__/qcom,wcn6750";
+		icnss_cdev_apss = "/fragment@116/__overlay__/qcom,wcn6750/qcom,icnss_cdev1";
+		icnss_cdev_wpss = "/fragment@116/__overlay__/qcom,wcn6750/qcom,icnss_cdev2";
+		flash_led_active = "/fragment@119/__overlay__/flash_led_active";
+		flash_led_suspend = "/fragment@119/__overlay__/flash_led_suspend";
+		rcam1_mclk_active = "/fragment@119/__overlay__/rcam1_mclk_active";
+		rcam1_mclk_suspend = "/fragment@119/__overlay__/rcam1_mclk_suspend";
+		rcam1_rst_active = "/fragment@119/__overlay__/rcam1_rst_active";
+		rcam1_rst_suspend = "/fragment@119/__overlay__/rcam1_rst_suspend";
+		rcam2_mclk_active = "/fragment@119/__overlay__/rcam2_mclk_active";
+		rcam2_mclk_suspend = "/fragment@119/__overlay__/rcam2_mclk_suspend";
+		rcam2_rst_active = "/fragment@119/__overlay__/rcam2_rst_active";
+		rcam2_rst_suspend = "/fragment@119/__overlay__/rcam2_rst_suspend";
+		rcam2_vdig_active = "/fragment@119/__overlay__/rcam2_vdig_active";
+		rcam2_vdig_suspend = "/fragment@119/__overlay__/rcam2_vdig_suspend";
+		rcam3_mclk_active = "/fragment@119/__overlay__/rcam3_mclk_active";
+		rcam3_mclk_suspend = "/fragment@119/__overlay__/rcam3_mclk_suspend";
+		rcam3_rst_active = "/fragment@119/__overlay__/rcam3_rst_active";
+		rcam3_rst_suspend = "/fragment@119/__overlay__/rcam3_rst_suspend";
+		rcam3_vdig_active = "/fragment@119/__overlay__/rcam3_vdig_active";
+		rcam3_vdig_suspend = "/fragment@119/__overlay__/rcam3_vdig_suspend";
+		fcam_mclk_active = "/fragment@119/__overlay__/fcam_mclk_active";
+		fcam_mclk_suspend = "/fragment@119/__overlay__/fcam_mclk_suspend";
+		fcam_rst_active = "/fragment@119/__overlay__/fcam_rst_active";
+		fcam_rst_suspend = "/fragment@119/__overlay__/fcam_rst_suspend";
+		vois_active = "/fragment@119/__overlay__/vois_active";
+		vois_suspend = "/fragment@119/__overlay__/vois_suspend";
 	};
 
 	__fixups__ {
-		adsp_loader = "/fragment@127:target:0";
-		spkr_2_sd_n_sleep = "/fragment@126/__overlay__/wsa_spkr_en2_pinctrl:pinctrl-1:0\0/fragment@126/__overlay__/wsa2_spkr_en2_pinctrl:pinctrl-1:0";
-		spkr_2_sd_n_active = "/fragment@126/__overlay__/wsa_spkr_en2_pinctrl:pinctrl-0:0\0/fragment@126/__overlay__/wsa2_spkr_en2_pinctrl:pinctrl-0:0";
-		spkr_1_sd_n_sleep = "/fragment@126/__overlay__/wsa_spkr_en1_pinctrl:pinctrl-1:0\0/fragment@126/__overlay__/wsa2_spkr_en1_pinctrl:pinctrl-1:0";
-		spkr_1_sd_n_active = "/fragment@126/__overlay__/wsa_spkr_en1_pinctrl:pinctrl-0:0\0/fragment@126/__overlay__/wsa2_spkr_en1_pinctrl:pinctrl-0:0";
-		va_cdc_dma_0_tx = "/fragment@125:target:0";
-		pri_mi2s_sd0_sleep = "/fragment@124/__overlay__/fm_i2s0_pinctrl:pinctrl-1:8";
-		pri_mi2s_ws_sleep = "/fragment@124/__overlay__/fm_i2s0_pinctrl:pinctrl-1:4";
-		pri_mi2s_sck_sleep = "/fragment@124/__overlay__/fm_i2s0_pinctrl:pinctrl-1:0";
-		pri_mi2s_sd0_active = "/fragment@124/__overlay__/fm_i2s0_pinctrl:pinctrl-0:8";
-		pri_mi2s_ws_active = "/fragment@124/__overlay__/fm_i2s0_pinctrl:pinctrl-0:4";
-		pri_mi2s_sck_active = "/fragment@124/__overlay__/fm_i2s0_pinctrl:pinctrl-0:0";
-		adsp_variant = "/fragment@124/__overlay__/sound:nvmem-cells:0\0/fragment@127/__overlay__:nvmem-cells:0";
-		audio_gpr = "/fragment@124/__overlay__/sound:qcom,msm_audio_ssr_devs:0";
-		stub_codec = "/fragment@124/__overlay__/sound:asoc-codec:0";
-		spf_core_platform = "/fragment@124:target:0\0/fragment@132:target:0";
-		L20B = "/fragment@123/__overlay__/wcd937x-codec:cdc-vdd-buck-supply:0\0/fragment@123/__overlay__/wcd938x-codec:cdc-vdd-buck-supply:0";
-		lpass_core_hw_vote = "/fragment@123/__overlay__/va-macro@33F0000/va_swr_master:clocks:0\0/fragment@123/__overlay__/rx-macro@3200000/rx_swr_master:clocks:0\0/fragment@123/__overlay__/wsa-macro@3240000/wsa_swr_master:clocks:0\0/fragment@123/__overlay__/wsa2-macro@31E0000/wsa2_swr_master:clocks:0";
-		lpass_audio_hw_vote = "/fragment@123/__overlay__/va-macro@33F0000:clocks:0\0/fragment@123/__overlay__/va-macro@33F0000/va_swr_master:clocks:8\0/fragment@123/__overlay__/rx-macro@3200000/rx_swr_master:clocks:8\0/fragment@123/__overlay__/wsa-macro@3240000/wsa_swr_master:clocks:8\0/fragment@123/__overlay__/wsa2-macro@31E0000/wsa2_swr_master:clocks:8";
-		lpass_cdc = "/fragment@123:target:0\0/fragment@123/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170221:qcom,lpass-cdc-handle:0\0/fragment@123/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170222:qcom,lpass-cdc-handle:0\0/fragment@123/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170221:qcom,lpass-cdc-handle:0\0/fragment@123/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170222:qcom,lpass-cdc-handle:0\0/fragment@124/__overlay__/sound:asoc-codec:4\0/fragment@124/__overlay__/sound:qcom,msm_audio_ssr_devs:8\0/fragment@131:target:0";
-		lpi_tlmm = "/fragment@122:target:0\0/fragment@124/__overlay__/sound:qcom,msm_audio_ssr_devs:4\0/fragment@129:target:0";
-		nfc_enable_suspend = "/fragment@121/__overlay__/nq@28:pinctrl-1:4";
-		nfc_int_suspend = "/fragment@121/__overlay__/nq@28:pinctrl-1:0";
-		nfc_enable_active = "/fragment@121/__overlay__/nq@28:pinctrl-0:4";
-		nfc_int_active = "/fragment@121/__overlay__/nq@28:pinctrl-0:0";
-		L21B = "/fragment@121/__overlay__/nq@28:qcom,sn-vdd-1p8-supply:0\0/fragment@123/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0\0/fragment@123/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0\0/fragment@123/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0\0/fragment@123/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0\0/fragment@123/__overlay__/wcd937x-codec:cdc-vdd-rxtx-supply:0\0/fragment@123/__overlay__/wcd937x-codec:cdc-vddpx-supply:0\0/fragment@123/__overlay__/wcd938x-codec:cdc-vdd-rxtx-supply:0\0/fragment@123/__overlay__/wcd938x-codec:cdc-vddio-supply:0";
-		L1E = "/fragment@118/__overlay__/bt_wcn3990:qcom,bt-vdd-xtal-supply:0";
-		L10E = "/fragment@118/__overlay__/bt_wcn3990:qcom,bt-vdd-pa-supply:0";
-		L14B = "/fragment@118/__overlay__/bt_wcn3990:qcom,bt-vdd-core-supply:0";
-		tlmm = "/fragment@smd/__overlay__/samsung_mobile_device/fixed_regulator@1:gpio:0\0/fragment@smd/__overlay__/samsung_mobile_device/fixed_regulator@0:gpio:0\0/fragment@smd/__overlay__/samsung_mobile_device/sec-auth-ds28e30:sec_auth_ds28e30,swi_gpio:0\0/fragment@smd/__overlay__/samsung_mobile_device/sec-auth-ds28e30:ds28e30,swi_gpio:0\0/fragment@smd/__overlay__/samsung_mobile_device/isa1000_vibrator:isa1000,gpio_en:0\0/fragment@smd/__overlay__/samsung_mobile_device/sec-auth-sle956681:authon,swi_gpio:0\0/fragment@18/__overlay__:cd-gpios:0\0/fragment@21/__overlay__/goodix-berlin@0:interrupt-parent:0\0/fragment@21/__overlay__/goodix-berlin@0:goodix,reset-gpio:0\0/fragment@21/__overlay__/goodix-berlin@0:goodix,irq-gpio:0\0/fragment@21/__overlay__/goodix-berlin@0:qts,trusted-touch-vm-gpio-list:0\0/fragment@21/__overlay__/goodix-berlin@0:qts,trusted-touch-vm-gpio-list:12\0/fragment@21/__overlay__/goodix-berlin@0:qts,trusted-touch-vm-gpio-list:24\0/fragment@21/__overlay__/goodix-berlin@0:qts,trusted-touch-vm-gpio-list:36\0/fragment@21/__overlay__/goodix-berlin@0:qts,trusted-touch-vm-gpio-list:48\0/fragment@21/__overlay__/goodix-berlin@0:qts,trusted-touch-vm-gpio-list:60\0/fragment@25:target:0\0/fragment@26/__overlay__/qcom,dsi-display-primary:qcom,platform-te-gpio:0\0/fragment@31:target:0\0/fragment@32:target:0\0/fragment@model/__overlay__/i2c@50:gpios:0\0/fragment@model/__overlay__/i2c@50:gpios:12\0/fragment@model/__overlay__/i2c@50/dio8018_pmic@35:dio8018,dio8018_int:0\0/fragment@model/__overlay__/i2c@50/dio8018_pmic@35:dio8018,dio8018_reset:0\0/fragment@33:target:0\0/fragment@34:target:0\0/fragment@35/__overlay__/s2mf301@3A:s2mf301,irq-gpio:0\0/fragment@35/__overlay__/usbpd-s2mf301@3C:usbpd,usbpd_int:0\0/fragment@38:target:0\0/fragment@39:target:0\0/fragment@40/__overlay__/etspi,el7xx:etspi-ldoPin:0\0/fragment@40/__overlay__/etspi,el7xx:etspi-sleepPin:0\0/fragment@44:target:0\0/fragment@45:target:0\0/fragment@46:target:0\0/fragment@47:target:0\0/fragment@49:target:0\0/fragment@50/__overlay__/A36_S6E3FC5_AMS663FS01:qcom,platform-te-gpio:0\0/fragment@50/__overlay__/A36_S6E3FC5_AMS663FS01:qcom,platform-reset-gpio:0\0/fragment@50/__overlay__/A36_S6E3FC5_AMS663FS01/power_on_pre_lp11_seq/reset:pwr,gpio:0\0/fragment@50/__overlay__/A36_S6E3FC5_AMS663FS01/power_off_post_lp11_seq/reset:pwr,gpio:0\0/fragment@53:target:0\0/fragment@54:target:0\0/fragment@55:target:0\0/fragment@58/__overlay__/A36_ANA6710_AMS663FS02:qcom,platform-te-gpio:0\0/fragment@58/__overlay__/A36_ANA6710_AMS663FS02:qcom,platform-reset-gpio:0\0/fragment@58/__overlay__/A36_ANA6710_AMS663FS02/power_on_pre_lp11_seq/reset:pwr,gpio:0\0/fragment@58/__overlay__/A36_ANA6710_AMS663FS02/power_off_post_lp11_seq/reset:pwr,gpio:0\0/fragment@61:target:0\0/fragment@62:target:0\0/fragment@63:target:0\0/fragment@64/__overlay__/touchscreen@5d:sec,irq_gpio:0\0/fragment@64/__overlay__/touchscreen@5d:trusted-touch-vm-gpio-list:0\0/fragment@64/__overlay__/touchscreen@5d:trusted-touch-vm-gpio-list:12\0/fragment@64/__overlay__/touchscreen@5d:trusted-touch-vm-gpio-list:24\0/fragment@67:target:0\0/fragment@68/__overlay__/pn547@28:pn547,irq-gpio:0\0/fragment@68/__overlay__/pn547@28:pn547,ven-gpio:0\0/fragment@68/__overlay__/pn547@28:pn547,clk_req-gpio:0\0/fragment@69/__overlay__/nfc_platform:pn547,ven-gpio:0\0/fragment@70:target:0\0/fragment@84:target:0\0/fragment@88:target:0\0/fragment@92:target:0\0/fragment@100:target:0\0/fragment@102:target:0\0/fragment@103/__overlay__/s2mf301@3A/flash_led:flash-gpio:0\0/fragment@103/__overlay__/s2mf301@3A/flash_led:torch-gpio:0\0/fragment@104/__overlay__/qcom,camera-ois0:gpios:0\0/fragment@104/__overlay__/qcom,camera-ois0:gpios:12\0/fragment@104/__overlay__/qcom,camera-ois0/qcom,ois@62:gpios:0\0/fragment@106/__overlay__/qcom,cam-sensor@0:gpios:0\0/fragment@106/__overlay__/qcom,cam-sensor@0:gpios:12\0/fragment@106/__overlay__/qcom,cam-sensor@1:gpios:0\0/fragment@106/__overlay__/qcom,cam-sensor@1:gpios:12\0/fragment@106/__overlay__/qcom,cam-sensor@12:gpios:0\0/fragment@106/__overlay__/qcom,cam-sensor@12:gpios:12\0/fragment@107/__overlay__/qcom,cam-sensor@2:gpios:0\0/fragment@107/__overlay__/qcom,cam-sensor@2:gpios:12\0/fragment@107/__overlay__/qcom,cam-sensor@2:gpios:24\0/fragment@107/__overlay__/qcom,cam-sensor@7:gpios:0\0/fragment@107/__overlay__/qcom,cam-sensor@7:gpios:12\0/fragment@107/__overlay__/qcom,cam-sensor@7:gpios:24\0/fragment@107/__overlay__/qcom,eeprom2:gpios:0\0/fragment@107/__overlay__/qcom,eeprom2:gpios:12\0/fragment@107/__overlay__/qcom,eeprom2:gpios:24\0/fragment@107/__overlay__/qcom,eeprom7:gpios:0\0/fragment@107/__overlay__/qcom,eeprom7:gpios:12\0/fragment@107/__overlay__/qcom,eeprom7:gpios:24\0/fragment@110/__overlay__/bt_wcn6750:qcom,bt-reset-gpio:0\0/fragment@110/__overlay__/bt_wcn6750:qcom,bt-sw-ctrl-gpio:0\0/fragment@110/__overlay__/bt_wcn6750:qcom,wl-reset-gpio:0\0/fragment@111/__overlay__/nq@64:fmint-gpio:0\0/fragment@116:target:0\0/fragment@118/__overlay__/bt_wcn3990:qcom,bt-sw-ctrl-gpio:0\0/fragment@119/__overlay__/nq@64:fmint-gpio:0\0/fragment@121/__overlay__/nq@28:qcom,sn-irq:0\0/fragment@121/__overlay__/nq@28:qcom,sn-ven:0\0/fragment@121/__overlay__/nq@28:qcom,sn-clkreq:0\0/fragment@121/__overlay__/nq@28:interrupt-parent:0\0/fragment@128:target:0\0/fragment@133/__overlay__/micbias_gpio_regulator:gpio:0\0/fragment@134/__overlay__/tfa98xx@34:reset-gpio:0\0/fragment@134/__overlay__/tfa98xx@34:irq-gpio:0\0/fragment@134/__overlay__/tfa98xx@35:reset-gpio:0\0/fragment@134/__overlay__/tfa98xx@35:irq-gpio:0\0/fragment@137:target:0";
-		reserved_memory = "/fragment@0:target:0\0/fragment@28:target:0\0/fragment@76:target:0\0/fragment@94:target:0";
-		soc = "/fragment@1:target:0\0/fragment@9:target:0\0/fragment@13:target:0\0/fragment@15:target:0\0/fragment@22:target:0\0/fragment@23:target:0\0/fragment@26:target:0\0/fragment@27:target:0\0/fragment@40:target:0\0/fragment@41:target:0\0/fragment@50:target:0\0/fragment@57:target:0\0/fragment@58:target:0\0/fragment@65:target:0\0/fragment@69:target:0\0/fragment@71:target:0\0/fragment@73:target:0\0/fragment@74:target:0\0/fragment@75:target:0\0/fragment@79:target:0\0/fragment@80:target:0\0/fragment@82:target:0\0/fragment@83:target:0\0/fragment@86:target:0\0/fragment@93:target:0\0/fragment@101:target:0\0/fragment@104:target:0\0/fragment@110:target:0\0/fragment@113:target:0\0/fragment@115:target:0\0/fragment@117:target:0\0/fragment@118:target:0\0/fragment@126:target:0\0/fragment@133:target:0";
+		adsp_loader = "/fragment@130:target:0";
+		spkr_2_sd_n_sleep = "/fragment@129/__overlay__/wsa_spkr_en2_pinctrl:pinctrl-1:0\0/fragment@129/__overlay__/wsa2_spkr_en2_pinctrl:pinctrl-1:0";
+		spkr_2_sd_n_active = "/fragment@129/__overlay__/wsa_spkr_en2_pinctrl:pinctrl-0:0\0/fragment@129/__overlay__/wsa2_spkr_en2_pinctrl:pinctrl-0:0";
+		spkr_1_sd_n_sleep = "/fragment@129/__overlay__/wsa_spkr_en1_pinctrl:pinctrl-1:0\0/fragment@129/__overlay__/wsa2_spkr_en1_pinctrl:pinctrl-1:0";
+		spkr_1_sd_n_active = "/fragment@129/__overlay__/wsa_spkr_en1_pinctrl:pinctrl-0:0\0/fragment@129/__overlay__/wsa2_spkr_en1_pinctrl:pinctrl-0:0";
+		va_cdc_dma_0_tx = "/fragment@128:target:0";
+		pri_mi2s_sd0_sleep = "/fragment@127/__overlay__/fm_i2s0_pinctrl:pinctrl-1:8";
+		pri_mi2s_ws_sleep = "/fragment@127/__overlay__/fm_i2s0_pinctrl:pinctrl-1:4";
+		pri_mi2s_sck_sleep = "/fragment@127/__overlay__/fm_i2s0_pinctrl:pinctrl-1:0";
+		pri_mi2s_sd0_active = "/fragment@127/__overlay__/fm_i2s0_pinctrl:pinctrl-0:8";
+		pri_mi2s_ws_active = "/fragment@127/__overlay__/fm_i2s0_pinctrl:pinctrl-0:4";
+		pri_mi2s_sck_active = "/fragment@127/__overlay__/fm_i2s0_pinctrl:pinctrl-0:0";
+		adsp_variant = "/fragment@127/__overlay__/sound:nvmem-cells:0\0/fragment@130/__overlay__:nvmem-cells:0";
+		audio_gpr = "/fragment@127/__overlay__/sound:qcom,msm_audio_ssr_devs:0";
+		stub_codec = "/fragment@127/__overlay__/sound:asoc-codec:0";
+		spf_core_platform = "/fragment@127:target:0\0/fragment@135:target:0";
+		L20B = "/fragment@126/__overlay__/wcd937x-codec:cdc-vdd-buck-supply:0\0/fragment@126/__overlay__/wcd938x-codec:cdc-vdd-buck-supply:0";
+		lpass_core_hw_vote = "/fragment@126/__overlay__/va-macro@33F0000/va_swr_master:clocks:0\0/fragment@126/__overlay__/rx-macro@3200000/rx_swr_master:clocks:0\0/fragment@126/__overlay__/wsa-macro@3240000/wsa_swr_master:clocks:0\0/fragment@126/__overlay__/wsa2-macro@31E0000/wsa2_swr_master:clocks:0";
+		lpass_audio_hw_vote = "/fragment@126/__overlay__/va-macro@33F0000:clocks:0\0/fragment@126/__overlay__/va-macro@33F0000/va_swr_master:clocks:8\0/fragment@126/__overlay__/rx-macro@3200000/rx_swr_master:clocks:8\0/fragment@126/__overlay__/wsa-macro@3240000/wsa_swr_master:clocks:8\0/fragment@126/__overlay__/wsa2-macro@31E0000/wsa2_swr_master:clocks:8";
+		lpass_cdc = "/fragment@126:target:0\0/fragment@126/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170221:qcom,lpass-cdc-handle:0\0/fragment@126/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170222:qcom,lpass-cdc-handle:0\0/fragment@126/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170221:qcom,lpass-cdc-handle:0\0/fragment@126/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170222:qcom,lpass-cdc-handle:0\0/fragment@127/__overlay__/sound:asoc-codec:4\0/fragment@127/__overlay__/sound:qcom,msm_audio_ssr_devs:8\0/fragment@134:target:0";
+		lpi_tlmm = "/fragment@125:target:0\0/fragment@127/__overlay__/sound:qcom,msm_audio_ssr_devs:4\0/fragment@132:target:0";
+		nfc_enable_suspend = "/fragment@124/__overlay__/nq@28:pinctrl-1:4";
+		nfc_int_suspend = "/fragment@124/__overlay__/nq@28:pinctrl-1:0";
+		nfc_enable_active = "/fragment@124/__overlay__/nq@28:pinctrl-0:4";
+		nfc_int_active = "/fragment@124/__overlay__/nq@28:pinctrl-0:0";
+		L21B = "/fragment@124/__overlay__/nq@28:qcom,sn-vdd-1p8-supply:0\0/fragment@126/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0\0/fragment@126/__overlay__/wsa-macro@3240000/wsa_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0\0/fragment@126/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170221:cdc-vdd-1p8-supply:0\0/fragment@126/__overlay__/wsa2-macro@31E0000/wsa2_swr_master/wsa883x@02170222:cdc-vdd-1p8-supply:0\0/fragment@126/__overlay__/wcd937x-codec:cdc-vdd-rxtx-supply:0\0/fragment@126/__overlay__/wcd937x-codec:cdc-vddpx-supply:0\0/fragment@126/__overlay__/wcd938x-codec:cdc-vdd-rxtx-supply:0\0/fragment@126/__overlay__/wcd938x-codec:cdc-vddio-supply:0";
+		L1E = "/fragment@121/__overlay__/bt_wcn3990:qcom,bt-vdd-xtal-supply:0";
+		L10E = "/fragment@121/__overlay__/bt_wcn3990:qcom,bt-vdd-pa-supply:0";
+		L14B = "/fragment@121/__overlay__/bt_wcn3990:qcom,bt-vdd-core-supply:0";
+		tlmm = "/fragment@smd/__overlay__/samsung_mobile_device/fixed_regulator@1:gpio:0\0/fragment@smd/__overlay__/samsung_mobile_device/fixed_regulator@0:gpio:0\0/fragment@smd/__overlay__/samsung_mobile_device/sec-auth-ds28e30:sec_auth_ds28e30,swi_gpio:0\0/fragment@smd/__overlay__/samsung_mobile_device/sec-auth-ds28e30:ds28e30,swi_gpio:0\0/fragment@smd/__overlay__/samsung_mobile_device/isa1000_vibrator:isa1000,gpio_en:0\0/fragment@smd/__overlay__/samsung_mobile_device/sec-auth-sle956681:authon,swi_gpio:0\0/fragment@18/__overlay__:cd-gpios:0\0/fragment@21/__overlay__/goodix-berlin@0:interrupt-parent:0\0/fragment@21/__overlay__/goodix-berlin@0:goodix,reset-gpio:0\0/fragment@21/__overlay__/goodix-berlin@0:goodix,irq-gpio:0\0/fragment@21/__overlay__/goodix-berlin@0:qts,trusted-touch-vm-gpio-list:0\0/fragment@21/__overlay__/goodix-berlin@0:qts,trusted-touch-vm-gpio-list:12\0/fragment@21/__overlay__/goodix-berlin@0:qts,trusted-touch-vm-gpio-list:24\0/fragment@21/__overlay__/goodix-berlin@0:qts,trusted-touch-vm-gpio-list:36\0/fragment@21/__overlay__/goodix-berlin@0:qts,trusted-touch-vm-gpio-list:48\0/fragment@21/__overlay__/goodix-berlin@0:qts,trusted-touch-vm-gpio-list:60\0/fragment@25:target:0\0/fragment@26/__overlay__/qcom,dsi-display-primary:qcom,platform-te-gpio:0\0/fragment@31:target:0\0/fragment@32:target:0\0/fragment@model/__overlay__/i2c@50:gpios:0\0/fragment@model/__overlay__/i2c@50:gpios:12\0/fragment@model/__overlay__/i2c@50/dio8018_pmic@35:dio8018,dio8018_int:0\0/fragment@model/__overlay__/i2c@50/dio8018_pmic@35:dio8018,dio8018_reset:0\0/fragment@33:target:0\0/fragment@34:target:0\0/fragment@35/__overlay__/s2mf301@3A:s2mf301,irq-gpio:0\0/fragment@35/__overlay__/usbpd-s2mf301@3C:usbpd,usbpd_int:0\0/fragment@38:target:0\0/fragment@39:target:0\0/fragment@40/__overlay__/etspi,el7xx:etspi-ldoPin:0\0/fragment@40/__overlay__/etspi,el7xx:etspi-sleepPin:0\0/fragment@44:target:0\0/fragment@45:target:0\0/fragment@46:target:0\0/fragment@47:target:0\0/fragment@49:target:0\0/fragment@53/__overlay__/A36_S6E3FC5_AMS663FS01:qcom,platform-te-gpio:0\0/fragment@53/__overlay__/A36_S6E3FC5_AMS663FS01:qcom,platform-reset-gpio:0\0/fragment@53/__overlay__/A36_S6E3FC5_AMS663FS01/power_on_pre_lp11_seq/reset:pwr,gpio:0\0/fragment@53/__overlay__/A36_S6E3FC5_AMS663FS01/power_off_post_lp11_seq/reset:pwr,gpio:0\0/fragment@56:target:0\0/fragment@57:target:0\0/fragment@58:target:0\0/fragment@61/__overlay__/A36_ANA6710_AMS663FS02:qcom,platform-te-gpio:0\0/fragment@61/__overlay__/A36_ANA6710_AMS663FS02:qcom,platform-reset-gpio:0\0/fragment@61/__overlay__/A36_ANA6710_AMS663FS02/power_on_pre_lp11_seq/reset:pwr,gpio:0\0/fragment@61/__overlay__/A36_ANA6710_AMS663FS02/power_off_post_lp11_seq/reset:pwr,gpio:0\0/fragment@64:target:0\0/fragment@65:target:0\0/fragment@66:target:0\0/fragment@67/__overlay__/touchscreen@5d:sec,irq_gpio:0\0/fragment@67/__overlay__/touchscreen@5d:trusted-touch-vm-gpio-list:0\0/fragment@67/__overlay__/touchscreen@5d:trusted-touch-vm-gpio-list:12\0/fragment@67/__overlay__/touchscreen@5d:trusted-touch-vm-gpio-list:24\0/fragment@70:target:0\0/fragment@71/__overlay__/pn547@28:pn547,irq-gpio:0\0/fragment@71/__overlay__/pn547@28:pn547,ven-gpio:0\0/fragment@71/__overlay__/pn547@28:pn547,clk_req-gpio:0\0/fragment@72/__overlay__/nfc_platform:pn547,ven-gpio:0\0/fragment@73:target:0\0/fragment@87:target:0\0/fragment@91:target:0\0/fragment@95:target:0\0/fragment@103:target:0\0/fragment@105:target:0\0/fragment@106/__overlay__/s2mf301@3A/flash_led:flash-gpio:0\0/fragment@106/__overlay__/s2mf301@3A/flash_led:torch-gpio:0\0/fragment@107/__overlay__/qcom,camera-ois0:gpios:0\0/fragment@107/__overlay__/qcom,camera-ois0:gpios:12\0/fragment@107/__overlay__/qcom,camera-ois0/qcom,ois@62:gpios:0\0/fragment@109/__overlay__/qcom,cam-sensor@0:gpios:0\0/fragment@109/__overlay__/qcom,cam-sensor@0:gpios:12\0/fragment@109/__overlay__/qcom,cam-sensor@1:gpios:0\0/fragment@109/__overlay__/qcom,cam-sensor@1:gpios:12\0/fragment@109/__overlay__/qcom,cam-sensor@12:gpios:0\0/fragment@109/__overlay__/qcom,cam-sensor@12:gpios:12\0/fragment@110/__overlay__/qcom,cam-sensor@2:gpios:0\0/fragment@110/__overlay__/qcom,cam-sensor@2:gpios:12\0/fragment@110/__overlay__/qcom,cam-sensor@2:gpios:24\0/fragment@110/__overlay__/qcom,cam-sensor@7:gpios:0\0/fragment@110/__overlay__/qcom,cam-sensor@7:gpios:12\0/fragment@110/__overlay__/qcom,cam-sensor@7:gpios:24\0/fragment@110/__overlay__/qcom,eeprom2:gpios:0\0/fragment@110/__overlay__/qcom,eeprom2:gpios:12\0/fragment@110/__overlay__/qcom,eeprom2:gpios:24\0/fragment@110/__overlay__/qcom,eeprom7:gpios:0\0/fragment@110/__overlay__/qcom,eeprom7:gpios:12\0/fragment@110/__overlay__/qcom,eeprom7:gpios:24\0/fragment@113/__overlay__/bt_wcn6750:qcom,bt-reset-gpio:0\0/fragment@113/__overlay__/bt_wcn6750:qcom,bt-sw-ctrl-gpio:0\0/fragment@113/__overlay__/bt_wcn6750:qcom,wl-reset-gpio:0\0/fragment@114/__overlay__/nq@64:fmint-gpio:0\0/fragment@119:target:0\0/fragment@121/__overlay__/bt_wcn3990:qcom,bt-sw-ctrl-gpio:0\0/fragment@122/__overlay__/nq@64:fmint-gpio:0\0/fragment@124/__overlay__/nq@28:qcom,sn-irq:0\0/fragment@124/__overlay__/nq@28:qcom,sn-ven:0\0/fragment@124/__overlay__/nq@28:qcom,sn-clkreq:0\0/fragment@124/__overlay__/nq@28:interrupt-parent:0\0/fragment@131:target:0\0/fragment@136/__overlay__/micbias_gpio_regulator:gpio:0\0/fragment@137/__overlay__/tfa98xx@34:reset-gpio:0\0/fragment@137/__overlay__/tfa98xx@34:irq-gpio:0\0/fragment@137/__overlay__/tfa98xx@35:reset-gpio:0\0/fragment@137/__overlay__/tfa98xx@35:irq-gpio:0\0/fragment@140:target:0";
+		reserved_memory = "/fragment@0:target:0\0/fragment@28:target:0\0/fragment@79:target:0\0/fragment@97:target:0";
+		soc = "/fragment@1:target:0\0/fragment@9:target:0\0/fragment@13:target:0\0/fragment@15:target:0\0/fragment@22:target:0\0/fragment@23:target:0\0/fragment@26:target:0\0/fragment@27:target:0\0/fragment@40:target:0\0/fragment@41:target:0\0/fragment@53:target:0\0/fragment@60:target:0\0/fragment@61:target:0\0/fragment@68:target:0\0/fragment@72:target:0\0/fragment@74:target:0\0/fragment@76:target:0\0/fragment@77:target:0\0/fragment@78:target:0\0/fragment@82:target:0\0/fragment@83:target:0\0/fragment@85:target:0\0/fragment@86:target:0\0/fragment@89:target:0\0/fragment@96:target:0\0/fragment@104:target:0\0/fragment@107:target:0\0/fragment@113:target:0\0/fragment@116:target:0\0/fragment@118:target:0\0/fragment@120:target:0\0/fragment@121:target:0\0/fragment@129:target:0\0/fragment@136:target:0";
 		spmi_bus = "/fragment@2:target:0\0/fragment@3:target:0\0/fragment@5:target:0\0/fragment@7:target:0";
 		thermal_zones = "/fragment@4:target:0\0/fragment@6:target:0\0/fragment@8:target:0\0/fragment@10:target:0\0/fragment@14:target:0\0/fragment@48:target:0";
 		rpmhcc = "/fragment@5/__overlay__/qcom,pm6150l@4/clock-controller@5b00:clocks:0\0/fragment@22/__overlay__/qcom,mdss_dsi_ctrl0@ae94000:clocks:48\0/fragment@23/__overlay__/qcom,dp_display@ae90000:clocks:8";
-		gcc = "/fragment@11:target:0\0/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:clocks:0\0/fragment@23/__overlay__/qcom,dp_display@ae90000:clocks:16\0/fragment@23/__overlay__/qcom,dp_display@ae90000:clocks:24\0/fragment@91/__overlay__/qcom,qup_hsuart@98c000:clocks:0";
-		qupv3_se2_i2c = "/fragment@11/__overlay__:qcom,critical-devices:0\0/fragment@12:target:0\0/fragment@87:target:0\0/fragment@111:target:0\0/fragment@119:target:0\0/fragment@134:target:0\0/fragment@136:target:0";
-		S8B = "/fragment@12/__overlay__/pm8010i@9/qcom,pm8010i-regulator:vdd_l1_l2-supply:0\0/fragment@12/__overlay__/pm8010j@d/qcom,pm8010j-regulator:vdd_l1_l2-supply:0\0/fragment@110/__overlay__/bt_wcn6750:qcom,bt-vdd-rfa2-supply:0\0/fragment@113/__overlay__/qcom,wcn6750:vdd-1.3-rfa-supply:0";
-		BOB = "/fragment@12/__overlay__/pm8010i@9/qcom,pm8010i-regulator:vdd_l3_l4-supply:0\0/fragment@12/__overlay__/pm8010i@9/qcom,pm8010i-regulator:vdd_l5-supply:0\0/fragment@12/__overlay__/pm8010i@9/qcom,pm8010i-regulator:vdd_l6-supply:0\0/fragment@12/__overlay__/pm8010i@9/qcom,pm8010i-regulator:vdd_l7-supply:0\0/fragment@12/__overlay__/pm8010j@d/qcom,pm8010j-regulator:vdd_l5-supply:0\0/fragment@12/__overlay__/pm8010j@d/qcom,pm8010j-regulator:vdd_l6-supply:0\0/fragment@12/__overlay__/pm8010j@d/qcom,pm8010j-regulator:vdd_l7-supply:0\0/fragment@123/__overlay__/wcd937x-codec:cdc-vdd-mic-bias-supply:0\0/fragment@123/__overlay__/wcd938x-codec:cdc-vdd-mic-bias-supply:0";
-		S8E = "/fragment@12/__overlay__/pm8010j@d/qcom,pm8010j-regulator:vdd_l3_l4-supply:0\0/fragment@20/__overlay__:qcom,vccq2-parent-supply:0\0/fragment@110/__overlay__/bt_wcn6750:qcom,bt-vdd-rfa1-supply:0\0/fragment@113/__overlay__/qcom,wcn6750:vdd-1.8-xo-supply:0";
+		gcc = "/fragment@11:target:0\0/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:clocks:0\0/fragment@23/__overlay__/qcom,dp_display@ae90000:clocks:16\0/fragment@23/__overlay__/qcom,dp_display@ae90000:clocks:24\0/fragment@94/__overlay__/qcom,qup_hsuart@98c000:clocks:0";
+		qupv3_se2_i2c = "/fragment@11/__overlay__:qcom,critical-devices:0\0/fragment@12:target:0\0/fragment@90:target:0\0/fragment@114:target:0\0/fragment@122:target:0\0/fragment@137:target:0\0/fragment@139:target:0";
+		S8B = "/fragment@12/__overlay__/pm8010i@9/qcom,pm8010i-regulator:vdd_l1_l2-supply:0\0/fragment@12/__overlay__/pm8010j@d/qcom,pm8010j-regulator:vdd_l1_l2-supply:0\0/fragment@113/__overlay__/bt_wcn6750:qcom,bt-vdd-rfa2-supply:0\0/fragment@116/__overlay__/qcom,wcn6750:vdd-1.3-rfa-supply:0";
+		BOB = "/fragment@12/__overlay__/pm8010i@9/qcom,pm8010i-regulator:vdd_l3_l4-supply:0\0/fragment@12/__overlay__/pm8010i@9/qcom,pm8010i-regulator:vdd_l5-supply:0\0/fragment@12/__overlay__/pm8010i@9/qcom,pm8010i-regulator:vdd_l6-supply:0\0/fragment@12/__overlay__/pm8010i@9/qcom,pm8010i-regulator:vdd_l7-supply:0\0/fragment@12/__overlay__/pm8010j@d/qcom,pm8010j-regulator:vdd_l5-supply:0\0/fragment@12/__overlay__/pm8010j@d/qcom,pm8010j-regulator:vdd_l6-supply:0\0/fragment@12/__overlay__/pm8010j@d/qcom,pm8010j-regulator:vdd_l7-supply:0\0/fragment@126/__overlay__/wcd937x-codec:cdc-vdd-mic-bias-supply:0\0/fragment@126/__overlay__/wcd938x-codec:cdc-vdd-mic-bias-supply:0";
+		S8E = "/fragment@12/__overlay__/pm8010j@d/qcom,pm8010j-regulator:vdd_l3_l4-supply:0\0/fragment@20/__overlay__:qcom,vccq2-parent-supply:0\0/fragment@113/__overlay__/bt_wcn6750:qcom,bt-vdd-rfa1-supply:0\0/fragment@116/__overlay__/qcom,wcn6750:vdd-1.8-xo-supply:0";
 		modem_lte_dsc = "/fragment@14/__overlay__/pm6150l-bcl-lvl0/cooling-maps/vph_lte0:cooling-device:0\0/fragment@14/__overlay__/pm6150l-bcl-lvl1/cooling-maps/vph_lte1:cooling-device:0\0/fragment@14/__overlay__/pm6150l_tz/cooling-maps/pm6150l_lte:cooling-device:0";
 		modem_nr_scg_dsc = "/fragment@14/__overlay__/pm6150l-bcl-lvl0/cooling-maps/vph_nr0_scg:cooling-device:0\0/fragment@14/__overlay__/pm6150l-bcl-lvl1/cooling-maps/vph_nr1_scg:cooling-device:0\0/fragment@14/__overlay__/pm6150l_tz/cooling-maps/pm6150l_nr:cooling-device:0";
 		modem_nr_dsc = "/fragment@14/__overlay__/pm6150l-bcl-lvl0/cooling-maps/vph_nr0:cooling-device:0\0/fragment@14/__overlay__/pm6150l-bcl-lvl1/cooling-maps/vph_nr1:cooling-device:0";
@@ -11576,17 +11600,17 @@
 		cpu2_pause = "/fragment@14/__overlay__/pm6150l_tz/cooling-maps/pm6150l_cpu2:cooling-device:0";
 		cpu3_pause = "/fragment@14/__overlay__/pm6150l_tz/cooling-maps/pm6150l_cpu3:cooling-device:0";
 		APC1_pause = "/fragment@14/__overlay__/pm6150l_tz/cooling-maps/pm6150l_apc1:cooling-device:0";
-		usb2_phy0 = "/fragment@16:target:0\0/fragment@109:target:0";
-		sdhc_1 = "/fragment@17:target:0\0/fragment@98:target:0";
+		usb2_phy0 = "/fragment@16:target:0\0/fragment@112:target:0";
+		sdhc_1 = "/fragment@17:target:0\0/fragment@101:target:0";
 		L24B = "/fragment@17/__overlay__:vdd-supply:0\0/fragment@20/__overlay__:vcc-supply:0";
 		L19B = "/fragment@17/__overlay__:vdd-io-supply:0\0/fragment@20/__overlay__:vccq2-supply:0";
 		sdc1_on = "/fragment@17/__overlay__:pinctrl-0:0";
 		sdc1_off = "/fragment@17/__overlay__:pinctrl-1:0";
-		sdhc_2 = "/fragment@18:target:0\0/fragment@99:target:0";
+		sdhc_2 = "/fragment@18:target:0\0/fragment@50:target:0\0/fragment@102:target:0";
 		L9E = "/fragment@18/__overlay__:vdd-supply:0";
 		L6E = "/fragment@18/__overlay__:vdd-io-supply:0";
-		sdc2_on = "/fragment@18/__overlay__:pinctrl-0:0";
-		sdc2_off = "/fragment@18/__overlay__:pinctrl-1:0";
+		sdc2_on = "/fragment@18/__overlay__:pinctrl-0:0\0/fragment@51:target:0";
+		sdc2_off = "/fragment@18/__overlay__:pinctrl-1:0\0/fragment@52:target:0";
 		ufsphy_mem = "/fragment@19:target:0";
 		L5B = "/fragment@19/__overlay__:vdda-phy-supply:0\0/fragment@22/__overlay__/qcom,mdss_dsi_phy0@ae94900:vdda-0p9-supply:0\0/fragment@23/__overlay__/qcom,dp_display@ae90000:vdda_usb-0p9-supply:0";
 		L16B = "/fragment@19/__overlay__:vdda-pll-supply:0\0/fragment@22/__overlay__/qcom,mdss_dsi_ctrl0@ae94000:vdda-1p2-supply:0\0/fragment@23/__overlay__/qcom,dp_display@ae90000:vdda-1p2-supply:0";
@@ -11594,7 +11618,7 @@
 		gcc_ufs_phy_gdsc = "/fragment@20/__overlay__:vdd-hba-supply:0";
 		L13B = "/fragment@20/__overlay__:vccq-supply:0\0/fragment@20/__overlay__:qcom,vddp-ref-clk-supply:0";
 		boot_config = "/fragment@20/__overlay__:nvmem-cells:4";
-		qupv3_se9_spi = "/fragment@21:target:0\0/fragment@66:target:0";
+		qupv3_se9_spi = "/fragment@21:target:0\0/fragment@69:target:0";
 		L28B = "/fragment@21/__overlay__/goodix-berlin@0:avdd-supply:0";
 		ts_spi_active = "/fragment@21/__overlay__/goodix-berlin@0:pinctrl-0:0";
 		ts_spi_int_suspend = "/fragment@21/__overlay__/goodix-berlin@0:pinctrl-1:0";
@@ -11602,56 +11626,56 @@
 		ts_spi_release = "/fragment@21/__overlay__/goodix-berlin@0:pinctrl-2:0";
 		dispcc = "/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:clocks:8\0/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:clocks:16\0/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:clocks:24\0/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:clocks:32\0/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:clocks:40\0/fragment@22/__overlay__/qcom,mdss_dsi_ctrl0@ae94000:clocks:0\0/fragment@22/__overlay__/qcom,mdss_dsi_ctrl0@ae94000:clocks:8\0/fragment@22/__overlay__/qcom,mdss_dsi_ctrl0@ae94000:clocks:16\0/fragment@22/__overlay__/qcom,mdss_dsi_ctrl0@ae94000:clocks:24\0/fragment@22/__overlay__/qcom,mdss_dsi_ctrl0@ae94000:clocks:32\0/fragment@22/__overlay__/qcom,mdss_dsi_ctrl0@ae94000:clocks:40\0/fragment@23/__overlay__/qcom,dp_display@ae90000:clocks:0\0/fragment@23/__overlay__/qcom,dp_display@ae90000:clocks:32\0/fragment@23/__overlay__/qcom,dp_display@ae90000:clocks:40\0/fragment@23/__overlay__/qcom,dp_display@ae90000:clocks:56\0/fragment@23/__overlay__/qcom,dp_display@ae90000:clocks:64\0/fragment@23/__overlay__/qcom,dp_display@ae90000:clocks:80\0/fragment@23/__overlay__/qcom,dp_display@ae90000:clocks:88\0/fragment@23/__overlay__/qcom,dp_display@ae90000:clocks:96\0/fragment@23/__overlay__/qcom,sde_rscc@af20000:clocks:0\0/fragment@23/__overlay__/qcom,sde_rscc@af20000:clocks:8\0/fragment@23/__overlay__/qcom,sde_rscc@af20000:clocks:16\0/fragment@26/__overlay__/qcom,dsi-display-primary:clocks:16";
 		mmss_noc = "/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:interconnects:0\0/fragment@23/__overlay__/qcom,sde_rscc@af20000:interconnects:0";
-		gem_noc = "/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:interconnects:8\0/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:interconnects:32\0/fragment@91/__overlay__/qcom,qup_hsuart@98c000:interconnects:24";
-		mc_virt = "/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:interconnects:16\0/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:interconnects:24\0/fragment@23/__overlay__/qcom,sde_rscc@af20000:interconnects:8\0/fragment@91/__overlay__/qcom,qup_hsuart@98c000:interconnects:40";
+		gem_noc = "/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:interconnects:8\0/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:interconnects:32\0/fragment@94/__overlay__/qcom,qup_hsuart@98c000:interconnects:24";
+		mc_virt = "/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:interconnects:16\0/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:interconnects:24\0/fragment@23/__overlay__/qcom,sde_rscc@af20000:interconnects:8\0/fragment@94/__overlay__/qcom,qup_hsuart@98c000:interconnects:40";
 		cnoc2 = "/fragment@22/__overlay__/qcom,mdss_mdp@ae00000:interconnects:40";
 		usb_qmp_dp_phy = "/fragment@23/__overlay__/qcom,dp_display@ae90000:usb-phy:0";
-		fsa4480 = "/fragment@23/__overlay__/qcom,dp_display@ae90000:qcom,dp-aux-switch:0\0/fragment@135:target:0";
+		fsa4480 = "/fragment@23/__overlay__/qcom,dp_display@ae90000:qcom,dp-aux-switch:0\0/fragment@138:target:0";
 		altmode = "/fragment@23/__overlay__/qcom,dp_display@ae90000:qcom,altmode-dev:0";
-		usb0 = "/fragment@23/__overlay__/qcom,dp_display@ae90000:usb-controller:0\0/fragment@89:target:0\0/fragment@108:target:0";
+		usb0 = "/fragment@23/__overlay__/qcom,dp_display@ae90000:usb-controller:0\0/fragment@92:target:0\0/fragment@111:target:0";
 		L7B = "/fragment@23/__overlay__/qcom,dp_display@ae90000:vdda-0p9-supply:0";
 		VDD_MXA_LEVEL = "/fragment@23/__overlay__/qcom,dp_display@ae90000:vdd_mx-supply:0";
 		disp_cc_mdss_core_gdsc = "/fragment@23/__overlay__/qcom,sde_rscc@af20000:vdd-supply:0";
-		apps_smmu = "/fragment@23/__overlay__/qcom,smmu_sde_unsec_cb:iommus:0\0/fragment@23/__overlay__/qcom,smmu_sde_sec_cb:iommus:0\0/fragment@23/__overlay__/qcom,smmu_sde_sec_cb:iommus:12\0/fragment@113/__overlay__/qcom,wcn6750:iommus:0";
+		apps_smmu = "/fragment@23/__overlay__/qcom,smmu_sde_unsec_cb:iommus:0\0/fragment@23/__overlay__/qcom,smmu_sde_sec_cb:iommus:0\0/fragment@23/__overlay__/qcom,smmu_sde_sec_cb:iommus:12\0/fragment@116/__overlay__/qcom,wcn6750:iommus:0";
 		disp_rsc_drv0 = "/fragment@24:target:0";
-		pm6450_l20 = "/fragment@29:target:0\0/fragment@64/__overlay__/touchscreen@5d:tsp_io_ldo-supply:0";
-		pm6450_l28 = "/fragment@30:target:0\0/fragment@64/__overlay__/touchscreen@5d:tsp_avdd_ldo-supply:0";
-		qupv3_se4_i2c = "/fragment@35:target:0\0/fragment@36:target:0\0/fragment@37:target:0\0/fragment@103:target:0";
-		pm6150l_l1 = "/fragment@42:target:0\0/fragment@51:target:0\0/fragment@59:target:0";
-		pm6150l_l4 = "/fragment@43:target:0\0/fragment@52:target:0\0/fragment@60:target:0";
-		qupv3_se7_i2c = "/fragment@56:target:0";
-		qupv3_se9_i2c = "/fragment@64:target:0";
-		qupv3_se6_i2c = "/fragment@68:target:0\0/fragment@121:target:0";
-		qupv3_se1_spi = "/fragment@72:target:0";
-		ramoops_mem = "/fragment@77:target:0";
-		kinfo_mem = "/fragment@78:target:0";
-		tmc_etr = "/fragment@81:target:0";
-		adsp_pas = "/fragment@85:target:0";
-		L8E = "/fragment@85/__overlay__:sensor_vdd-supply:0";
-		aliases = "/fragment@90:target:0\0/fragment@130:target:0";
-		qupv3_0 = "/fragment@91:target:0";
-		clk_virt = "/fragment@91/__overlay__/qcom,qup_hsuart@98c000:interconnects:0\0/fragment@91/__overlay__/qcom,qup_hsuart@98c000:interconnects:8";
-		system_noc = "/fragment@91/__overlay__/qcom,qup_hsuart@98c000:interconnects:16";
-		aggre1_noc = "/fragment@91/__overlay__/qcom,qup_hsuart@98c000:interconnects:32";
-		adsp_mem = "/fragment@95:target:0";
-		qseecom_mem = "/fragment@96:target:0";
-		qseecom_ta_mem = "/fragment@97:target:0";
-		qupv3_se0_i2c = "/fragment@105:target:0";
-		cam_cci0 = "/fragment@106:target:0";
-		cam_cc_camss_top_gdsc = "/fragment@106/__overlay__/qcom,cam-sensor@0:cam_clk-supply:0\0/fragment@106/__overlay__/qcom,cam-sensor@1:cam_clk-supply:0\0/fragment@106/__overlay__/qcom,cam-sensor@12:cam_clk-supply:0\0/fragment@107/__overlay__/qcom,cam-sensor@2:cam_clk-supply:0\0/fragment@107/__overlay__/qcom,cam-sensor@7:cam_clk-supply:0\0/fragment@107/__overlay__/qcom,eeprom2:cam_clk-supply:0\0/fragment@107/__overlay__/qcom,eeprom7:cam_clk-supply:0";
-		camcc = "/fragment@106/__overlay__/qcom,cam-sensor@0:clocks:0\0/fragment@106/__overlay__/qcom,cam-sensor@1:clocks:0\0/fragment@106/__overlay__/qcom,cam-sensor@12:clocks:0\0/fragment@107/__overlay__/qcom,cam-sensor@2:clocks:0\0/fragment@107/__overlay__/qcom,cam-sensor@7:clocks:0\0/fragment@107/__overlay__/qcom,eeprom2:clocks:0\0/fragment@107/__overlay__/qcom,eeprom7:clocks:0";
-		cam_cci1 = "/fragment@107:target:0";
-		bt_en_sleep = "/fragment@110/__overlay__/bt_wcn6750:pinctrl-0:0";
-		L22B = "/fragment@110/__overlay__/bt_wcn6750:qcom,bt-vdd-io-supply:0\0/fragment@111/__overlay__/nq@64:vio-supply:0\0/fragment@118/__overlay__/bt_wcn3990:qcom,bt-vdd-io-supply:0\0/fragment@119/__overlay__/nq@64:vio-supply:0";
-		S7B = "/fragment@110/__overlay__/bt_wcn6750:qcom,bt-vdd-aon-supply:0\0/fragment@110/__overlay__/bt_wcn6750:qcom,bt-vdd-dig-supply:0\0/fragment@110/__overlay__/bt_wcn6750:qcom,bt-vdd-rfacmn-supply:0\0/fragment@110/__overlay__/bt_wcn6750:qcom,bt-vdd-rfa-0p8-supply:0\0/fragment@113/__overlay__/qcom,wcn6750:vdd-cx-mx-supply:0";
-		S9B = "/fragment@110/__overlay__/bt_wcn6750:qcom,bt-vdd-ipa-2p2-supply:0";
-		L5E = "/fragment@111/__overlay__/nq@64:vdd-supply:0\0/fragment@119/__overlay__/nq@64:vdd-supply:0";
-		qupv3_se11_4uart = "/fragment@112:target:0\0/fragment@120:target:0";
-		wlan_fw_mem = "/fragment@113/__overlay__/qcom,wcn6750:qcom,wlan-msa-fixed-region:0";
-		smp2p_wlan_1_out = "/fragment@113/__overlay__/qcom,wcn6750:qcom,smem-states:0";
-		qmp_aop = "/fragment@113/__overlay__/qcom,wcn6750:mboxes:0";
-		smp2p_wlan_1_in = "/fragment@113/__overlay__/qcom,wcn6750/qcom,smp2p_map_wlan_1_in:interrupts-extended:0\0/fragment@113/__overlay__/qcom,wcn6750/qcom,smp2p_map_wlan_1_in:interrupts-extended:12";
-		pm6150l_s8 = "/fragment@114:target:0";
+		pm6450_l20 = "/fragment@29:target:0\0/fragment@67/__overlay__/touchscreen@5d:tsp_io_ldo-supply:0";
+		pm6450_l28 = "/fragment@30:target:0\0/fragment@67/__overlay__/touchscreen@5d:tsp_avdd_ldo-supply:0";
+		qupv3_se4_i2c = "/fragment@35:target:0\0/fragment@36:target:0\0/fragment@37:target:0\0/fragment@106:target:0";
+		pm6150l_l1 = "/fragment@42:target:0\0/fragment@54:target:0\0/fragment@62:target:0";
+		pm6150l_l4 = "/fragment@43:target:0\0/fragment@55:target:0\0/fragment@63:target:0";
+		qupv3_se7_i2c = "/fragment@59:target:0";
+		qupv3_se9_i2c = "/fragment@67:target:0";
+		qupv3_se6_i2c = "/fragment@71:target:0\0/fragment@124:target:0";
+		qupv3_se1_spi = "/fragment@75:target:0";
+		ramoops_mem = "/fragment@80:target:0";
+		kinfo_mem = "/fragment@81:target:0";
+		tmc_etr = "/fragment@84:target:0";
+		adsp_pas = "/fragment@88:target:0";
+		L8E = "/fragment@88/__overlay__:sensor_vdd-supply:0";
+		aliases = "/fragment@93:target:0\0/fragment@133:target:0";
+		qupv3_0 = "/fragment@94:target:0";
+		clk_virt = "/fragment@94/__overlay__/qcom,qup_hsuart@98c000:interconnects:0\0/fragment@94/__overlay__/qcom,qup_hsuart@98c000:interconnects:8";
+		system_noc = "/fragment@94/__overlay__/qcom,qup_hsuart@98c000:interconnects:16";
+		aggre1_noc = "/fragment@94/__overlay__/qcom,qup_hsuart@98c000:interconnects:32";
+		adsp_mem = "/fragment@98:target:0";
+		qseecom_mem = "/fragment@99:target:0";
+		qseecom_ta_mem = "/fragment@100:target:0";
+		qupv3_se0_i2c = "/fragment@108:target:0";
+		cam_cci0 = "/fragment@109:target:0";
+		cam_cc_camss_top_gdsc = "/fragment@109/__overlay__/qcom,cam-sensor@0:cam_clk-supply:0\0/fragment@109/__overlay__/qcom,cam-sensor@1:cam_clk-supply:0\0/fragment@109/__overlay__/qcom,cam-sensor@12:cam_clk-supply:0\0/fragment@110/__overlay__/qcom,cam-sensor@2:cam_clk-supply:0\0/fragment@110/__overlay__/qcom,cam-sensor@7:cam_clk-supply:0\0/fragment@110/__overlay__/qcom,eeprom2:cam_clk-supply:0\0/fragment@110/__overlay__/qcom,eeprom7:cam_clk-supply:0";
+		camcc = "/fragment@109/__overlay__/qcom,cam-sensor@0:clocks:0\0/fragment@109/__overlay__/qcom,cam-sensor@1:clocks:0\0/fragment@109/__overlay__/qcom,cam-sensor@12:clocks:0\0/fragment@110/__overlay__/qcom,cam-sensor@2:clocks:0\0/fragment@110/__overlay__/qcom,cam-sensor@7:clocks:0\0/fragment@110/__overlay__/qcom,eeprom2:clocks:0\0/fragment@110/__overlay__/qcom,eeprom7:clocks:0";
+		cam_cci1 = "/fragment@110:target:0";
+		bt_en_sleep = "/fragment@113/__overlay__/bt_wcn6750:pinctrl-0:0";
+		L22B = "/fragment@113/__overlay__/bt_wcn6750:qcom,bt-vdd-io-supply:0\0/fragment@114/__overlay__/nq@64:vio-supply:0\0/fragment@121/__overlay__/bt_wcn3990:qcom,bt-vdd-io-supply:0\0/fragment@122/__overlay__/nq@64:vio-supply:0";
+		S7B = "/fragment@113/__overlay__/bt_wcn6750:qcom,bt-vdd-aon-supply:0\0/fragment@113/__overlay__/bt_wcn6750:qcom,bt-vdd-dig-supply:0\0/fragment@113/__overlay__/bt_wcn6750:qcom,bt-vdd-rfacmn-supply:0\0/fragment@113/__overlay__/bt_wcn6750:qcom,bt-vdd-rfa-0p8-supply:0\0/fragment@116/__overlay__/qcom,wcn6750:vdd-cx-mx-supply:0";
+		S9B = "/fragment@113/__overlay__/bt_wcn6750:qcom,bt-vdd-ipa-2p2-supply:0";
+		L5E = "/fragment@114/__overlay__/nq@64:vdd-supply:0\0/fragment@122/__overlay__/nq@64:vdd-supply:0";
+		qupv3_se11_4uart = "/fragment@115:target:0\0/fragment@123:target:0";
+		wlan_fw_mem = "/fragment@116/__overlay__/qcom,wcn6750:qcom,wlan-msa-fixed-region:0";
+		smp2p_wlan_1_out = "/fragment@116/__overlay__/qcom,wcn6750:qcom,smem-states:0";
+		qmp_aop = "/fragment@116/__overlay__/qcom,wcn6750:mboxes:0";
+		smp2p_wlan_1_in = "/fragment@116/__overlay__/qcom,wcn6750/qcom,smp2p_map_wlan_1_in:interrupts-extended:0\0/fragment@116/__overlay__/qcom,wcn6750/qcom,smp2p_map_wlan_1_in:interrupts-extended:12";
+		pm6150l_s8 = "/fragment@117:target:0";
 	};
 
 	__local_fixups__ {
@@ -12180,7 +12204,7 @@
 			};
 		};
 
-		fragment@50 {
+		fragment@53 {
 
 			__overlay__ {
 
@@ -12191,7 +12215,7 @@
 			};
 		};
 
-		fragment@56 {
+		fragment@59 {
 
 			__overlay__ {
 				pinctrl-0 = <0x00 0x04>;
@@ -12203,7 +12227,7 @@
 			};
 		};
 
-		fragment@57 {
+		fragment@60 {
 
 			__overlay__ {
 
@@ -12213,7 +12237,7 @@
 			};
 		};
 
-		fragment@58 {
+		fragment@61 {
 
 			__overlay__ {
 
@@ -12224,7 +12248,7 @@
 			};
 		};
 
-		fragment@64 {
+		fragment@67 {
 
 			__overlay__ {
 
@@ -12235,7 +12259,7 @@
 			};
 		};
 
-		fragment@68 {
+		fragment@71 {
 
 			__overlay__ {
 				pinctrl-0 = <0x00 0x04>;
@@ -12247,7 +12271,7 @@
 			};
 		};
 
-		fragment@69 {
+		fragment@72 {
 
 			__overlay__ {
 
@@ -12257,7 +12281,7 @@
 			};
 		};
 
-		fragment@72 {
+		fragment@75 {
 
 			__overlay__ {
 				pinctrl-0 = <0x00 0x04 0x08 0x0c>;
@@ -12271,7 +12295,7 @@
 			};
 		};
 
-		fragment@79 {
+		fragment@82 {
 
 			__overlay__ {
 
@@ -12281,7 +12305,7 @@
 			};
 		};
 
-		fragment@80 {
+		fragment@83 {
 
 			__overlay__ {
 
@@ -12315,7 +12339,7 @@
 			};
 		};
 
-		fragment@91 {
+		fragment@94 {
 
 			__overlay__ {
 
@@ -12326,7 +12350,7 @@
 			};
 		};
 
-		fragment@93 {
+		fragment@96 {
 
 			__overlay__ {
 
@@ -12339,7 +12363,7 @@
 			};
 		};
 
-		fragment@104 {
+		fragment@107 {
 
 			__overlay__ {
 
@@ -12361,7 +12385,7 @@
 			};
 		};
 
-		fragment@105 {
+		fragment@108 {
 
 			__overlay__ {
 
@@ -12380,7 +12404,7 @@
 			};
 		};
 
-		fragment@106 {
+		fragment@109 {
 
 			__overlay__ {
 
@@ -12417,7 +12441,7 @@
 			};
 		};
 
-		fragment@107 {
+		fragment@110 {
 
 			__overlay__ {
 
@@ -12458,7 +12482,7 @@
 			};
 		};
 
-		fragment@113 {
+		fragment@116 {
 
 			__overlay__ {
 
@@ -12473,7 +12497,7 @@
 			};
 		};
 
-		fragment@123 {
+		fragment@126 {
 
 			__overlay__ {
 
@@ -12534,7 +12558,7 @@
 			};
 		};
 
-		fragment@124 {
+		fragment@127 {
 
 			__overlay__ {
 
@@ -12586,7 +12610,7 @@
 			};
 		};
 
-		fragment@132 {
+		fragment@135 {
 
 			__overlay__ {
 
@@ -12597,7 +12621,7 @@
 			};
 		};
 
-		fragment@133 {
+		fragment@136 {
 
 			__overlay__ {
 
@@ -12607,7 +12631,7 @@
 			};
 		};
 
-		fragment@134 {
+		fragment@137 {
 
 			__overlay__ {
 
@@ -12617,7 +12641,7 @@
 			};
 		};
 
-		fragment@136 {
+		fragment@139 {
 
 			__overlay__ {
 				pinctrl-0 = <0x00 0x04>;
@@ -12625,7 +12649,7 @@
 		};
 	};
 
-	fragment@117 {
+	fragment@120 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -12637,7 +12661,7 @@
 		};
 	};
 
-	fragment@118 {
+	fragment@121 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -12678,7 +12702,7 @@
 		};
 	};
 
-	fragment@119 {
+	fragment@122 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -12697,7 +12721,7 @@
 		};
 	};
 
-	fragment@120 {
+	fragment@123 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -12705,7 +12729,7 @@
 		};
 	};
 
-	fragment@121 {
+	fragment@124 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -12732,7 +12756,7 @@
 		};
 	};
 
-	fragment@122 {
+	fragment@125 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -15311,7 +15335,7 @@
 		};
 	};
 
-	fragment@123 {
+	fragment@126 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -15619,7 +15643,7 @@
 		};
 	};
 
-	fragment@124 {
+	fragment@127 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -15760,7 +15784,7 @@
 		};
 	};
 
-	fragment@125 {
+	fragment@128 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -15768,7 +15792,7 @@
 		};
 	};
 
-	fragment@126 {
+	fragment@129 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -15901,7 +15925,7 @@
 		};
 	};
 
-	fragment@127 {
+	fragment@130 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -15912,7 +15936,7 @@
 		};
 	};
 
-	fragment@128 {
+	fragment@131 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -15966,7 +15990,7 @@
 		};
 	};
 
-	fragment@129 {
+	fragment@132 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -16101,7 +16125,7 @@
 		};
 	};
 
-	fragment@130 {
+	fragment@133 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -16109,7 +16133,7 @@
 		};
 	};
 
-	fragment@131 {
+	fragment@134 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -16117,7 +16141,7 @@
 		};
 	};
 
-	fragment@132 {
+	fragment@135 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -16134,7 +16158,7 @@
 		};
 	};
 
-	fragment@133 {
+	fragment@136 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -16165,7 +16189,7 @@
 		};
 	};
 
-	fragment@134 {
+	fragment@137 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -16209,7 +16233,7 @@
 		};
 	};
 
-	fragment@135 {
+	fragment@138 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -16217,7 +16241,7 @@
 		};
 	};
 
-	fragment@136 {
+	fragment@139 {
 		target = <0xffffffff>;
 
 		__overlay__ {
@@ -16225,7 +16249,7 @@
 		};
 	};
 
-	fragment@137 {
+	fragment@140 {
 		target = <0xffffffff>;
 
 		__overlay__ {

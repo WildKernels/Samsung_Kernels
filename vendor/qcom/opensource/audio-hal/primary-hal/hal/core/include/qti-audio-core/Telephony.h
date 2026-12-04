@@ -15,7 +15,7 @@
  */
 
 /*
- * ?�​​​​Changes from Qualcomm Innovation Center are provided under the following license:
+ * Changes from Qualcomm Innovation Center are provided under the following license:
  * Copyright (c) 2023-2024 Qualcomm Innovation Center, Inc. All rights reserved.
  * SPDX-License-Identifier: BSD-3-Clause-Clear
  */
@@ -53,6 +53,7 @@ class Telephony : public ::aidl::android::hardware::audio::core::BnTelephony {
 #ifdef SEC_AUDIO_COMMON
         VSID_LB_1 = 0x12006000,
         VSID_LB_2 = 0x121C6000,
+        VSID_INIT = 0x00000000,
 #endif
     };
     friend std::ostream& operator<<(std::ostream& os, const VSID& vsid);
@@ -129,6 +130,7 @@ class Telephony : public ::aidl::android::hardware::audio::core::BnTelephony {
 
 #ifdef SEC_AUDIO_CALL
     void updateSecCallState(const int state);
+    bool isValidVSID(VSID vsid);
     void updateSecVSID(const int vsid);
     void updateSecCallBand(const int band);
     void configureMicMode();

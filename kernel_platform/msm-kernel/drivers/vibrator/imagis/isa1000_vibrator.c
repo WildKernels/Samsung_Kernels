@@ -518,6 +518,10 @@ static int isa1000_probe(struct platform_device *pdev)
 #if defined(CONFIG_OF)
 		pdata = isa1000_get_devtree_pdata(&pdev->dev);
 		if (IS_ERR(pdata)) {
+			if (PTR_ERR(pdata) == -EPROBE_DEFER) {
+				isa_err("PWM driver not probed yet");
+				return -EPROBE_DEFER;
+			}
 			isa_err("there is no device tree!");
 			return -ENODEV;
 		}

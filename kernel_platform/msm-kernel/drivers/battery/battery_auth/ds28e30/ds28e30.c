@@ -61,7 +61,6 @@ int ds28e30_computeAndVerifyECDSA_NoRead(int pg, int anon, uchar *mempage, uchar
 int verifyECDSACertificateOfDevice(uchar *sig_r, uchar *sig_s, uchar *pub_key_x, uchar *pub_key_y, uchar *SECONDARY_ROMID, uchar *SECONDARY_MANID, uchar *system_level_pub_key_x, uchar *system_level_pub_key_y);
 int Authenticate_DS28E30(int PageNumber);
 
-
 // Helper functions
 //int ds28e30_detect(uchar addr);
 //uchar calc_crc8(uchar data);
@@ -194,8 +193,10 @@ int ds28e30_cmd_readMemory(int pg, uchar *data)
 	uchar write_buf[10];
 	int write_len;
 	uchar read_buf[255];
-	int read_len;
+	int read_len = 0;
 	int i;
+	unsigned char j, flag, temp_read_data[64];
+
 
 	/*
 	 * Reset
@@ -215,7 +216,12 @@ int ds28e30_cmd_readMemory(int pg, uchar *data)
 	 * RX: CRC16 (inverted, length byte, result byte, and page data)
 	 * Reset or send XPC command (66h) for a new sequence
 	 */
+	// default failure mode
 	auth_dbg("%s: called\n", __func__);
+	read_len = 33;
+
+	memset(temp_read_data, 0xFF, (read_len + 2));
+
 	for (i = 0; i < SEC_AUTH_RETRY; i++)	{
 		// construct the write buffer
 		write_len = 0;
@@ -228,8 +234,28 @@ int ds28e30_cmd_readMemory(int pg, uchar *data)
 		// default failure mode
 		last_result_byte = RESULT_FAIL_COMMUNICATION;
 
-		if (standard_cmd_flow(write_buf, write_len,  DELAY_DS28E30_EE_READ_TRM,
-								read_len, read_buf, &read_len)) {
+		read_buf[0] = RESULT_FAIL_COMMUNICATION;
+		flag = standard_cmd_flow(write_buf, write_len,
+						DELAY_DS28E30_EE_READ_TRM, read_len, read_buf, &read_len);
+		if (read_buf[0] == RESULT_FAIL_COMMUNICATION)
+			continue;
+		if (flag == false)	{
+			for (j = 0; j < (read_len + 2); j++)
+				temp_read_data[j] &= read_buf[j];   //correct read data
+			// check CRC16
+			CRC16 = 0;
+			docrc16(read_len);
+			for (j = 0; j < (read_len + 2); j++)
+				docrc16(temp_read_data[j]);
+			if (CRC16 != 0xB001)
+				continue;
+			memcpy(read_buf, temp_read_data, read_len + 2);
+			auth_info("CRC16=b001, readMemory page[%d] data is corrected by the host successfully\n"
+						, write_buf[1]);
+			flag = true;
+		}
+
+		if (flag == true) {
 			// get result byte
 			last_result_byte = read_buf[0];
 			// check result
@@ -267,6 +293,8 @@ int ds28e30_cmd_readStatus(int pg, uchar *pr_data, uchar *manid, uchar *hardware
 	uchar read_buf[255];
 	int read_len = 2, write_len;
 	int i;
+	unsigned char j, flag, temp_read_data[64];
+
 	/*
 	 * Reset
 	 * Presence Pulse
@@ -285,6 +313,9 @@ int ds28e30_cmd_readStatus(int pg, uchar *pr_data, uchar *manid, uchar *hardware
 	 * Reset or send XPC command (66h) for a new sequence
 	 */
 	auth_dbg("%s: called\n", __func__);
+	if (pg & 0x80)
+		read_len = 5;
+	memset(temp_read_data, 0xFF, (read_len + 2));
 
 	for (i = 0; i < SEC_AUTH_RETRY; i++) {
 		// construct the write buffer
@@ -302,8 +333,28 @@ int ds28e30_cmd_readStatus(int pg, uchar *pr_data, uchar *manid, uchar *hardware
 	//return standard_cmd_flow(write_buf, write_len,  DELAY_DS28E30_EE_READ_TRM,
 	//							read_len, read_buf, &read_len);  //?????
 
-		if (standard_cmd_flow(write_buf, write_len,  DELAY_DS28E30_EE_READ_TRM,
-								read_len, read_buf, &read_len)) {
+		read_buf[0] = RESULT_FAIL_COMMUNICATION;
+		flag = standard_cmd_flow(write_buf, write_len, DELAY_DS28E30_EE_READ_TRM,
+								read_len, read_buf, &read_len);
+		if (read_buf[0] == RESULT_FAIL_COMMUNICATION)
+			continue;
+		if (flag == false)	{
+			for (j = 0; j < (read_len + 2); j++)
+				temp_read_data[j] &= read_buf[j];   //correct read data
+			// check CRC16
+			CRC16 = 0;
+			docrc16(read_len);
+			for (j = 0; j < (read_len + 2); j++)
+				docrc16(temp_read_data[j]);
+			if (CRC16 != 0xB001)
+				continue;
+			memcpy(read_buf, temp_read_data, read_len + 2);
+			auth_info("CRC16=b001, readStatus page[%d] data is corrected by the host successfully\n",
+						write_buf[1]);
+			flag = true;
+		}
+
+		if (flag == true) {
 			// get result byte
 			last_result_byte = read_buf[0];
 			// should always be 2 or 5 length for status data
@@ -1043,20 +1094,85 @@ static int ds28e30_ow_skip_rom(void)
 	auth_info("%s: fail\n", __func__);
 	return FALSE;	
 }
+//---------------------------------------------------------------------------
+void correct_first_received_CRC16(unsigned char *pkt, unsigned char pkt_len)
+{
+#if IS_ENABLED(CONFIG_A36XQ_AUTH_WA)
+	unsigned char expected_CRC16[2];
+	int i;
 
+	if (pkt[pkt_len-2] == 0xFF  && pkt[pkt_len-1] == 0xFF)
+		return;   //if received CRC6=0xFFFF, then no operation
+  //calculate the expected CRC16 for the sending data packet
+	CRC16 = 0;
+	for (i = 0; i < pkt_len-2; i++)
+		docrc16(pkt[i]);
+	CRC16 = CRC16^0xFFFF;  //inverted CRC16 code
+	expected_CRC16[0] = CRC16 & 0xFF;
+	expected_CRC16[1] = (CRC16 >> 8) & 0xFF;
+	if (expected_CRC16[0] == pkt[pkt_len-2] && expected_CRC16[1] == pkt[pkt_len-1])
+		return;
+	pkt[pkt_len-2] &= expected_CRC16[0];
+	pkt[pkt_len-1] &= expected_CRC16[1];
+#else
+	unsigned char expected_read_user_memory_CRC16[] = {0x73, 0xB7, 0xB2,
+							0x77, 0xF2, 0x76, 0xFF, 0xFF, 0x72, 0x74, 0xB3, 0xB4};
+	unsigned char expected_read_public_key_CRC16[4] = {0x72, 0x7E, 0xB3, 0xBE};
+	unsigned char expected_read_decrement_counter_CRC16[2] = {0xF3, 0x98 };
+	unsigned char expected_read_memory_status_CRC16[2] = {0x3E, 0x17 };
+	unsigned char expected_read_MANID_status_CRC16[2] = {0x3F, 0xB7 };
+
+	if (pkt[pkt_len-2] == 0xFF  && pkt[pkt_len-1] == 0xFF)
+		return;   //if received CRC6=0xFFFF, then no operation
+	if (pkt[2] != CMD_READ_MEM  && pkt[2] != CMD_READ_STATUS)
+		return;
+	if (pkt[2] == CMD_READ_MEM) {
+		if (pkt[3] <= PG_CERTIFICATE_S) {
+			pkt[pkt_len-2] &= expected_read_user_memory_CRC16[2*pkt[3]];
+			pkt[pkt_len-1] &= expected_read_user_memory_CRC16[2*pkt[3]+1];
+		}
+
+		if (pkt[3] == PG_DS28E30_PUB_KEY_X || pkt[3] == PG_DS28E30_PUB_KEY_Y) {
+			pkt[pkt_len-2] &= expected_read_public_key_CRC16[2*(pkt[3]-PG_DS28E30_PUB_KEY_X)];
+			pkt[pkt_len-1] &= expected_read_public_key_CRC16[2*(pkt[3]-PG_DS28E30_PUB_KEY_X)+1];
+		}
+
+		if (pkt[3] == PG_DEC_COUNTER) {
+			pkt[pkt_len-2] &= expected_read_decrement_counter_CRC16[0];
+			pkt[pkt_len-1] &= expected_read_decrement_counter_CRC16[1];
+		}
+	}
+
+	if (pkt[2] == CMD_READ_STATUS) {
+		if (pkt[3] == PG_USER_EEPROM_0) {
+			pkt[pkt_len-2] &= expected_read_memory_status_CRC16[0];
+			pkt[pkt_len-1] &= expected_read_memory_status_CRC16[1];
+		}
+
+		if (pkt[3] == 0x80) {
+			pkt[pkt_len-2] &= expected_read_MANID_status_CRC16[0];
+			pkt[pkt_len-1] &= expected_read_MANID_status_CRC16[1];
+		}
+	}
+#endif
+}
+//---------------------------------------------------------------------------
 int standard_cmd_flow(uchar *write_buf, int write_len, int delay_ms, int expect_read_len, uchar *read_buf, int *read_len)
 {
 	uchar pkt[256];
 	int pkt_len = 0;
 	int i;
 
+	mutex_lock(&ds_cmd_lock);
 	auth_dbg("%s: write_len(%d), delay_ms(%d), expect_read_len(%d)\n",
 			__func__, write_len, delay_ms, expect_read_len);
 	// int start_offset = 0;
 	// Reset/presence
 	// Rom COMMAND (set from select options)
-	if (!ds28e30_ow_skip_rom())
+	if (!ds28e30_ow_skip_rom()) {
+		mutex_unlock(&ds_cmd_lock);
 		return FALSE;
+	}
 
 	// set result byte to no response
 	last_result_byte = RESULT_FAIL_COMMUNICATION;
@@ -1078,6 +1194,7 @@ int standard_cmd_flow(uchar *write_buf, int write_len, int delay_ms, int expect_
 	// read two CRC bytes
 	pkt[pkt_len++] = read_byte();
 	pkt[pkt_len++] = read_byte();
+	correct_first_received_CRC16(pkt, pkt_len);
 
 	// check CRC16
 	CRC16 = 0;
@@ -1088,6 +1205,11 @@ int standard_cmd_flow(uchar *write_buf, int write_len, int delay_ms, int expect_
 	if (ROM_NO[Active_Device - 1][0] != 0) {
 		if (CRC16 != 0xB001) {
 			auth_err("%s: TX CRC 16 fail\n", __func__);
+			auth_err("%s: write_buf[0]=%2X, write_buf[1]=%2X, write_len=%2X,\n",
+						__func__, write_buf[0], write_buf[1], write_len);
+			auth_err("%s: corrected CRC16=%2X, %2X\n",
+						__func__, pkt[pkt_len-2], pkt[pkt_len-1]);
+			mutex_unlock(&ds_cmd_lock);
 			return FALSE;
 		}
 	}
@@ -1110,6 +1232,12 @@ int standard_cmd_flow(uchar *write_buf, int write_len, int delay_ms, int expect_
 		pkt[1] = 65;
 	if (write_buf[0] == CMD_READ_MEM)
 		pkt[1] = 33;
+	if (write_buf[0] == CMD_READ_STATUS) {
+		if ((0x80 & write_buf[1]) == 0x00)
+			pkt[1] = 2;
+		else
+			pkt[1] = 5;
+	}
 	*read_len = pkt[1];
 
 	auth_dbg("%s: pkt0(%x), pkt1(%x), read_len(%d), CRC16(%x)\n",
@@ -1123,7 +1251,12 @@ int standard_cmd_flow(uchar *write_buf, int write_len, int delay_ms, int expect_
 			auth_dbg("%s: read_buf[%d] = %x\n",
 					__func__, i, read_buf[i]);
 		}
-		
+		if (write_buf[0] == CMD_READ_MEM && write_buf[1] == 106) {
+			//corrrect bit errors in reading decrement counter
+			read_buf[3] = read_buf[3] & 0x01;
+			memset(&read_buf[4], 0x00, 32-3);
+		}
+
 		// check CRC16
 		CRC16 = 0;
 		docrc16(*read_len);
@@ -1135,19 +1268,23 @@ int standard_cmd_flow(uchar *write_buf, int write_len, int delay_ms, int expect_
 
 		if (CRC16 != 0xB001) {
 			auth_info("%s: RX CRC 16 fail\n", __func__);
+			mutex_unlock(&ds_cmd_lock);
 			return FALSE;
 		}
 
 		if (expect_read_len != *read_len) {
 			auth_info("%s: expect_read_len fail\n", __func__);
+			mutex_unlock(&ds_cmd_lock);
 			return FALSE;
 		}
 	} else {
 		auth_info("%s: fail\n", __func__);
+		mutex_unlock(&ds_cmd_lock);
 		return FALSE;
 	}
 
 	// success
+	mutex_unlock(&ds_cmd_lock);
 	return TRUE;
 }
 
@@ -1216,7 +1353,7 @@ static int ds28e30_ow_read_rom(void)
 	unsigned char flag = false;
 
 	for (i = 0; i < SEC_AUTH_RETRY; i++)	{
-		flag = OWReadROM();
+		flag = OWReadROM(Active_Device);
 		if(flag)
 			return TRUE;
 	}
@@ -1346,4 +1483,3 @@ int	sw_computeECDSASignature(uchar *message, int msg_len,  uchar *sig_r, uchar *
 	// create signature and return result
 	return (ucl_ecdsa_signature(signature, private_key, ucl_sha256, message, msg_len, &secp256r1, configuration) == 0);
 }
-

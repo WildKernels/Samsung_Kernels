@@ -236,7 +236,7 @@
 			alloc-ranges = <0x00 0x00 0x00 0xffffffff>;
 			reusable;
 			alignment = <0x00 0x400000>;
-			size = <0x00 0x2000000>;
+			size = <0x00 0x2c00000>;
 			linux,cma-default;
 			phandle = <0x15d>;
 		};
@@ -8438,7 +8438,7 @@
 				};
 
 				qcom,gpr {
-					phandle = <0x488>;
+					phandle = <0x425>;
 					reg = <0x02>;
 					qcom,ch-sched-rt;
 					qcom,intents = <0x200 0x14>;
@@ -8457,7 +8457,7 @@
 					};
 
 					q6prm {
-						phandle = <0x489>;
+						phandle = <0x426>;
 						reg = <0x07>;
 						compatible = "qcom,audio_prm";
 					};
@@ -13113,7 +13113,7 @@
 			};
 
 			cci_sda0_active {
-				phandle = <0x3a0>;
+				phandle = <0x427>;
 
 				mux {
 					function = "cci_i2c_sda0";
@@ -13128,7 +13128,7 @@
 			};
 
 			cci_sda0_suspend {
-				phandle = <0x3a2>;
+				phandle = <0x429>;
 
 				mux {
 					function = "cci_i2c_sda0";
@@ -13143,7 +13143,7 @@
 			};
 
 			cci_scl0_active {
-				phandle = <0x3a1>;
+				phandle = <0x428>;
 
 				mux {
 					function = "cci_i2c_scl0";
@@ -13158,7 +13158,7 @@
 			};
 
 			cci_scl0_suspend {
-				phandle = <0x3a3>;
+				phandle = <0x42a>;
 
 				mux {
 					function = "cci_i2c_scl0";
@@ -13173,7 +13173,7 @@
 			};
 
 			cci_sda1_active {
-				phandle = <0x3a4>;
+				phandle = <0x42b>;
 
 				mux {
 					function = "cci_i2c_sda1";
@@ -13188,7 +13188,7 @@
 			};
 
 			cci_sda1_suspend {
-				phandle = <0x3a6>;
+				phandle = <0x42d>;
 
 				mux {
 					function = "cci_i2c_sda1";
@@ -13203,7 +13203,7 @@
 			};
 
 			cci_scl1_active {
-				phandle = <0x3a5>;
+				phandle = <0x42c>;
 
 				mux {
 					function = "cci_i2c_scl1";
@@ -13218,7 +13218,7 @@
 			};
 
 			cci_scl1_suspend {
-				phandle = <0x3a7>;
+				phandle = <0x42e>;
 
 				mux {
 					function = "cci_i2c_scl1";
@@ -13233,7 +13233,7 @@
 			};
 
 			cci_sda2_active {
-				phandle = <0x3a8>;
+				phandle = <0x42f>;
 
 				mux {
 					function = "cci_i2c_sda2";
@@ -13248,7 +13248,7 @@
 			};
 
 			cci_sda2_suspend {
-				phandle = <0x3aa>;
+				phandle = <0x431>;
 
 				mux {
 					function = "cci_i2c_sda2";
@@ -13263,7 +13263,7 @@
 			};
 
 			cci_scl2_active {
-				phandle = <0x3a9>;
+				phandle = <0x430>;
 
 				mux {
 					function = "cci_i2c_scl2";
@@ -13278,7 +13278,7 @@
 			};
 
 			cci_scl2_suspend {
-				phandle = <0x3ab>;
+				phandle = <0x432>;
 
 				mux {
 					function = "cci_i2c_scl2";
@@ -13293,7 +13293,7 @@
 			};
 
 			cci_sda3_active {
-				phandle = <0x3ac>;
+				phandle = <0x433>;
 
 				mux {
 					function = "cci_i2c_sda3";
@@ -13308,7 +13308,7 @@
 			};
 
 			cci_sda3_suspend {
-				phandle = <0x3ae>;
+				phandle = <0x435>;
 
 				mux {
 					function = "cci_i2c_sda3";
@@ -13323,7 +13323,7 @@
 			};
 
 			cci_scl3_active {
-				phandle = <0x3ad>;
+				phandle = <0x434>;
 
 				mux {
 					function = "cci_i2c_scl3";
@@ -13338,7 +13338,7 @@
 			};
 
 			cci_scl3_suspend {
-				phandle = <0x3af>;
+				phandle = <0x436>;
 
 				mux {
 					function = "cci_i2c_scl3";
@@ -13353,7 +13353,7 @@
 			};
 
 			cam_sensor_mclk0_active {
-				phandle = <0x3ba>;
+				phandle = <0x441>;
 
 				mux {
 					function = "cam_mclk";
@@ -13368,7 +13368,7 @@
 			};
 
 			cam_sensor_mclk0_suspend {
-				phandle = <0x3bb>;
+				phandle = <0x442>;
 
 				mux {
 					function = "cam_mclk";
@@ -13383,7 +13383,7 @@
 			};
 
 			cam_sensor_mclk1_active {
-				phandle = <0x3bc>;
+				phandle = <0x443>;
 
 				mux {
 					function = "cam_mclk";
@@ -13398,7 +13398,7 @@
 			};
 
 			cam_sensor_mclk1_suspend {
-				phandle = <0x3bd>;
+				phandle = <0x444>;
 
 				mux {
 					function = "cam_mclk";
@@ -13413,7 +13413,7 @@
 			};
 
 			cam_sensor_mclk2_active {
-				phandle = <0x3be>;
+				phandle = <0x445>;
 
 				mux {
 					function = "cam_mclk";
@@ -13428,7 +13428,7 @@
 			};
 
 			cam_sensor_mclk2_suspend {
-				phandle = <0x3bf>;
+				phandle = <0x446>;
 
 				mux {
 					function = "cam_mclk";
@@ -13443,7 +13443,7 @@
 			};
 
 			cam_sensor_mclk3_active {
-				phandle = <0x3c0>;
+				phandle = <0x447>;
 
 				mux {
 					function = "cam_mclk";
@@ -13458,7 +13458,7 @@
 			};
 
 			cam_sensor_mclk3_suspend {
-				phandle = <0x3c1>;
+				phandle = <0x448>;
 
 				mux {
 					function = "cam_mclk";
@@ -13473,7 +13473,7 @@
 			};
 
 			cam_sensor_mclk4_active {
-				phandle = <0x3c2>;
+				phandle = <0x449>;
 
 				mux {
 					function = "cam_mclk";
@@ -13488,7 +13488,7 @@
 			};
 
 			cam_sensor_mclk4_suspend {
-				phandle = <0x3c3>;
+				phandle = <0x44a>;
 
 				mux {
 					function = "cam_mclk";
@@ -13503,7 +13503,7 @@
 			};
 
 			cam_sensor_active_rst0 {
-				phandle = <0x3c4>;
+				phandle = <0x44b>;
 
 				mux {
 					function = "gpio";
@@ -13518,7 +13518,7 @@
 			};
 
 			cam_sensor_suspend_rst0 {
-				phandle = <0x3c5>;
+				phandle = <0x44c>;
 
 				mux {
 					function = "gpio";
@@ -13534,7 +13534,7 @@
 			};
 
 			cam_sensor_active_rst1 {
-				phandle = <0x3c6>;
+				phandle = <0x44d>;
 
 				mux {
 					function = "gpio";
@@ -13549,7 +13549,7 @@
 			};
 
 			cam_sensor_suspend_rst1 {
-				phandle = <0x3c7>;
+				phandle = <0x44e>;
 
 				mux {
 					function = "gpio";
@@ -13565,7 +13565,7 @@
 			};
 
 			cam_sensor_active_rst2 {
-				phandle = <0x3c8>;
+				phandle = <0x44f>;
 
 				mux {
 					function = "gpio";
@@ -13580,7 +13580,7 @@
 			};
 
 			cam_sensor_suspend_rst2 {
-				phandle = <0x3c9>;
+				phandle = <0x450>;
 
 				mux {
 					function = "gpio";
@@ -13596,7 +13596,7 @@
 			};
 
 			cam_sensor_active_rst3 {
-				phandle = <0x3ca>;
+				phandle = <0x451>;
 
 				mux {
 					function = "gpio";
@@ -13611,7 +13611,7 @@
 			};
 
 			cam_sensor_suspend_rst3 {
-				phandle = <0x3cb>;
+				phandle = <0x452>;
 
 				mux {
 					function = "gpio";
@@ -13627,7 +13627,7 @@
 			};
 
 			cam_sensor_active_rst4 {
-				phandle = <0x3cc>;
+				phandle = <0x453>;
 
 				mux {
 					function = "gpio";
@@ -13642,7 +13642,7 @@
 			};
 
 			cam_sensor_suspend_rst4 {
-				phandle = <0x3cd>;
+				phandle = <0x454>;
 
 				mux {
 					function = "gpio";
@@ -14829,6 +14829,1049 @@
 			interrupt-names = "rdbg-smp2p-in";
 		};
 
+		qcom,vidc@aa00000 {
+			phandle = <0x3a6>;
+			qcom,bus-range-kbps = <0x3e8 0x3e8 0x3e8 0x5b8d80>;
+			interconnects = <0x28 0x02 0x27 0x229 0x1f7 0x24 0x26 0x200>;
+			interconnect-names = "venus-cnoc\0venus-ddr";
+			vidc,firmware-name = "vpu20_1v";
+			qcom,reg-presets = <0xb0088 0x00 0x11>;
+			qcom,allowed-clock-rates = <0x7f28155 0xe4e1c00 0x13f7b1c0 0x1945ba00 0x1b6b0b00>;
+			qcom,clock-configs = <0x00 0x00 0x00 0x00 0x00 0x01>;
+			qcom,proxy-clock-names = "video_ctl_axi0_clk\0video_mvs0_axi_clk\0core_clk\0vcodec_clk\0iface_clk\0video_cc_iris_clk_src";
+			clocks = <0x12f 0x06 0x12f 0x03 0x12f 0x05 0x12f 0x04 0x12f 0x0a 0x12f 0x02>;
+			clock-ids = <0x06 0x03 0x05 0x04 0x0a 0x02>;
+			clock-names = "video_ctl_axi0_clk\0video_mvs0_axi_clk\0core_clk\0vcodec_clk\0iface_clk\0video_cc_iris_clk_src";
+			vcodec-supply = <0x30f>;
+			iris-ctl-supply = <0x313>;
+			#size-cells = <0x01>;
+			#address-cells = <0x01>;
+			pas-id = <0x09>;
+			memory-region = <0x211>;
+			interrupts = <0x00 0xae 0x04>;
+			reg = <0xaa00000 0xf0000>;
+			status = "okay";
+			compatible = "qcom,msm-vidc\0qcom,msm-vidc-parrot\0qcom,msm-vidc-iris2";
+
+			iommu_region_partition {
+				phandle = <0x3a5>;
+				iommu-addresses = <0x3a0 0x00 0x100000 0x3a0 0xe0000000 0x20000000 0x3a1 0x00 0x25800000 0x3a1 0xe0000000 0x20000000 0x3a2 0x00 0x1000000 0x3a2 0x25800000 0xda800000 0x3a3 0x00 0x500000 0x3a3 0xe0000000 0x20000000 0x3a4 0x00 0x500000 0x3a4 0xe0000000 0x20000000>;
+			};
+
+			non_secure_cb {
+				phandle = <0x3a1>;
+				dma-coherent;
+				virtual-addr-pool = <0x25800000 0xba800000>;
+				qcom,iommu-faults = "non-fatal";
+				memory-region = <0x3a5>;
+				iommus = <0x29 0x2180 0x20>;
+				label = "venus_ns";
+				compatible = "qcom,msm-vidc,context-bank";
+			};
+
+			non_secure_pixel_cb {
+				phandle = <0x3a0>;
+				dma-coherent;
+				virtual-addr-pool = <0x100000 0xdff00000>;
+				qcom,iommu-faults = "non-fatal";
+				memory-region = <0x3a5>;
+				iommus = <0x29 0x2187 0x00>;
+				label = "venus_ns_pixel";
+				compatible = "qcom,msm-vidc,context-bank";
+			};
+
+			secure_non_pixel_cb {
+				phandle = <0x3a2>;
+				qcom,secure-context-bank;
+				virtual-addr-pool = <0x1000000 0x24800000>;
+				qcom,iommu-vmid = <0x0b>;
+				qcom,iommu-faults = "non-fatal";
+				memory-region = <0x3a5>;
+				iommus = <0x29 0x2184 0x20>;
+				label = "venus_sec_non_pixel";
+				compatible = "qcom,msm-vidc,context-bank";
+			};
+
+			secure_bitstream_cb {
+				phandle = <0x3a3>;
+				qcom,secure-context-bank;
+				virtual-addr-pool = <0x500000 0xdfb00000>;
+				qcom,iommu-vmid = <0x09>;
+				qcom,iommu-faults = "non-fatal";
+				memory-region = <0x3a5>;
+				iommus = <0x29 0x2181 0x04>;
+				label = "venus_sec_bitstream";
+				compatible = "qcom,msm-vidc,context-bank";
+			};
+
+			secure_pixel_cb {
+				phandle = <0x3a4>;
+				qcom,secure-context-bank;
+				virtual-addr-pool = <0x500000 0xdfb00000>;
+				qcom,iommu-vmid = <0x0a>;
+				qcom,iommu-faults = "non-fatal";
+				memory-region = <0x3a5>;
+				iommus = <0x29 0x2183 0x00>;
+				label = "venus_sec_pixel";
+				compatible = "qcom,msm-vidc,context-bank";
+			};
+		};
+
+		qcom,msm-pcm {
+			phandle = <0x3a9>;
+			qcom,msm-pcm-dsp-id = <0x00>;
+			compatible = "qcom,msm-pcm-dsp";
+		};
+
+		qcom,msm-pcm-routing {
+			phandle = <0x3aa>;
+			compatible = "qcom,msm-pcm-routing";
+		};
+
+		qcom,msm-compr-dsp {
+			phandle = <0x3ab>;
+			compatible = "qcom,msm-compr-dsp";
+		};
+
+		qcom,msm-pcm-low-latency {
+			phandle = <0x3ac>;
+			qcom,latency-level = "regular";
+			qcom,msm-pcm-low-latency;
+			qcom,msm-pcm-dsp-id = <0x01>;
+			compatible = "qcom,msm-pcm-dsp";
+		};
+
+		qcom,msm-ultra-low-latency {
+			phandle = <0x3ad>;
+			qcom,latency-level = "ultra";
+			qcom,msm-pcm-low-latency;
+			qcom,msm-pcm-dsp-id = <0x02>;
+			compatible = "qcom,msm-pcm-dsp";
+		};
+
+		qcom,msm-pcm-dsp-noirq {
+			phandle = <0x3ae>;
+			qcom,latency-level = "ultra";
+			qcom,msm-pcm-low-latency;
+			compatible = "qcom,msm-pcm-dsp-noirq";
+		};
+
+		qcom,msm-transcode-loopback {
+			phandle = <0x3af>;
+			compatible = "qcom,msm-transcode-loopback";
+		};
+
+		qcom,msm-compress-dsp {
+			phandle = <0x3b0>;
+			compatible = "qcom,msm-compress-dsp";
+		};
+
+		qcom,msm-voip-dsp {
+			phandle = <0x3b1>;
+			compatible = "qcom,msm-voip-dsp";
+		};
+
+		qcom,msm-pcm-voice {
+			phandle = <0x3b2>;
+			qcom,destroy-cvd;
+			compatible = "qcom,msm-pcm-voice";
+		};
+
+		qcom,msm-stub-codec {
+			phandle = <0x3b3>;
+			compatible = "qcom,msm-stub-codec";
+		};
+
+		qcom,msm-dai-fe {
+			compatible = "qcom,msm-dai-fe";
+		};
+
+		qcom,msm-pcm-afe {
+			phandle = <0x3b4>;
+			compatible = "qcom,msm-pcm-afe";
+		};
+
+		qcom,msm-dai-q6-hdmi {
+			phandle = <0x3b5>;
+			qcom,msm-dai-q6-dev-id = <0x08>;
+			compatible = "qcom,msm-dai-q6-hdmi";
+		};
+
+		qcom,msm-dai-q6-dp {
+			phandle = <0x3b6>;
+			qcom,msm-dai-q6-dev-id = <0x00>;
+			compatible = "qcom,msm-dai-q6-hdmi";
+		};
+
+		qcom,msm-dai-q6-dp1 {
+			phandle = <0x3b7>;
+			qcom,msm-dai-q6-dev-id = <0x01>;
+			compatible = "qcom,msm-dai-q6-hdmi";
+		};
+
+		qcom,msm-pcm-loopback {
+			phandle = <0x3b8>;
+			compatible = "qcom,msm-pcm-loopback";
+		};
+
+		qcom,msm-pcm-loopback-low-latency {
+			phandle = <0x3b9>;
+			qcom,msm-pcm-loopback-low-latency;
+			compatible = "qcom,msm-pcm-loopback";
+		};
+
+		qcom,msm-pcm-dtmf {
+			phandle = <0x3ba>;
+			compatible = "qcom,msm-pcm-dtmf";
+		};
+
+		qcom,msm-dai-mi2s {
+			phandle = <0x3bb>;
+			compatible = "qcom,msm-dai-mi2s";
+
+			qcom,msm-dai-q6-mi2s-prim {
+				phandle = <0x3bc>;
+				qcom,msm-mi2s-tx-lines = <0x00>;
+				qcom,msm-mi2s-rx-lines = <0x03>;
+				qcom,msm-dai-q6-mi2s-dev-id = <0x00>;
+				compatible = "qcom,msm-dai-q6-mi2s";
+			};
+
+			qcom,msm-dai-q6-mi2s-sec {
+				phandle = <0x3bd>;
+				qcom,msm-mi2s-tx-lines = <0x00>;
+				qcom,msm-mi2s-rx-lines = <0x01>;
+				qcom,msm-dai-q6-mi2s-dev-id = <0x01>;
+				compatible = "qcom,msm-dai-q6-mi2s";
+			};
+
+			qcom,msm-dai-q6-mi2s-tert {
+				phandle = <0x3be>;
+				qcom,msm-mi2s-tx-lines = <0x03>;
+				qcom,msm-mi2s-rx-lines = <0x00>;
+				qcom,msm-dai-q6-mi2s-dev-id = <0x02>;
+				compatible = "qcom,msm-dai-q6-mi2s";
+			};
+
+			qcom,msm-dai-q6-mi2s-quat {
+				phandle = <0x3bf>;
+				qcom,msm-mi2s-tx-lines = <0x02>;
+				qcom,msm-mi2s-rx-lines = <0x01>;
+				qcom,msm-dai-q6-mi2s-dev-id = <0x03>;
+				compatible = "qcom,msm-dai-q6-mi2s";
+			};
+
+			qcom,msm-dai-q6-mi2s-quin {
+				phandle = <0x3c0>;
+				qcom,msm-mi2s-tx-lines = <0x02>;
+				qcom,msm-mi2s-rx-lines = <0x01>;
+				qcom,msm-dai-q6-mi2s-dev-id = <0x04>;
+				compatible = "qcom,msm-dai-q6-mi2s";
+			};
+
+			qcom,msm-dai-q6-mi2s-senary {
+				phandle = <0x3c1>;
+				qcom,msm-mi2s-tx-lines = <0x03>;
+				qcom,msm-mi2s-rx-lines = <0x00>;
+				qcom,msm-dai-q6-mi2s-dev-id = <0x05>;
+				compatible = "qcom,msm-dai-q6-mi2s";
+			};
+		};
+
+		qcom,msm-dai-cdc-dma {
+			phandle = <0x3c2>;
+			compatible = "qcom,msm-dai-cdc-dma";
+
+			qcom,msm-dai-wsa-cdc-dma-0-rx {
+				phandle = <0x3c3>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb000>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-wsa-cdc-dma-0-tx {
+				phandle = <0x3c4>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb001>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-wsa-cdc-dma-1-rx {
+				phandle = <0x3c5>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb002>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-wsa-cdc-dma-1-tx {
+				phandle = <0x3c6>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb003>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-wsa-cdc-dma-2-tx {
+				phandle = <0x3c7>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb005>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-va-cdc-dma-0-tx {
+				phandle = <0x3c8>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb021>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-va-cdc-dma-1-tx {
+				phandle = <0x3c9>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb023>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-va-cdc-dma-2-tx {
+				phandle = <0x3ca>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb025>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-rx-cdc-dma-0-rx {
+				phandle = <0x3cb>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb030>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-rx-cdc-dma-1-rx {
+				phandle = <0x3cc>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb032>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-rx-cdc-dma-2-rx {
+				phandle = <0x3cd>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb034>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-rx-cdc-dma-3-rx {
+				phandle = <0x3ce>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb036>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-rx-cdc-dma-4-rx {
+				phandle = <0x3cf>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb038>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-rx-cdc-dma-5-rx {
+				phandle = <0x3d0>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb03a>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-rx-cdc-dma-6-rx {
+				phandle = <0x3d1>;
+				qcom,msm-cdc-dma-data-align = <0x01>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb03c>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-rx-cdc-dma-7-rx {
+				phandle = <0x3d2>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb03e>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-tx-cdc-dma-0-tx {
+				phandle = <0x3d3>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb031>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-tx-cdc-dma-1-tx {
+				phandle = <0x3d4>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb033>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-tx-cdc-dma-2-tx {
+				phandle = <0x3d5>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb035>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-tx-cdc-dma-3-tx {
+				phandle = <0x3d6>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb037>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-tx-cdc-dma-4-tx {
+				phandle = <0x3d7>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb039>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+
+			qcom,msm-dai-tx-cdc-dma-5-tx {
+				phandle = <0x3d8>;
+				qcom,msm-dai-cdc-dma-dev-id = <0xb03b>;
+				compatible = "qcom,msm-dai-cdc-dma-dev";
+			};
+		};
+
+		qcom,msm-lsm-client {
+			phandle = <0x3d9>;
+			compatible = "qcom,msm-lsm-client";
+		};
+
+		qcom,msm-dai-q6 {
+			compatible = "qcom,msm-dai-q6";
+
+			qcom,msm-dai-q6-sb-7-rx {
+				phandle = <0x3da>;
+				qcom,msm-dai-q6-slim-dev-id = <0x00>;
+				qcom,msm-dai-q6-dev-id = <0x400e>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-sb-7-tx {
+				phandle = <0x3db>;
+				qcom,msm-dai-q6-slim-dev-id = <0x00>;
+				qcom,msm-dai-q6-dev-id = <0x400f>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-sb-8-tx {
+				phandle = <0x3dc>;
+				qcom,msm-dai-q6-slim-dev-id = <0x00>;
+				qcom,msm-dai-q6-dev-id = <0x4011>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-bt-sco-rx {
+				phandle = <0x3dd>;
+				qcom,msm-dai-q6-dev-id = <0x3000>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-bt-sco-tx {
+				phandle = <0x3de>;
+				qcom,msm-dai-q6-dev-id = <0x3001>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-int-fm-rx {
+				phandle = <0x3df>;
+				qcom,msm-dai-q6-dev-id = <0x3004>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-int-fm-tx {
+				phandle = <0x3e0>;
+				qcom,msm-dai-q6-dev-id = <0x3005>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-be-afe-pcm-rx {
+				phandle = <0x3e1>;
+				qcom,msm-dai-q6-dev-id = <0xe0>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-be-afe-pcm-tx {
+				phandle = <0x3e2>;
+				qcom,msm-dai-q6-dev-id = <0xe1>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-afe-proxy-rx {
+				phandle = <0x3e3>;
+				qcom,msm-dai-q6-dev-id = <0xf1>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-afe-proxy-tx {
+				phandle = <0x3e4>;
+				qcom,msm-dai-q6-dev-id = <0xf0>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-incall-record-rx {
+				phandle = <0x3e5>;
+				qcom,msm-dai-q6-dev-id = <0x8003>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-incall-record-tx {
+				phandle = <0x3e6>;
+				qcom,msm-dai-q6-dev-id = <0x8004>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-incall-music-rx {
+				phandle = <0x3e7>;
+				qcom,msm-dai-q6-dev-id = <0x8005>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-incall-music-2-rx {
+				phandle = <0x3e8>;
+				qcom,msm-dai-q6-dev-id = <0x8002>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-afe-proxy-tx-1 {
+				phandle = <0x3e9>;
+				qcom,msm-dai-q6-dev-id = <0xf2>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-proxy-rx {
+				phandle = <0x3ea>;
+				qcom,msm-dai-q6-dev-id = <0x2002>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-proxy-tx {
+				phandle = <0x3eb>;
+				qcom,msm-dai-q6-dev-id = <0x2003>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-usb-audio-rx {
+				phandle = <0x3ec>;
+				qcom,msm-dai-q6-dev-id = <0x7000>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+
+			qcom,msm-dai-q6-usb-audio-tx {
+				phandle = <0x3ed>;
+				qcom,msm-dai-q6-dev-id = <0x7001>;
+				compatible = "qcom,msm-dai-q6-dev";
+			};
+		};
+
+		qcom,msm-pcm-hostless {
+			phandle = <0x3ee>;
+			compatible = "qcom,msm-pcm-hostless";
+		};
+
+		qcom,audio-pkt-core-platform {
+			phandle = <0x3ef>;
+			compatible = "qcom,audio-pkt-core-platform";
+		};
+
+		qcom,msm-pri-auxpcm {
+			phandle = <0x3f0>;
+			qcom,msm-cpudai-afe-clk-ver = <0x02>;
+			qcom,msm-auxpcm-interface = "primary";
+			qcom,msm-cpudai-auxpcm-pcm-clk-rate = <0x1f4000 0x1f4000>;
+			qcom,msm-cpudai-auxpcm-data = <0x00 0x00>;
+			qcom,msm-cpudai-auxpcm-slot-mapping = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-num-slots = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-quant = <0x02 0x02>;
+			qcom,msm-cpudai-auxpcm-frame = <0x05 0x04>;
+			qcom,msm-cpudai-auxpcm-sync = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-mode = <0x00 0x00>;
+			compatible = "qcom,msm-auxpcm-dev";
+		};
+
+		qcom,msm-sec-auxpcm {
+			phandle = <0x3f1>;
+			qcom,msm-cpudai-afe-clk-ver = <0x02>;
+			qcom,msm-auxpcm-interface = "secondary";
+			qcom,msm-cpudai-auxpcm-pcm-clk-rate = <0x1f4000 0x1f4000>;
+			qcom,msm-cpudai-auxpcm-data = <0x00 0x00>;
+			qcom,msm-cpudai-auxpcm-slot-mapping = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-num-slots = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-quant = <0x02 0x02>;
+			qcom,msm-cpudai-auxpcm-frame = <0x05 0x04>;
+			qcom,msm-cpudai-auxpcm-sync = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-mode = <0x00 0x00>;
+			compatible = "qcom,msm-auxpcm-dev";
+		};
+
+		qcom,msm-tert-auxpcm {
+			phandle = <0x3f2>;
+			qcom,msm-cpudai-afe-clk-ver = <0x02>;
+			qcom,msm-auxpcm-interface = "tertiary";
+			qcom,msm-cpudai-auxpcm-pcm-clk-rate = <0x1f4000 0x1f4000>;
+			qcom,msm-cpudai-auxpcm-data = <0x00 0x00>;
+			qcom,msm-cpudai-auxpcm-slot-mapping = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-num-slots = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-quant = <0x02 0x02>;
+			qcom,msm-cpudai-auxpcm-frame = <0x05 0x04>;
+			qcom,msm-cpudai-auxpcm-sync = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-mode = <0x00 0x00>;
+			compatible = "qcom,msm-auxpcm-dev";
+		};
+
+		qcom,msm-quat-auxpcm {
+			phandle = <0x3f3>;
+			qcom,msm-cpudai-afe-clk-ver = <0x02>;
+			qcom,msm-auxpcm-interface = "quaternary";
+			qcom,msm-cpudai-auxpcm-pcm-clk-rate = <0x1f4000 0x1f4000>;
+			qcom,msm-cpudai-auxpcm-data = <0x00 0x00>;
+			qcom,msm-cpudai-auxpcm-slot-mapping = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-num-slots = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-quant = <0x02 0x02>;
+			qcom,msm-cpudai-auxpcm-frame = <0x05 0x04>;
+			qcom,msm-cpudai-auxpcm-sync = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-mode = <0x00 0x00>;
+			compatible = "qcom,msm-auxpcm-dev";
+		};
+
+		qcom,msm-quin-auxpcm {
+			phandle = <0x3f4>;
+			qcom,msm-cpudai-afe-clk-ver = <0x02>;
+			qcom,msm-auxpcm-interface = "quinary";
+			qcom,msm-cpudai-auxpcm-pcm-clk-rate = <0x1f4000 0x1f4000>;
+			qcom,msm-cpudai-auxpcm-data = <0x00 0x00>;
+			qcom,msm-cpudai-auxpcm-slot-mapping = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-num-slots = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-quant = <0x02 0x02>;
+			qcom,msm-cpudai-auxpcm-frame = <0x05 0x04>;
+			qcom,msm-cpudai-auxpcm-sync = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-mode = <0x00 0x00>;
+			compatible = "qcom,msm-auxpcm-dev";
+		};
+
+		qcom,msm-sen-auxpcm {
+			phandle = <0x3f5>;
+			qcom,msm-cpudai-afe-clk-ver = <0x02>;
+			qcom,msm-auxpcm-interface = "senary";
+			qcom,msm-cpudai-auxpcm-pcm-clk-rate = <0x1f4000 0x1f4000>;
+			qcom,msm-cpudai-auxpcm-data = <0x00 0x00>;
+			qcom,msm-cpudai-auxpcm-slot-mapping = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-num-slots = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-quant = <0x02 0x02>;
+			qcom,msm-cpudai-auxpcm-frame = <0x05 0x04>;
+			qcom,msm-cpudai-auxpcm-sync = <0x01 0x01>;
+			qcom,msm-cpudai-auxpcm-mode = <0x00 0x00>;
+			compatible = "qcom,msm-auxpcm-dev";
+		};
+
+		qcom,msm-hdmi-dba-codec-rx {
+			phandle = <0x3f6>;
+			qcom,dba-bridge-chip = "adv7533";
+			compatible = "qcom,msm-hdmi-dba-codec-rx";
+		};
+
+		qcom,msm-adsp-loader {
+			phandle = <0x3f7>;
+			qcom,adsp-state = <0x00>;
+			qcom,rproc-handle = <0x2e2>;
+			compatible = "qcom,adsp-loader";
+			status = "ok";
+		};
+
+		qcom,msm-adsp-notify {
+			phandle = <0x3f8>;
+			qcom,rproc-handle = <0x2e2>;
+			compatible = "qcom,adsp-notify";
+			status = "ok";
+		};
+
+		qcom,msm-dai-tdm-pri-rx {
+			phandle = <0x3f9>;
+			qcom,msm-cpudai-tdm-data-delay = <0x01>;
+			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
+			qcom,msm-cpudai-tdm-data-out = <0x00>;
+			qcom,msm-cpudai-tdm-sync-src = <0x01>;
+			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
+			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
+			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
+			qcom,msm-cpudai-tdm-group-port-id = <0x9000>;
+			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
+			qcom,msm-cpudai-tdm-group-id = <0x9100>;
+			compatible = "qcom,msm-dai-tdm";
+
+			qcom,msm-dai-q6-tdm-pri-rx-0 {
+				phandle = <0x3fa>;
+				qcom,msm-cpudai-tdm-data-align = <0x00>;
+				qcom,msm-cpudai-tdm-dev-id = <0x9000>;
+				compatible = "qcom,msm-dai-q6-tdm";
+			};
+		};
+
+		qcom,msm-dai-tdm-pri-tx {
+			phandle = <0x3fb>;
+			qcom,msm-cpudai-tdm-data-delay = <0x01>;
+			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
+			qcom,msm-cpudai-tdm-data-out = <0x00>;
+			qcom,msm-cpudai-tdm-sync-src = <0x01>;
+			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
+			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
+			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
+			qcom,msm-cpudai-tdm-group-port-id = <0x9001>;
+			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
+			qcom,msm-cpudai-tdm-group-id = <0x9101>;
+			compatible = "qcom,msm-dai-tdm";
+
+			qcom,msm-dai-q6-tdm-pri-tx-0 {
+				phandle = <0x3fc>;
+				qcom,msm-cpudai-tdm-data-align = <0x00>;
+				qcom,msm-cpudai-tdm-dev-id = <0x9001>;
+				compatible = "qcom,msm-dai-q6-tdm";
+			};
+		};
+
+		qcom,msm-dai-tdm-sec-rx {
+			phandle = <0x3fd>;
+			qcom,msm-cpudai-tdm-data-delay = <0x01>;
+			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
+			qcom,msm-cpudai-tdm-data-out = <0x00>;
+			qcom,msm-cpudai-tdm-sync-src = <0x01>;
+			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
+			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
+			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
+			qcom,msm-cpudai-tdm-group-port-id = <0x9010>;
+			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
+			qcom,msm-cpudai-tdm-group-id = <0x9110>;
+			compatible = "qcom,msm-dai-tdm";
+
+			qcom,msm-dai-q6-tdm-sec-rx-0 {
+				phandle = <0x3fe>;
+				qcom,msm-cpudai-tdm-data-align = <0x00>;
+				qcom,msm-cpudai-tdm-dev-id = <0x9010>;
+				compatible = "qcom,msm-dai-q6-tdm";
+			};
+		};
+
+		qcom,msm-dai-tdm-sec-tx {
+			phandle = <0x3ff>;
+			qcom,msm-cpudai-tdm-data-delay = <0x01>;
+			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
+			qcom,msm-cpudai-tdm-data-out = <0x00>;
+			qcom,msm-cpudai-tdm-sync-src = <0x01>;
+			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
+			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
+			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
+			qcom,msm-cpudai-tdm-group-port-id = <0x9011>;
+			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
+			qcom,msm-cpudai-tdm-group-id = <0x9111>;
+			compatible = "qcom,msm-dai-tdm";
+
+			qcom,msm-dai-q6-tdm-sec-tx-0 {
+				phandle = <0x400>;
+				qcom,msm-cpudai-tdm-data-align = <0x00>;
+				qcom,msm-cpudai-tdm-dev-id = <0x9011>;
+				compatible = "qcom,msm-dai-q6-tdm";
+			};
+		};
+
+		qcom,msm-dai-tdm-tert-rx {
+			phandle = <0x401>;
+			qcom,msm-cpudai-tdm-data-delay = <0x01>;
+			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
+			qcom,msm-cpudai-tdm-data-out = <0x00>;
+			qcom,msm-cpudai-tdm-sync-src = <0x01>;
+			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
+			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
+			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
+			qcom,msm-cpudai-tdm-group-port-id = <0x9020>;
+			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
+			qcom,msm-cpudai-tdm-group-id = <0x9120>;
+			compatible = "qcom,msm-dai-tdm";
+
+			qcom,msm-dai-q6-tdm-tert-rx-0 {
+				phandle = <0x402>;
+				qcom,msm-cpudai-tdm-data-align = <0x00>;
+				qcom,msm-cpudai-tdm-dev-id = <0x9020>;
+				compatible = "qcom,msm-dai-q6-tdm";
+			};
+		};
+
+		qcom,msm-dai-tdm-tert-tx {
+			phandle = <0x403>;
+			qcom,msm-cpudai-tdm-data-delay = <0x01>;
+			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
+			qcom,msm-cpudai-tdm-data-out = <0x00>;
+			qcom,msm-cpudai-tdm-sync-src = <0x01>;
+			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
+			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
+			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
+			qcom,msm-cpudai-tdm-group-port-id = <0x9021>;
+			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
+			qcom,msm-cpudai-tdm-group-id = <0x9121>;
+			compatible = "qcom,msm-dai-tdm";
+
+			qcom,msm-dai-q6-tdm-tert-tx-0 {
+				phandle = <0x404>;
+				qcom,msm-cpudai-tdm-data-align = <0x00>;
+				qcom,msm-cpudai-tdm-dev-id = <0x9021>;
+				compatible = "qcom,msm-dai-q6-tdm";
+			};
+		};
+
+		qcom,msm-dai-tdm-quat-rx {
+			phandle = <0x405>;
+			qcom,msm-cpudai-tdm-data-delay = <0x01>;
+			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
+			qcom,msm-cpudai-tdm-data-out = <0x00>;
+			qcom,msm-cpudai-tdm-sync-src = <0x01>;
+			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
+			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
+			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
+			qcom,msm-cpudai-tdm-group-port-id = <0x9030>;
+			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
+			qcom,msm-cpudai-tdm-group-id = <0x9130>;
+			compatible = "qcom,msm-dai-tdm";
+
+			qcom,msm-dai-q6-tdm-quat-rx-0 {
+				phandle = <0x406>;
+				qcom,msm-cpudai-tdm-data-align = <0x00>;
+				qcom,msm-cpudai-tdm-dev-id = <0x9030>;
+				compatible = "qcom,msm-dai-q6-tdm";
+			};
+		};
+
+		qcom,msm-dai-tdm-quat-tx {
+			phandle = <0x407>;
+			qcom,msm-cpudai-tdm-data-delay = <0x01>;
+			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
+			qcom,msm-cpudai-tdm-data-out = <0x00>;
+			qcom,msm-cpudai-tdm-sync-src = <0x01>;
+			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
+			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
+			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
+			qcom,msm-cpudai-tdm-group-port-id = <0x9031>;
+			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
+			qcom,msm-cpudai-tdm-group-id = <0x9131>;
+			compatible = "qcom,msm-dai-tdm";
+
+			qcom,msm-dai-q6-tdm-quat-tx-0 {
+				phandle = <0x408>;
+				qcom,msm-cpudai-tdm-data-align = <0x00>;
+				qcom,msm-cpudai-tdm-dev-id = <0x9031>;
+				compatible = "qcom,msm-dai-q6-tdm";
+			};
+		};
+
+		qcom,msm-dai-tdm-quin-rx {
+			phandle = <0x409>;
+			qcom,msm-cpudai-tdm-data-delay = <0x01>;
+			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
+			qcom,msm-cpudai-tdm-data-out = <0x00>;
+			qcom,msm-cpudai-tdm-sync-src = <0x01>;
+			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
+			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
+			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
+			qcom,msm-cpudai-tdm-group-port-id = <0x9040>;
+			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
+			qcom,msm-cpudai-tdm-group-id = <0x9140>;
+			compatible = "qcom,msm-dai-tdm";
+
+			qcom,msm-dai-q6-tdm-quin-rx-0 {
+				phandle = <0x40a>;
+				qcom,msm-cpudai-tdm-data-align = <0x00>;
+				qcom,msm-cpudai-tdm-dev-id = <0x9040>;
+				compatible = "qcom,msm-dai-q6-tdm";
+			};
+		};
+
+		qcom,msm-dai-tdm-quin-tx {
+			phandle = <0x40b>;
+			qcom,msm-cpudai-tdm-data-delay = <0x01>;
+			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
+			qcom,msm-cpudai-tdm-data-out = <0x00>;
+			qcom,msm-cpudai-tdm-sync-src = <0x01>;
+			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
+			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
+			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
+			qcom,msm-cpudai-tdm-group-port-id = <0x9041>;
+			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
+			qcom,msm-cpudai-tdm-group-id = <0x9141>;
+			compatible = "qcom,msm-dai-tdm";
+
+			qcom,msm-dai-q6-tdm-quin-tx-0 {
+				phandle = <0x40c>;
+				qcom,msm-cpudai-tdm-data-align = <0x00>;
+				qcom,msm-cpudai-tdm-dev-id = <0x9041>;
+				compatible = "qcom,msm-dai-q6-tdm";
+			};
+		};
+
+		qcom,msm-dai-tdm-sen-rx {
+			phandle = <0x40d>;
+			qcom,msm-cpudai-tdm-data-delay = <0x01>;
+			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
+			qcom,msm-cpudai-tdm-data-out = <0x00>;
+			qcom,msm-cpudai-tdm-sync-src = <0x01>;
+			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
+			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
+			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
+			qcom,msm-cpudai-tdm-group-port-id = <0x9050>;
+			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
+			qcom,msm-cpudai-tdm-group-id = <0x9150>;
+			compatible = "qcom,msm-dai-tdm";
+
+			qcom,msm-dai-q6-tdm-sen-rx-0 {
+				phandle = <0x40e>;
+				qcom,msm-cpudai-tdm-data-align = <0x00>;
+				qcom,msm-cpudai-tdm-dev-id = <0x9050>;
+				compatible = "qcom,msm-dai-q6-tdm";
+			};
+		};
+
+		qcom,msm-dai-tdm-sen-tx {
+			phandle = <0x40f>;
+			qcom,msm-cpudai-tdm-data-delay = <0x01>;
+			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
+			qcom,msm-cpudai-tdm-data-out = <0x00>;
+			qcom,msm-cpudai-tdm-sync-src = <0x01>;
+			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
+			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
+			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
+			qcom,msm-cpudai-tdm-group-port-id = <0x9051>;
+			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
+			qcom,msm-cpudai-tdm-group-id = <0x9151>;
+			compatible = "qcom,msm-dai-tdm";
+
+			qcom,msm-dai-q6-tdm-sen-tx-0 {
+				phandle = <0x410>;
+				qcom,msm-cpudai-tdm-data-align = <0x00>;
+				qcom,msm-cpudai-tdm-dev-id = <0x9051>;
+				compatible = "qcom,msm-dai-q6-tdm";
+			};
+		};
+
+		qcom,msm-dai-q6-spdif-pri-rx {
+			phandle = <0x411>;
+			qcom,msm-dai-q6-dev-id = <0x5000>;
+			compatible = "qcom,msm-dai-q6-spdif";
+		};
+
+		qcom,msm-dai-q6-spdif-pri-tx {
+			phandle = <0x412>;
+			qcom,msm-dai-q6-dev-id = <0x5001>;
+			compatible = "qcom,msm-dai-q6-spdif";
+		};
+
+		qcom,msm-dai-q6-spdif-sec-rx {
+			phandle = <0x413>;
+			qcom,msm-dai-q6-dev-id = <0x5002>;
+			compatible = "qcom,msm-dai-q6-spdif";
+		};
+
+		qcom,msm-dai-q6-spdif-sec-tx {
+			phandle = <0x414>;
+			qcom,msm-dai-q6-dev-id = <0x5003>;
+			compatible = "qcom,msm-dai-q6-spdif";
+		};
+
+		qcom,msm-dai-q6-afe-loopback-tx {
+			phandle = <0x415>;
+			qcom,msm-dai-q6-dev-id = <0x6001>;
+			compatible = "qcom,msm-dai-q6-dev";
+		};
+
+		spf_core_platform {
+			phandle = <0x416>;
+			compatible = "qcom,spf-core-platform";
+
+			qcom,msm-audio-ion {
+				phandle = <0x417>;
+				dma-coherent;
+				qcom,smmu-sid-mask = <0x00 0x0f>;
+				qcom,iommu-dma-addr-pool = <0x10000000 0x10000000>;
+				iommus = <0x29 0x1801 0x00>;
+				qcom,smmu-enabled;
+				qcom,smmu-version = <0x02>;
+				compatible = "qcom,msm-audio-ion";
+			};
+
+			qcom,msm-audio-ion-cma {
+				phandle = <0x418>;
+				compatible = "qcom,msm-audio-ion-cma";
+			};
+
+			lpi_pinctrl@3440000 {
+				phandle = <0x419>;
+				clocks = <0x3a7 0x00 0x3a8 0x00>;
+				clock-names = "lpass_core_hw_vote\0lpass_audio_hw_vote";
+				qcom,lpi-slew-offset-tbl = <0x00 0x02 0x04 0x08 0x0a 0x0c 0x00 0x00 0x00 0x00 0x10 0x12 0x00 0x00 0x06 0x14 0x16 0x00 0x00 0x00 0x00 0x00 0x00>;
+				qcom,lpi-offset-tbl = <0x00 0x1000 0x2000 0x3000 0x4000 0x5000 0x6000 0x7000 0x8000 0x9000 0xa000 0xb000 0xc000 0xd000 0xe000 0xf000 0x10000 0x11000 0x12000 0x13000 0x14000 0x15000 0x16000>;
+				#gpio-cells = <0x02>;
+				gpio-controller;
+				qcom,gpios-count = <0x17>;
+				qcom,slew-reg = <0x34da000 0x00>;
+				reg = <0x3440000 0x00>;
+				compatible = "qcom,lpi-pinctrl";
+			};
+
+			lpass-cdc {
+				phandle = <0x41a>;
+				clocks = <0x3a7 0x00 0x3a8 0x00>;
+				clock-names = "lpass_core_hw_vote\0lpass_audio_hw_vote";
+				compatible = "qcom,lpass-cdc";
+
+				lpass-cdc-clk-rsc-mngr {
+					compatible = "qcom,lpass-cdc-clk-rsc-mngr";
+				};
+
+				va-macro@33F0000 {
+					phandle = <0x41b>;
+
+					va_swr_master {
+						phandle = <0x41c>;
+					};
+				};
+
+				tx-macro@3220000 {
+					phandle = <0x41d>;
+				};
+
+				rx-macro@3200000 {
+					phandle = <0x41e>;
+
+					rx_swr_master {
+						phandle = <0x41f>;
+					};
+				};
+
+				wsa-macro@3240000 {
+					phandle = <0x420>;
+
+					wsa_swr_master {
+						phandle = <0x421>;
+					};
+				};
+
+				wsa2-macro@31E0000 {
+					phandle = <0x422>;
+
+					wsa2_swr_master {
+						phandle = <0x423>;
+					};
+				};
+			};
+
+			sound {
+				phandle = <0x424>;
+				fsa4480-i2c-handle = <0x360>;
+				clocks = <0x3a8 0x00>;
+				clock-names = "lpass_audio_hw_vote";
+				qcom,afe-rxtx-lb = <0x00>;
+				qcom,ext-disp-audio-rx = <0x00>;
+				qcom,wcn-bt = <0x00>;
+				qcom,auxpcm-audio-intf = <0x01>;
+				qcom,mi2s-audio-intf = <0x01>;
+				compatible = "qcom,waipio-asoc-snd";
+			};
+		};
+
+		vote_lpass_core_hw {
+			phandle = <0x3a7>;
+			#clock-cells = <0x01>;
+			qcom,codec-ext-clk-src = <0x09>;
+			compatible = "qcom,audio-ref-clk";
+		};
+
+		vote_lpass_audio_hw {
+			phandle = <0x3a8>;
+			#clock-cells = <0x01>;
+			qcom,codec-ext-clk-src = <0x0b>;
+			compatible = "qcom,audio-ref-clk";
+		};
+
 		qcom,cam-req-mgr {
 			status = "ok";
 			compatible = "qcom,cam-req-mgr";
@@ -14840,7 +15883,7 @@
 		};
 
 		qcom,csiphy0@ace4000 {
-			phandle = <0x3ce>;
+			phandle = <0x455>;
 			status = "ok";
 			clock-rates = <0x11e1a300 0x00 0x11e1a300 0x00 0x17d78400 0x00 0x11e1a300 0x00 0x17d78400 0x00 0x11e1a300 0x00 0x17d78400 0x00 0x11e1a300 0x00>;
 			clock-cntl-level = "lowsvs\0svs\0svs_l1\0nominal";
@@ -14867,7 +15910,7 @@
 		};
 
 		qcom,csiphy1@ace6000 {
-			phandle = <0x3cf>;
+			phandle = <0x456>;
 			status = "ok";
 			clock-rates = <0x11e1a300 0x00 0x11e1a300 0x00 0x17d78400 0x00 0x11e1a300 0x00 0x17d78400 0x00 0x11e1a300 0x00 0x17d78400 0x00 0x11e1a300 0x00>;
 			clock-cntl-level = "lowsvs\0svs\0svs_l1\0nominal";
@@ -14894,7 +15937,7 @@
 		};
 
 		qcom,csiphy2@ace8000 {
-			phandle = <0x3d0>;
+			phandle = <0x457>;
 			status = "ok";
 			clock-rates = <0x11e1a300 0x00 0x11e1a300 0x00 0x17d78400 0x00 0x11e1a300 0x00 0x17d78400 0x00 0x11e1a300 0x00 0x17d78400 0x00 0x11e1a300 0x00>;
 			clock-cntl-level = "lowsvs\0svs\0svs_l1\0nominal";
@@ -14921,7 +15964,7 @@
 		};
 
 		qcom,csiphy3@acea000 {
-			phandle = <0x3d1>;
+			phandle = <0x458>;
 			status = "ok";
 			clock-rates = <0x11e1a300 0x00 0x11e1a300 0x00 0x17d78400 0x00 0x11e1a300 0x00 0x17d78400 0x00 0x11e1a300 0x00 0x17d78400 0x00 0x11e1a300 0x00>;
 			clock-cntl-level = "lowsvs\0svs\0svs_l1\0nominal";
@@ -14948,12 +15991,12 @@
 		};
 
 		qcom,cci0@ac15000 {
-			phandle = <0x3d2>;
+			phandle = <0x459>;
 			status = "ok";
-			pinctrl-3 = <0x3a6 0x3a7>;
-			pinctrl-2 = <0x3a4 0x3a5>;
-			pinctrl-1 = <0x3a2 0x3a3>;
-			pinctrl-0 = <0x3a0 0x3a1>;
+			pinctrl-3 = <0x42d 0x42e>;
+			pinctrl-2 = <0x42b 0x42c>;
+			pinctrl-1 = <0x429 0x42a>;
+			pinctrl-0 = <0x427 0x428>;
 			pinctrl-names = "m0_active\0m0_suspend\0m1_active\0m1_suspend";
 			pctrl-map-names = "m0\0m1";
 			pctrl-idx-mapping = <0x00 0x01>;
@@ -14973,7 +16016,7 @@
 			cell-index = <0x00>;
 
 			qcom,i2c_standard_mode {
-				phandle = <0x3d3>;
+				phandle = <0x45a>;
 				status = "ok";
 				cci-clk-src = <0x23c3460>;
 				hw-tsp = <0x03>;
@@ -14989,7 +16032,7 @@
 			};
 
 			qcom,i2c_fast_mode {
-				phandle = <0x3d4>;
+				phandle = <0x45b>;
 				status = "ok";
 				cci-clk-src = <0x23c3460>;
 				hw-tsp = <0x03>;
@@ -15005,7 +16048,7 @@
 			};
 
 			qcom,i2c_custom_mode {
-				phandle = <0x3d5>;
+				phandle = <0x45c>;
 				status = "ok";
 				cci-clk-src = <0x23c3460>;
 				hw-tsp = <0x03>;
@@ -15021,7 +16064,7 @@
 			};
 
 			qcom,i2c_fast_plus_mode {
-				phandle = <0x3d6>;
+				phandle = <0x45d>;
 				status = "ok";
 				cci-clk-src = <0x23c3460>;
 				hw-tsp = <0x03>;
@@ -15038,12 +16081,12 @@
 		};
 
 		qcom,cci1@ac16000 {
-			phandle = <0x3d7>;
+			phandle = <0x45e>;
 			status = "ok";
-			pinctrl-3 = <0x3ae 0x3af>;
-			pinctrl-2 = <0x3ac 0x3ad>;
-			pinctrl-1 = <0x3aa 0x3ab>;
-			pinctrl-0 = <0x3a8 0x3a9>;
+			pinctrl-3 = <0x435 0x436>;
+			pinctrl-2 = <0x433 0x434>;
+			pinctrl-1 = <0x431 0x432>;
+			pinctrl-0 = <0x42f 0x430>;
 			pinctrl-names = "m0_active\0m0_suspend\0m1_active\0m1_suspend";
 			pctrl-map-names = "m0\0m1";
 			pctrl-idx-mapping = <0x00 0x01>;
@@ -15063,7 +16106,7 @@
 			cell-index = <0x01>;
 
 			qcom,i2c_standard_mode {
-				phandle = <0x3d8>;
+				phandle = <0x45f>;
 				status = "ok";
 				cci-clk-src = <0x23c3460>;
 				hw-tsp = <0x03>;
@@ -15079,7 +16122,7 @@
 			};
 
 			qcom,i2c_fast_mode {
-				phandle = <0x3d9>;
+				phandle = <0x460>;
 				status = "ok";
 				cci-clk-src = <0x23c3460>;
 				hw-tsp = <0x03>;
@@ -15095,7 +16138,7 @@
 			};
 
 			qcom,i2c_custom_mode {
-				phandle = <0x3da>;
+				phandle = <0x461>;
 				status = "ok";
 				cci-clk-src = <0x23c3460>;
 				hw-tsp = <0x03>;
@@ -15111,7 +16154,7 @@
 			};
 
 			qcom,i2c_fast_plus_mode {
-				phandle = <0x3db>;
+				phandle = <0x462>;
 				status = "ok";
 				cci-clk-src = <0x23c3460>;
 				hw-tsp = <0x03>;
@@ -15142,7 +16185,7 @@
 				compatible = "qcom,msm-cam-smmu-cb";
 
 				iova-mem-map {
-					phandle = <0x3dc>;
+					phandle = <0x463>;
 
 					iova-mem-region-io {
 						status = "ok";
@@ -15163,7 +16206,7 @@
 				compatible = "qcom,msm-cam-smmu-cb";
 
 				iova-mem-map {
-					phandle = <0x3dd>;
+					phandle = <0x464>;
 
 					iova-mem-region-shared {
 						status = "ok";
@@ -15211,7 +16254,7 @@
 				compatible = "qcom,msm-cam-smmu-cb";
 
 				iova-mem-map {
-					phandle = <0x3de>;
+					phandle = <0x465>;
 
 					iova-mem-region-io {
 						status = "ok";
@@ -15232,7 +16275,7 @@
 				compatible = "qcom,msm-cam-smmu-cb";
 
 				iova-mem-map {
-					phandle = <0x3df>;
+					phandle = <0x466>;
 
 					iova-mem-region-io {
 						status = "ok";
@@ -15291,7 +16334,7 @@
 					level-index = <0x03>;
 
 					level3-rt0-rd-wr-sum {
-						phandle = <0x3b0>;
+						phandle = <0x437>;
 						ib-bw-voting-needed;
 						traffic-merge-type = <0x00>;
 						node-name = "level3-rt0-rd-wr-sum";
@@ -15303,7 +16346,7 @@
 					};
 
 					level3-nrt0-rd-wr-sum {
-						phandle = <0x3b1>;
+						phandle = <0x438>;
 						traffic-merge-type = <0x00>;
 						node-name = "level3-nrt0-rd-wr-sum";
 						cell-index = <0x01>;
@@ -15314,7 +16357,7 @@
 					};
 
 					level3-nrt1-rd-wr-sum {
-						phandle = <0x3b2>;
+						phandle = <0x439>;
 						traffic-merge-type = <0x00>;
 						node-name = "level3-nrt1-rd-wr-sum";
 						cell-index = <0x02>;
@@ -15330,42 +16373,42 @@
 					level-index = <0x02>;
 
 					level2-rt0-wr {
-						phandle = <0x3b3>;
+						phandle = <0x43a>;
 						traffic-merge-type = <0x01>;
-						parent-node = <0x3b0>;
+						parent-node = <0x437>;
 						node-name = "level2-rt0-wr";
 						cell-index = <0x03>;
 					};
 
 					level2-rt0-rd {
-						phandle = <0x3e0>;
+						phandle = <0x467>;
 						traffic-merge-type = <0x01>;
-						parent-node = <0x3b0>;
+						parent-node = <0x437>;
 						node-name = "level2-rt0-rd";
 						cell-index = <0x04>;
 					};
 
 					level2-nrt0-wr {
-						phandle = <0x3b4>;
+						phandle = <0x43b>;
 						traffic-merge-type = <0x00>;
-						parent-node = <0x3b1>;
+						parent-node = <0x438>;
 						node-name = "level2-nrt0-wr";
 						cell-index = <0x05>;
 					};
 
 					level2-nrt0-rd {
-						phandle = <0x3b5>;
+						phandle = <0x43c>;
 						traffic-merge-type = <0x00>;
-						parent-node = <0x3b1>;
+						parent-node = <0x438>;
 						node-name = "level2-nrt0-rd";
 						cell-index = <0x06>;
 					};
 
 					level2-nrt1-rd {
-						phandle = <0x3b9>;
+						phandle = <0x440>;
 						bus-width-factor = <0x04>;
 						traffic-merge-type = <0x00>;
-						parent-node = <0x3b2>;
+						parent-node = <0x439>;
 						node-name = "level2-nrt1-rd";
 						cell-index = <0x07>;
 					};
@@ -15376,49 +16419,49 @@
 					level-index = <0x01>;
 
 					level1-rt0-wr0 {
-						phandle = <0x3b6>;
+						phandle = <0x43d>;
 						traffic-merge-type = <0x00>;
-						parent-node = <0x3b3>;
+						parent-node = <0x43a>;
 						node-name = "level1-tfe-bayer-status-wr";
 						cell-index = <0x08>;
 					};
 
 					level1-rt0-wr1 {
-						phandle = <0x3b7>;
+						phandle = <0x43e>;
 						traffic-merge-type = <0x00>;
-						parent-node = <0x3b3>;
+						parent-node = <0x43a>;
 						node-name = "level1-tfe-rdi-raw-wr";
 						cell-index = <0x09>;
 					};
 
 					level1-nrt0-wr0 {
-						phandle = <0x3e1>;
+						phandle = <0x468>;
 						traffic-merge-type = <0x00>;
-						parent-node = <0x3b4>;
+						parent-node = <0x43b>;
 						node-name = "level1-nrt0-wr0";
 						cell-index = <0x0a>;
 					};
 
 					level1-nrt0-rd0 {
-						phandle = <0x3e2>;
+						phandle = <0x469>;
 						traffic-merge-type = <0x00>;
-						parent-node = <0x3b5>;
+						parent-node = <0x43c>;
 						node-name = "level1-nrt0-rd0";
 						cell-index = <0x0b>;
 					};
 
 					level1-nrt0-wr1 {
-						phandle = <0x3e3>;
+						phandle = <0x46a>;
 						traffic-merge-type = <0x00>;
-						parent-node = <0x3b5>;
+						parent-node = <0x43c>;
 						node-name = "level1-nrt0-wr1";
 						cell-index = <0x0c>;
 					};
 
 					level1-nrt0-rd1 {
-						phandle = <0x3b8>;
+						phandle = <0x43f>;
 						traffic-merge-type = <0x00>;
-						parent-node = <0x3b5>;
+						parent-node = <0x43c>;
 						node-name = "level1-nrt0-rd1";
 						cell-index = <0x0d>;
 					};
@@ -15428,8 +16471,8 @@
 					level-index = <0x00>;
 
 					tfe0_bayer_stats_wr {
-						phandle = <0x3e4>;
-						parent-node = <0x3b6>;
+						phandle = <0x46b>;
+						parent-node = <0x43d>;
 						constituent-paths = <0x01 0x02 0x03>;
 						traffic-transaction-type = <0x01>;
 						traffic-data = <0x100>;
@@ -15439,8 +16482,8 @@
 					};
 
 					tfe1-ubwc-wr {
-						phandle = <0x3e5>;
-						parent-node = <0x3b6>;
+						phandle = <0x46c>;
+						parent-node = <0x43d>;
 						constituent-paths = <0x01 0x02 0x03>;
 						traffic-transaction-type = <0x01>;
 						traffic-data = <0x100>;
@@ -15450,8 +16493,8 @@
 					};
 
 					tfe2-ubwc-wr {
-						phandle = <0x3e6>;
-						parent-node = <0x3b6>;
+						phandle = <0x46d>;
+						parent-node = <0x43d>;
 						constituent-paths = <0x01 0x02 0x03>;
 						traffic-transaction-type = <0x01>;
 						traffic-data = <0x100>;
@@ -15461,8 +16504,8 @@
 					};
 
 					tfe0_rdi_raw_wr {
-						phandle = <0x3e7>;
-						parent-node = <0x3b7>;
+						phandle = <0x46e>;
+						parent-node = <0x43e>;
 						constituent-paths = <0x04 0x05 0x06 0x09>;
 						traffic-transaction-type = <0x01>;
 						traffic-data = <0x104>;
@@ -15472,8 +16515,8 @@
 					};
 
 					tfe1-rdi-pixel-raw-wr {
-						phandle = <0x3e8>;
-						parent-node = <0x3b7>;
+						phandle = <0x46f>;
+						parent-node = <0x43e>;
 						constituent-paths = <0x04 0x05 0x06 0x09>;
 						traffic-transaction-type = <0x01>;
 						traffic-data = <0x104>;
@@ -15483,8 +16526,8 @@
 					};
 
 					tfe2-rdi-pixel-raw-wr {
-						phandle = <0x3e9>;
-						parent-node = <0x3b7>;
+						phandle = <0x470>;
+						parent-node = <0x43e>;
 						constituent-paths = <0x04 0x05 0x06 0x09>;
 						traffic-transaction-type = <0x01>;
 						traffic-data = <0x104>;
@@ -15494,8 +16537,8 @@
 					};
 
 					ipe0-all-wr {
-						phandle = <0x3ea>;
-						parent-node = <0x3b4>;
+						phandle = <0x471>;
+						parent-node = <0x43b>;
 						constituent-paths = <0x22 0x23 0x24>;
 						traffic-transaction-type = <0x01>;
 						traffic-data = <0x100>;
@@ -15505,8 +16548,8 @@
 					};
 
 					bps0-all-wr {
-						phandle = <0x3eb>;
-						parent-node = <0x3b4>;
+						phandle = <0x472>;
+						parent-node = <0x43b>;
 						traffic-transaction-type = <0x01>;
 						traffic-data = <0x100>;
 						client-name = "bps0";
@@ -15515,8 +16558,8 @@
 					};
 
 					bps0-all-rd {
-						phandle = <0x3ec>;
-						parent-node = <0x3b5>;
+						phandle = <0x473>;
+						parent-node = <0x43c>;
 						traffic-transaction-type = <0x00>;
 						traffic-data = <0x100>;
 						client-name = "bps0";
@@ -15525,8 +16568,8 @@
 					};
 
 					ipe0-ref-rd {
-						phandle = <0x3ed>;
-						parent-node = <0x3b5>;
+						phandle = <0x474>;
+						parent-node = <0x43c>;
 						traffic-transaction-type = <0x00>;
 						traffic-data = <0x21>;
 						client-name = "ipe0";
@@ -15535,8 +16578,8 @@
 					};
 
 					ipe0-in-rd {
-						phandle = <0x3ee>;
-						parent-node = <0x3b5>;
+						phandle = <0x475>;
+						parent-node = <0x43c>;
 						traffic-transaction-type = <0x00>;
 						traffic-data = <0x20>;
 						client-name = "ipe0";
@@ -15545,8 +16588,8 @@
 					};
 
 					cre-all-rd {
-						phandle = <0x3ef>;
-						parent-node = <0x3b5>;
+						phandle = <0x476>;
+						parent-node = <0x43c>;
 						constituent-paths = <0x80>;
 						traffic-transaction-type = <0x00>;
 						traffic-data = <0x100>;
@@ -15556,8 +16599,8 @@
 					};
 
 					cre-all-wr {
-						phandle = <0x3f0>;
-						parent-node = <0x3b4>;
+						phandle = <0x477>;
+						parent-node = <0x43b>;
 						constituent-paths = <0x81>;
 						traffic-transaction-type = <0x01>;
 						traffic-data = <0x100>;
@@ -15567,8 +16610,8 @@
 					};
 
 					cpas-cdm0-all-rd {
-						phandle = <0x3f1>;
-						parent-node = <0x3b8>;
+						phandle = <0x478>;
+						parent-node = <0x43f>;
 						traffic-transaction-type = <0x00>;
 						traffic-data = <0x100>;
 						client-name = "cpas-cdm0";
@@ -15577,8 +16620,8 @@
 					};
 
 					icp0-all-rd {
-						phandle = <0x3f2>;
-						parent-node = <0x3b9>;
+						phandle = <0x479>;
+						parent-node = <0x440>;
 						traffic-transaction-type = <0x00>;
 						traffic-data = <0x100>;
 						client-name = "icp0";
@@ -15629,7 +16672,7 @@
 		};
 
 		qcom,tfe_csid0@ac62000 {
-			phandle = <0x3f3>;
+			phandle = <0x47a>;
 			status = "ok";
 			clock-control-debugfs = "true";
 			src-clock-name = "tfe0_csid_clk_src";
@@ -15649,7 +16692,7 @@
 		};
 
 		qcom,tfe0@ac62000 {
-			phandle = <0x3f4>;
+			phandle = <0x47b>;
 			status = "ok";
 			cam_hw_pid = <0x04 0x08>;
 			clock-control-debugfs = "true";
@@ -15671,7 +16714,7 @@
 		};
 
 		qcom,tfe_csid1@ac71000 {
-			phandle = <0x3f5>;
+			phandle = <0x47c>;
 			status = "ok";
 			clock-control-debugfs = "true";
 			src-clock-name = "tfe1_csid_clk_src";
@@ -15691,7 +16734,7 @@
 		};
 
 		qcom,tfe1@ac71000 {
-			phandle = <0x3f6>;
+			phandle = <0x47d>;
 			status = "ok";
 			cam_hw_pid = <0x05 0x09>;
 			clock-control-debugfs = "true";
@@ -15713,7 +16756,7 @@
 		};
 
 		qcom,tfe_csid2@ac80000 {
-			phandle = <0x3f7>;
+			phandle = <0x47e>;
 			status = "ok";
 			clock-control-debugfs = "true";
 			src-clock-name = "tfe2_csid_clk_src";
@@ -15733,7 +16776,7 @@
 		};
 
 		qcom,tfe2@ac80000 {
-			phandle = <0x3f8>;
+			phandle = <0x47f>;
 			status = "ok";
 			cam_hw_pid = <0x06 0x0a>;
 			clock-control-debugfs = "true";
@@ -15755,7 +16798,7 @@
 		};
 
 		qcom,tpg13@acf6000 {
-			phandle = <0x3f9>;
+			phandle = <0x480>;
 			status = "ok";
 			src-clock-name = "cphy_rx_clk_src";
 			clock-cntl-level = "lowsvs\0svs\0svs_l1\0nominal";
@@ -15776,7 +16819,7 @@
 		};
 
 		qcom,tpg14@acf7000 {
-			phandle = <0x3fa>;
+			phandle = <0x481>;
 			status = "ok";
 			src-clock-name = "cphy_rx_clk_src";
 			clock-cntl-level = "lowsvs\0svs\0svs_l1\0nominal";
@@ -15808,7 +16851,7 @@
 		};
 
 		qcom,lx7 {
-			phandle = <0x3fb>;
+			phandle = <0x482>;
 			status = "ok";
 			cam_hw_pid = <0x0b>;
 			qos-val = <0xa0a>;
@@ -15844,7 +16887,7 @@
 		};
 
 		qcom,cre@acfa000 {
-			phandle = <0x3fc>;
+			phandle = <0x483>;
 			status = "ok";
 			cam_hw_pid = <0x0d 0x0c>;
 			clock-control-debugfs = "true";
@@ -15865,7 +16908,7 @@
 		};
 
 		qcom,ipe0@ac42000 {
-			phandle = <0x3fd>;
+			phandle = <0x484>;
 			status = "ok";
 			cam_hw_pid = <0x10 0x02>;
 			clock-control-debugfs = "true";
@@ -15885,7 +16928,7 @@
 		};
 
 		qcom,bps@ac2c000 {
-			phandle = <0x3fe>;
+			phandle = <0x485>;
 			status = "ok";
 			cam_hw_pid = <0x11 0x03>;
 			clock-control-debugfs = "true";
@@ -15905,20 +16948,20 @@
 		};
 
 		qcom,kgsl-iommu@3da0000 {
-			phandle = <0x3ff>;
+			phandle = <0x486>;
 			vddcx-supply = <0x1f4>;
 			reg = <0x3da0000 0x50000>;
 			compatible = "qcom,kgsl-smmu-v2";
 
 			gfx3d_user {
-				phandle = <0x400>;
+				phandle = <0x487>;
 				qcom,iommu-dma = "disabled";
 				iommus = <0x1fe 0x00 0x400>;
 				compatible = "qcom,smmu-kgsl-cb";
 			};
 
 			gfx3d_secure {
-				phandle = <0x401>;
+				phandle = <0x488>;
 				qcom,iommu-dma = "disabled";
 				iommus = <0x1fe 0x02 0x400>;
 				compatible = "qcom,smmu-kgsl-cb";
@@ -15926,7 +16969,7 @@
 		};
 
 		qcom,gmu@3d69000 {
-			phandle = <0x402>;
+			phandle = <0x489>;
 			mbox-names = "aop";
 			mboxes = <0x02 0x00>;
 			qcom,iommu-dma = "disabled";
@@ -15942,1052 +16985,108 @@
 			reg = <0x3d68000 0x37000 0xb270000 0x10000 0x3d40000 0x10000>;
 			compatible = "qcom,gen7-gmu";
 		};
-
-		qcom,vidc@aa00000 {
-			phandle = <0x409>;
-			qcom,bus-range-kbps = <0x3e8 0x3e8 0x3e8 0x5b8d80>;
-			interconnects = <0x28 0x02 0x27 0x229 0x1f7 0x24 0x26 0x200>;
-			interconnect-names = "venus-cnoc\0venus-ddr";
-			vidc,firmware-name = "vpu20_1v";
-			qcom,reg-presets = <0xb0088 0x00 0x11>;
-			qcom,allowed-clock-rates = <0x7f28155 0xe4e1c00 0x13f7b1c0 0x1945ba00 0x1b6b0b00>;
-			qcom,clock-configs = <0x00 0x00 0x00 0x00 0x00 0x01>;
-			qcom,proxy-clock-names = "video_ctl_axi0_clk\0video_mvs0_axi_clk\0core_clk\0vcodec_clk\0iface_clk\0video_cc_iris_clk_src";
-			clocks = <0x12f 0x06 0x12f 0x03 0x12f 0x05 0x12f 0x04 0x12f 0x0a 0x12f 0x02>;
-			clock-ids = <0x06 0x03 0x05 0x04 0x0a 0x02>;
-			clock-names = "video_ctl_axi0_clk\0video_mvs0_axi_clk\0core_clk\0vcodec_clk\0iface_clk\0video_cc_iris_clk_src";
-			vcodec-supply = <0x30f>;
-			iris-ctl-supply = <0x313>;
-			#size-cells = <0x01>;
-			#address-cells = <0x01>;
-			pas-id = <0x09>;
-			memory-region = <0x211>;
-			interrupts = <0x00 0xae 0x04>;
-			reg = <0xaa00000 0xf0000>;
-			status = "okay";
-			compatible = "qcom,msm-vidc\0qcom,msm-vidc-parrot\0qcom,msm-vidc-iris2";
-
-			iommu_region_partition {
-				phandle = <0x408>;
-				iommu-addresses = <0x403 0x00 0x100000 0x403 0xe0000000 0x20000000 0x404 0x00 0x25800000 0x404 0xe0000000 0x20000000 0x405 0x00 0x1000000 0x405 0x25800000 0xda800000 0x406 0x00 0x500000 0x406 0xe0000000 0x20000000 0x407 0x00 0x500000 0x407 0xe0000000 0x20000000>;
-			};
-
-			non_secure_cb {
-				phandle = <0x404>;
-				dma-coherent;
-				virtual-addr-pool = <0x25800000 0xba800000>;
-				qcom,iommu-faults = "non-fatal";
-				memory-region = <0x408>;
-				iommus = <0x29 0x2180 0x20>;
-				label = "venus_ns";
-				compatible = "qcom,msm-vidc,context-bank";
-			};
-
-			non_secure_pixel_cb {
-				phandle = <0x403>;
-				dma-coherent;
-				virtual-addr-pool = <0x100000 0xdff00000>;
-				qcom,iommu-faults = "non-fatal";
-				memory-region = <0x408>;
-				iommus = <0x29 0x2187 0x00>;
-				label = "venus_ns_pixel";
-				compatible = "qcom,msm-vidc,context-bank";
-			};
-
-			secure_non_pixel_cb {
-				phandle = <0x405>;
-				qcom,secure-context-bank;
-				virtual-addr-pool = <0x1000000 0x24800000>;
-				qcom,iommu-vmid = <0x0b>;
-				qcom,iommu-faults = "non-fatal";
-				memory-region = <0x408>;
-				iommus = <0x29 0x2184 0x20>;
-				label = "venus_sec_non_pixel";
-				compatible = "qcom,msm-vidc,context-bank";
-			};
-
-			secure_bitstream_cb {
-				phandle = <0x406>;
-				qcom,secure-context-bank;
-				virtual-addr-pool = <0x500000 0xdfb00000>;
-				qcom,iommu-vmid = <0x09>;
-				qcom,iommu-faults = "non-fatal";
-				memory-region = <0x408>;
-				iommus = <0x29 0x2181 0x04>;
-				label = "venus_sec_bitstream";
-				compatible = "qcom,msm-vidc,context-bank";
-			};
-
-			secure_pixel_cb {
-				phandle = <0x407>;
-				qcom,secure-context-bank;
-				virtual-addr-pool = <0x500000 0xdfb00000>;
-				qcom,iommu-vmid = <0x0a>;
-				qcom,iommu-faults = "non-fatal";
-				memory-region = <0x408>;
-				iommus = <0x29 0x2183 0x00>;
-				label = "venus_sec_pixel";
-				compatible = "qcom,msm-vidc,context-bank";
-			};
-		};
-
-		qcom,msm-pcm {
-			phandle = <0x40c>;
-			qcom,msm-pcm-dsp-id = <0x00>;
-			compatible = "qcom,msm-pcm-dsp";
-		};
-
-		qcom,msm-pcm-routing {
-			phandle = <0x40d>;
-			compatible = "qcom,msm-pcm-routing";
-		};
-
-		qcom,msm-compr-dsp {
-			phandle = <0x40e>;
-			compatible = "qcom,msm-compr-dsp";
-		};
-
-		qcom,msm-pcm-low-latency {
-			phandle = <0x40f>;
-			qcom,latency-level = "regular";
-			qcom,msm-pcm-low-latency;
-			qcom,msm-pcm-dsp-id = <0x01>;
-			compatible = "qcom,msm-pcm-dsp";
-		};
-
-		qcom,msm-ultra-low-latency {
-			phandle = <0x410>;
-			qcom,latency-level = "ultra";
-			qcom,msm-pcm-low-latency;
-			qcom,msm-pcm-dsp-id = <0x02>;
-			compatible = "qcom,msm-pcm-dsp";
-		};
-
-		qcom,msm-pcm-dsp-noirq {
-			phandle = <0x411>;
-			qcom,latency-level = "ultra";
-			qcom,msm-pcm-low-latency;
-			compatible = "qcom,msm-pcm-dsp-noirq";
-		};
-
-		qcom,msm-transcode-loopback {
-			phandle = <0x412>;
-			compatible = "qcom,msm-transcode-loopback";
-		};
-
-		qcom,msm-compress-dsp {
-			phandle = <0x413>;
-			compatible = "qcom,msm-compress-dsp";
-		};
-
-		qcom,msm-voip-dsp {
-			phandle = <0x414>;
-			compatible = "qcom,msm-voip-dsp";
-		};
-
-		qcom,msm-pcm-voice {
-			phandle = <0x415>;
-			qcom,destroy-cvd;
-			compatible = "qcom,msm-pcm-voice";
-		};
-
-		qcom,msm-stub-codec {
-			phandle = <0x416>;
-			compatible = "qcom,msm-stub-codec";
-		};
-
-		qcom,msm-dai-fe {
-			compatible = "qcom,msm-dai-fe";
-		};
-
-		qcom,msm-pcm-afe {
-			phandle = <0x417>;
-			compatible = "qcom,msm-pcm-afe";
-		};
-
-		qcom,msm-dai-q6-hdmi {
-			phandle = <0x418>;
-			qcom,msm-dai-q6-dev-id = <0x08>;
-			compatible = "qcom,msm-dai-q6-hdmi";
-		};
-
-		qcom,msm-dai-q6-dp {
-			phandle = <0x419>;
-			qcom,msm-dai-q6-dev-id = <0x00>;
-			compatible = "qcom,msm-dai-q6-hdmi";
-		};
-
-		qcom,msm-dai-q6-dp1 {
-			phandle = <0x41a>;
-			qcom,msm-dai-q6-dev-id = <0x01>;
-			compatible = "qcom,msm-dai-q6-hdmi";
-		};
-
-		qcom,msm-pcm-loopback {
-			phandle = <0x41b>;
-			compatible = "qcom,msm-pcm-loopback";
-		};
-
-		qcom,msm-pcm-loopback-low-latency {
-			phandle = <0x41c>;
-			qcom,msm-pcm-loopback-low-latency;
-			compatible = "qcom,msm-pcm-loopback";
-		};
-
-		qcom,msm-pcm-dtmf {
-			phandle = <0x41d>;
-			compatible = "qcom,msm-pcm-dtmf";
-		};
-
-		qcom,msm-dai-mi2s {
-			phandle = <0x41e>;
-			compatible = "qcom,msm-dai-mi2s";
-
-			qcom,msm-dai-q6-mi2s-prim {
-				phandle = <0x41f>;
-				qcom,msm-mi2s-tx-lines = <0x00>;
-				qcom,msm-mi2s-rx-lines = <0x03>;
-				qcom,msm-dai-q6-mi2s-dev-id = <0x00>;
-				compatible = "qcom,msm-dai-q6-mi2s";
-			};
-
-			qcom,msm-dai-q6-mi2s-sec {
-				phandle = <0x420>;
-				qcom,msm-mi2s-tx-lines = <0x00>;
-				qcom,msm-mi2s-rx-lines = <0x01>;
-				qcom,msm-dai-q6-mi2s-dev-id = <0x01>;
-				compatible = "qcom,msm-dai-q6-mi2s";
-			};
-
-			qcom,msm-dai-q6-mi2s-tert {
-				phandle = <0x421>;
-				qcom,msm-mi2s-tx-lines = <0x03>;
-				qcom,msm-mi2s-rx-lines = <0x00>;
-				qcom,msm-dai-q6-mi2s-dev-id = <0x02>;
-				compatible = "qcom,msm-dai-q6-mi2s";
-			};
-
-			qcom,msm-dai-q6-mi2s-quat {
-				phandle = <0x422>;
-				qcom,msm-mi2s-tx-lines = <0x02>;
-				qcom,msm-mi2s-rx-lines = <0x01>;
-				qcom,msm-dai-q6-mi2s-dev-id = <0x03>;
-				compatible = "qcom,msm-dai-q6-mi2s";
-			};
-
-			qcom,msm-dai-q6-mi2s-quin {
-				phandle = <0x423>;
-				qcom,msm-mi2s-tx-lines = <0x02>;
-				qcom,msm-mi2s-rx-lines = <0x01>;
-				qcom,msm-dai-q6-mi2s-dev-id = <0x04>;
-				compatible = "qcom,msm-dai-q6-mi2s";
-			};
-
-			qcom,msm-dai-q6-mi2s-senary {
-				phandle = <0x424>;
-				qcom,msm-mi2s-tx-lines = <0x03>;
-				qcom,msm-mi2s-rx-lines = <0x00>;
-				qcom,msm-dai-q6-mi2s-dev-id = <0x05>;
-				compatible = "qcom,msm-dai-q6-mi2s";
-			};
-		};
-
-		qcom,msm-dai-cdc-dma {
-			phandle = <0x425>;
-			compatible = "qcom,msm-dai-cdc-dma";
-
-			qcom,msm-dai-wsa-cdc-dma-0-rx {
-				phandle = <0x426>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb000>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-wsa-cdc-dma-0-tx {
-				phandle = <0x427>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb001>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-wsa-cdc-dma-1-rx {
-				phandle = <0x428>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb002>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-wsa-cdc-dma-1-tx {
-				phandle = <0x429>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb003>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-wsa-cdc-dma-2-tx {
-				phandle = <0x42a>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb005>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-va-cdc-dma-0-tx {
-				phandle = <0x42b>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb021>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-va-cdc-dma-1-tx {
-				phandle = <0x42c>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb023>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-va-cdc-dma-2-tx {
-				phandle = <0x42d>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb025>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-rx-cdc-dma-0-rx {
-				phandle = <0x42e>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb030>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-rx-cdc-dma-1-rx {
-				phandle = <0x42f>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb032>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-rx-cdc-dma-2-rx {
-				phandle = <0x430>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb034>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-rx-cdc-dma-3-rx {
-				phandle = <0x431>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb036>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-rx-cdc-dma-4-rx {
-				phandle = <0x432>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb038>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-rx-cdc-dma-5-rx {
-				phandle = <0x433>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb03a>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-rx-cdc-dma-6-rx {
-				phandle = <0x434>;
-				qcom,msm-cdc-dma-data-align = <0x01>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb03c>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-rx-cdc-dma-7-rx {
-				phandle = <0x435>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb03e>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-tx-cdc-dma-0-tx {
-				phandle = <0x436>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb031>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-tx-cdc-dma-1-tx {
-				phandle = <0x437>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb033>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-tx-cdc-dma-2-tx {
-				phandle = <0x438>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb035>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-tx-cdc-dma-3-tx {
-				phandle = <0x439>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb037>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-tx-cdc-dma-4-tx {
-				phandle = <0x43a>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb039>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-
-			qcom,msm-dai-tx-cdc-dma-5-tx {
-				phandle = <0x43b>;
-				qcom,msm-dai-cdc-dma-dev-id = <0xb03b>;
-				compatible = "qcom,msm-dai-cdc-dma-dev";
-			};
-		};
-
-		qcom,msm-lsm-client {
-			phandle = <0x43c>;
-			compatible = "qcom,msm-lsm-client";
-		};
-
-		qcom,msm-dai-q6 {
-			compatible = "qcom,msm-dai-q6";
-
-			qcom,msm-dai-q6-sb-7-rx {
-				phandle = <0x43d>;
-				qcom,msm-dai-q6-slim-dev-id = <0x00>;
-				qcom,msm-dai-q6-dev-id = <0x400e>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-sb-7-tx {
-				phandle = <0x43e>;
-				qcom,msm-dai-q6-slim-dev-id = <0x00>;
-				qcom,msm-dai-q6-dev-id = <0x400f>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-sb-8-tx {
-				phandle = <0x43f>;
-				qcom,msm-dai-q6-slim-dev-id = <0x00>;
-				qcom,msm-dai-q6-dev-id = <0x4011>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-bt-sco-rx {
-				phandle = <0x440>;
-				qcom,msm-dai-q6-dev-id = <0x3000>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-bt-sco-tx {
-				phandle = <0x441>;
-				qcom,msm-dai-q6-dev-id = <0x3001>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-int-fm-rx {
-				phandle = <0x442>;
-				qcom,msm-dai-q6-dev-id = <0x3004>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-int-fm-tx {
-				phandle = <0x443>;
-				qcom,msm-dai-q6-dev-id = <0x3005>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-be-afe-pcm-rx {
-				phandle = <0x444>;
-				qcom,msm-dai-q6-dev-id = <0xe0>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-be-afe-pcm-tx {
-				phandle = <0x445>;
-				qcom,msm-dai-q6-dev-id = <0xe1>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-afe-proxy-rx {
-				phandle = <0x446>;
-				qcom,msm-dai-q6-dev-id = <0xf1>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-afe-proxy-tx {
-				phandle = <0x447>;
-				qcom,msm-dai-q6-dev-id = <0xf0>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-incall-record-rx {
-				phandle = <0x448>;
-				qcom,msm-dai-q6-dev-id = <0x8003>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-incall-record-tx {
-				phandle = <0x449>;
-				qcom,msm-dai-q6-dev-id = <0x8004>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-incall-music-rx {
-				phandle = <0x44a>;
-				qcom,msm-dai-q6-dev-id = <0x8005>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-incall-music-2-rx {
-				phandle = <0x44b>;
-				qcom,msm-dai-q6-dev-id = <0x8002>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-afe-proxy-tx-1 {
-				phandle = <0x44c>;
-				qcom,msm-dai-q6-dev-id = <0xf2>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-proxy-rx {
-				phandle = <0x44d>;
-				qcom,msm-dai-q6-dev-id = <0x2002>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-proxy-tx {
-				phandle = <0x44e>;
-				qcom,msm-dai-q6-dev-id = <0x2003>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-usb-audio-rx {
-				phandle = <0x44f>;
-				qcom,msm-dai-q6-dev-id = <0x7000>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-
-			qcom,msm-dai-q6-usb-audio-tx {
-				phandle = <0x450>;
-				qcom,msm-dai-q6-dev-id = <0x7001>;
-				compatible = "qcom,msm-dai-q6-dev";
-			};
-		};
-
-		qcom,msm-pcm-hostless {
-			phandle = <0x451>;
-			compatible = "qcom,msm-pcm-hostless";
-		};
-
-		qcom,audio-pkt-core-platform {
-			phandle = <0x452>;
-			compatible = "qcom,audio-pkt-core-platform";
-		};
-
-		qcom,msm-pri-auxpcm {
-			phandle = <0x453>;
-			qcom,msm-cpudai-afe-clk-ver = <0x02>;
-			qcom,msm-auxpcm-interface = "primary";
-			qcom,msm-cpudai-auxpcm-pcm-clk-rate = <0x1f4000 0x1f4000>;
-			qcom,msm-cpudai-auxpcm-data = <0x00 0x00>;
-			qcom,msm-cpudai-auxpcm-slot-mapping = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-num-slots = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-quant = <0x02 0x02>;
-			qcom,msm-cpudai-auxpcm-frame = <0x05 0x04>;
-			qcom,msm-cpudai-auxpcm-sync = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-mode = <0x00 0x00>;
-			compatible = "qcom,msm-auxpcm-dev";
-		};
-
-		qcom,msm-sec-auxpcm {
-			phandle = <0x454>;
-			qcom,msm-cpudai-afe-clk-ver = <0x02>;
-			qcom,msm-auxpcm-interface = "secondary";
-			qcom,msm-cpudai-auxpcm-pcm-clk-rate = <0x1f4000 0x1f4000>;
-			qcom,msm-cpudai-auxpcm-data = <0x00 0x00>;
-			qcom,msm-cpudai-auxpcm-slot-mapping = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-num-slots = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-quant = <0x02 0x02>;
-			qcom,msm-cpudai-auxpcm-frame = <0x05 0x04>;
-			qcom,msm-cpudai-auxpcm-sync = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-mode = <0x00 0x00>;
-			compatible = "qcom,msm-auxpcm-dev";
-		};
-
-		qcom,msm-tert-auxpcm {
-			phandle = <0x455>;
-			qcom,msm-cpudai-afe-clk-ver = <0x02>;
-			qcom,msm-auxpcm-interface = "tertiary";
-			qcom,msm-cpudai-auxpcm-pcm-clk-rate = <0x1f4000 0x1f4000>;
-			qcom,msm-cpudai-auxpcm-data = <0x00 0x00>;
-			qcom,msm-cpudai-auxpcm-slot-mapping = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-num-slots = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-quant = <0x02 0x02>;
-			qcom,msm-cpudai-auxpcm-frame = <0x05 0x04>;
-			qcom,msm-cpudai-auxpcm-sync = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-mode = <0x00 0x00>;
-			compatible = "qcom,msm-auxpcm-dev";
-		};
-
-		qcom,msm-quat-auxpcm {
-			phandle = <0x456>;
-			qcom,msm-cpudai-afe-clk-ver = <0x02>;
-			qcom,msm-auxpcm-interface = "quaternary";
-			qcom,msm-cpudai-auxpcm-pcm-clk-rate = <0x1f4000 0x1f4000>;
-			qcom,msm-cpudai-auxpcm-data = <0x00 0x00>;
-			qcom,msm-cpudai-auxpcm-slot-mapping = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-num-slots = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-quant = <0x02 0x02>;
-			qcom,msm-cpudai-auxpcm-frame = <0x05 0x04>;
-			qcom,msm-cpudai-auxpcm-sync = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-mode = <0x00 0x00>;
-			compatible = "qcom,msm-auxpcm-dev";
-		};
-
-		qcom,msm-quin-auxpcm {
-			phandle = <0x457>;
-			qcom,msm-cpudai-afe-clk-ver = <0x02>;
-			qcom,msm-auxpcm-interface = "quinary";
-			qcom,msm-cpudai-auxpcm-pcm-clk-rate = <0x1f4000 0x1f4000>;
-			qcom,msm-cpudai-auxpcm-data = <0x00 0x00>;
-			qcom,msm-cpudai-auxpcm-slot-mapping = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-num-slots = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-quant = <0x02 0x02>;
-			qcom,msm-cpudai-auxpcm-frame = <0x05 0x04>;
-			qcom,msm-cpudai-auxpcm-sync = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-mode = <0x00 0x00>;
-			compatible = "qcom,msm-auxpcm-dev";
-		};
-
-		qcom,msm-sen-auxpcm {
-			phandle = <0x458>;
-			qcom,msm-cpudai-afe-clk-ver = <0x02>;
-			qcom,msm-auxpcm-interface = "senary";
-			qcom,msm-cpudai-auxpcm-pcm-clk-rate = <0x1f4000 0x1f4000>;
-			qcom,msm-cpudai-auxpcm-data = <0x00 0x00>;
-			qcom,msm-cpudai-auxpcm-slot-mapping = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-num-slots = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-quant = <0x02 0x02>;
-			qcom,msm-cpudai-auxpcm-frame = <0x05 0x04>;
-			qcom,msm-cpudai-auxpcm-sync = <0x01 0x01>;
-			qcom,msm-cpudai-auxpcm-mode = <0x00 0x00>;
-			compatible = "qcom,msm-auxpcm-dev";
-		};
-
-		qcom,msm-hdmi-dba-codec-rx {
-			phandle = <0x459>;
-			qcom,dba-bridge-chip = "adv7533";
-			compatible = "qcom,msm-hdmi-dba-codec-rx";
-		};
-
-		qcom,msm-adsp-loader {
-			phandle = <0x45a>;
-			qcom,adsp-state = <0x00>;
-			qcom,rproc-handle = <0x2e2>;
-			compatible = "qcom,adsp-loader";
-			status = "ok";
-		};
-
-		qcom,msm-adsp-notify {
-			phandle = <0x45b>;
-			qcom,rproc-handle = <0x2e2>;
-			compatible = "qcom,adsp-notify";
-			status = "ok";
-		};
-
-		qcom,msm-dai-tdm-pri-rx {
-			phandle = <0x45c>;
-			qcom,msm-cpudai-tdm-data-delay = <0x01>;
-			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
-			qcom,msm-cpudai-tdm-data-out = <0x00>;
-			qcom,msm-cpudai-tdm-sync-src = <0x01>;
-			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
-			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
-			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
-			qcom,msm-cpudai-tdm-group-port-id = <0x9000>;
-			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
-			qcom,msm-cpudai-tdm-group-id = <0x9100>;
-			compatible = "qcom,msm-dai-tdm";
-
-			qcom,msm-dai-q6-tdm-pri-rx-0 {
-				phandle = <0x45d>;
-				qcom,msm-cpudai-tdm-data-align = <0x00>;
-				qcom,msm-cpudai-tdm-dev-id = <0x9000>;
-				compatible = "qcom,msm-dai-q6-tdm";
-			};
-		};
-
-		qcom,msm-dai-tdm-pri-tx {
-			phandle = <0x45e>;
-			qcom,msm-cpudai-tdm-data-delay = <0x01>;
-			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
-			qcom,msm-cpudai-tdm-data-out = <0x00>;
-			qcom,msm-cpudai-tdm-sync-src = <0x01>;
-			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
-			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
-			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
-			qcom,msm-cpudai-tdm-group-port-id = <0x9001>;
-			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
-			qcom,msm-cpudai-tdm-group-id = <0x9101>;
-			compatible = "qcom,msm-dai-tdm";
-
-			qcom,msm-dai-q6-tdm-pri-tx-0 {
-				phandle = <0x45f>;
-				qcom,msm-cpudai-tdm-data-align = <0x00>;
-				qcom,msm-cpudai-tdm-dev-id = <0x9001>;
-				compatible = "qcom,msm-dai-q6-tdm";
-			};
-		};
-
-		qcom,msm-dai-tdm-sec-rx {
-			phandle = <0x460>;
-			qcom,msm-cpudai-tdm-data-delay = <0x01>;
-			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
-			qcom,msm-cpudai-tdm-data-out = <0x00>;
-			qcom,msm-cpudai-tdm-sync-src = <0x01>;
-			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
-			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
-			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
-			qcom,msm-cpudai-tdm-group-port-id = <0x9010>;
-			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
-			qcom,msm-cpudai-tdm-group-id = <0x9110>;
-			compatible = "qcom,msm-dai-tdm";
-
-			qcom,msm-dai-q6-tdm-sec-rx-0 {
-				phandle = <0x461>;
-				qcom,msm-cpudai-tdm-data-align = <0x00>;
-				qcom,msm-cpudai-tdm-dev-id = <0x9010>;
-				compatible = "qcom,msm-dai-q6-tdm";
-			};
-		};
-
-		qcom,msm-dai-tdm-sec-tx {
-			phandle = <0x462>;
-			qcom,msm-cpudai-tdm-data-delay = <0x01>;
-			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
-			qcom,msm-cpudai-tdm-data-out = <0x00>;
-			qcom,msm-cpudai-tdm-sync-src = <0x01>;
-			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
-			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
-			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
-			qcom,msm-cpudai-tdm-group-port-id = <0x9011>;
-			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
-			qcom,msm-cpudai-tdm-group-id = <0x9111>;
-			compatible = "qcom,msm-dai-tdm";
-
-			qcom,msm-dai-q6-tdm-sec-tx-0 {
-				phandle = <0x463>;
-				qcom,msm-cpudai-tdm-data-align = <0x00>;
-				qcom,msm-cpudai-tdm-dev-id = <0x9011>;
-				compatible = "qcom,msm-dai-q6-tdm";
-			};
-		};
-
-		qcom,msm-dai-tdm-tert-rx {
-			phandle = <0x464>;
-			qcom,msm-cpudai-tdm-data-delay = <0x01>;
-			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
-			qcom,msm-cpudai-tdm-data-out = <0x00>;
-			qcom,msm-cpudai-tdm-sync-src = <0x01>;
-			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
-			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
-			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
-			qcom,msm-cpudai-tdm-group-port-id = <0x9020>;
-			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
-			qcom,msm-cpudai-tdm-group-id = <0x9120>;
-			compatible = "qcom,msm-dai-tdm";
-
-			qcom,msm-dai-q6-tdm-tert-rx-0 {
-				phandle = <0x465>;
-				qcom,msm-cpudai-tdm-data-align = <0x00>;
-				qcom,msm-cpudai-tdm-dev-id = <0x9020>;
-				compatible = "qcom,msm-dai-q6-tdm";
-			};
-		};
-
-		qcom,msm-dai-tdm-tert-tx {
-			phandle = <0x466>;
-			qcom,msm-cpudai-tdm-data-delay = <0x01>;
-			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
-			qcom,msm-cpudai-tdm-data-out = <0x00>;
-			qcom,msm-cpudai-tdm-sync-src = <0x01>;
-			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
-			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
-			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
-			qcom,msm-cpudai-tdm-group-port-id = <0x9021>;
-			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
-			qcom,msm-cpudai-tdm-group-id = <0x9121>;
-			compatible = "qcom,msm-dai-tdm";
-
-			qcom,msm-dai-q6-tdm-tert-tx-0 {
-				phandle = <0x467>;
-				qcom,msm-cpudai-tdm-data-align = <0x00>;
-				qcom,msm-cpudai-tdm-dev-id = <0x9021>;
-				compatible = "qcom,msm-dai-q6-tdm";
-			};
-		};
-
-		qcom,msm-dai-tdm-quat-rx {
-			phandle = <0x468>;
-			qcom,msm-cpudai-tdm-data-delay = <0x01>;
-			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
-			qcom,msm-cpudai-tdm-data-out = <0x00>;
-			qcom,msm-cpudai-tdm-sync-src = <0x01>;
-			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
-			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
-			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
-			qcom,msm-cpudai-tdm-group-port-id = <0x9030>;
-			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
-			qcom,msm-cpudai-tdm-group-id = <0x9130>;
-			compatible = "qcom,msm-dai-tdm";
-
-			qcom,msm-dai-q6-tdm-quat-rx-0 {
-				phandle = <0x469>;
-				qcom,msm-cpudai-tdm-data-align = <0x00>;
-				qcom,msm-cpudai-tdm-dev-id = <0x9030>;
-				compatible = "qcom,msm-dai-q6-tdm";
-			};
-		};
-
-		qcom,msm-dai-tdm-quat-tx {
-			phandle = <0x46a>;
-			qcom,msm-cpudai-tdm-data-delay = <0x01>;
-			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
-			qcom,msm-cpudai-tdm-data-out = <0x00>;
-			qcom,msm-cpudai-tdm-sync-src = <0x01>;
-			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
-			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
-			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
-			qcom,msm-cpudai-tdm-group-port-id = <0x9031>;
-			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
-			qcom,msm-cpudai-tdm-group-id = <0x9131>;
-			compatible = "qcom,msm-dai-tdm";
-
-			qcom,msm-dai-q6-tdm-quat-tx-0 {
-				phandle = <0x46b>;
-				qcom,msm-cpudai-tdm-data-align = <0x00>;
-				qcom,msm-cpudai-tdm-dev-id = <0x9031>;
-				compatible = "qcom,msm-dai-q6-tdm";
-			};
-		};
-
-		qcom,msm-dai-tdm-quin-rx {
-			phandle = <0x46c>;
-			qcom,msm-cpudai-tdm-data-delay = <0x01>;
-			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
-			qcom,msm-cpudai-tdm-data-out = <0x00>;
-			qcom,msm-cpudai-tdm-sync-src = <0x01>;
-			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
-			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
-			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
-			qcom,msm-cpudai-tdm-group-port-id = <0x9040>;
-			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
-			qcom,msm-cpudai-tdm-group-id = <0x9140>;
-			compatible = "qcom,msm-dai-tdm";
-
-			qcom,msm-dai-q6-tdm-quin-rx-0 {
-				phandle = <0x46d>;
-				qcom,msm-cpudai-tdm-data-align = <0x00>;
-				qcom,msm-cpudai-tdm-dev-id = <0x9040>;
-				compatible = "qcom,msm-dai-q6-tdm";
-			};
-		};
-
-		qcom,msm-dai-tdm-quin-tx {
-			phandle = <0x46e>;
-			qcom,msm-cpudai-tdm-data-delay = <0x01>;
-			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
-			qcom,msm-cpudai-tdm-data-out = <0x00>;
-			qcom,msm-cpudai-tdm-sync-src = <0x01>;
-			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
-			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
-			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
-			qcom,msm-cpudai-tdm-group-port-id = <0x9041>;
-			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
-			qcom,msm-cpudai-tdm-group-id = <0x9141>;
-			compatible = "qcom,msm-dai-tdm";
-
-			qcom,msm-dai-q6-tdm-quin-tx-0 {
-				phandle = <0x46f>;
-				qcom,msm-cpudai-tdm-data-align = <0x00>;
-				qcom,msm-cpudai-tdm-dev-id = <0x9041>;
-				compatible = "qcom,msm-dai-q6-tdm";
-			};
-		};
-
-		qcom,msm-dai-tdm-sen-rx {
-			phandle = <0x470>;
-			qcom,msm-cpudai-tdm-data-delay = <0x01>;
-			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
-			qcom,msm-cpudai-tdm-data-out = <0x00>;
-			qcom,msm-cpudai-tdm-sync-src = <0x01>;
-			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
-			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
-			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
-			qcom,msm-cpudai-tdm-group-port-id = <0x9050>;
-			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
-			qcom,msm-cpudai-tdm-group-id = <0x9150>;
-			compatible = "qcom,msm-dai-tdm";
-
-			qcom,msm-dai-q6-tdm-sen-rx-0 {
-				phandle = <0x471>;
-				qcom,msm-cpudai-tdm-data-align = <0x00>;
-				qcom,msm-cpudai-tdm-dev-id = <0x9050>;
-				compatible = "qcom,msm-dai-q6-tdm";
-			};
-		};
-
-		qcom,msm-dai-tdm-sen-tx {
-			phandle = <0x472>;
-			qcom,msm-cpudai-tdm-data-delay = <0x01>;
-			qcom,msm-cpudai-tdm-invert-sync = <0x01>;
-			qcom,msm-cpudai-tdm-data-out = <0x00>;
-			qcom,msm-cpudai-tdm-sync-src = <0x01>;
-			qcom,msm-cpudai-tdm-sync-mode = <0x01>;
-			qcom,msm-cpudai-tdm-clk-internal = <0x01>;
-			qcom,msm-cpudai-tdm-clk-rate = <0x177000>;
-			qcom,msm-cpudai-tdm-group-port-id = <0x9051>;
-			qcom,msm-cpudai-tdm-group-num-ports = <0x01>;
-			qcom,msm-cpudai-tdm-group-id = <0x9151>;
-			compatible = "qcom,msm-dai-tdm";
-
-			qcom,msm-dai-q6-tdm-sen-tx-0 {
-				phandle = <0x473>;
-				qcom,msm-cpudai-tdm-data-align = <0x00>;
-				qcom,msm-cpudai-tdm-dev-id = <0x9051>;
-				compatible = "qcom,msm-dai-q6-tdm";
-			};
-		};
-
-		qcom,msm-dai-q6-spdif-pri-rx {
-			phandle = <0x474>;
-			qcom,msm-dai-q6-dev-id = <0x5000>;
-			compatible = "qcom,msm-dai-q6-spdif";
-		};
-
-		qcom,msm-dai-q6-spdif-pri-tx {
-			phandle = <0x475>;
-			qcom,msm-dai-q6-dev-id = <0x5001>;
-			compatible = "qcom,msm-dai-q6-spdif";
-		};
-
-		qcom,msm-dai-q6-spdif-sec-rx {
-			phandle = <0x476>;
-			qcom,msm-dai-q6-dev-id = <0x5002>;
-			compatible = "qcom,msm-dai-q6-spdif";
-		};
-
-		qcom,msm-dai-q6-spdif-sec-tx {
-			phandle = <0x477>;
-			qcom,msm-dai-q6-dev-id = <0x5003>;
-			compatible = "qcom,msm-dai-q6-spdif";
-		};
-
-		qcom,msm-dai-q6-afe-loopback-tx {
-			phandle = <0x478>;
-			qcom,msm-dai-q6-dev-id = <0x6001>;
-			compatible = "qcom,msm-dai-q6-dev";
-		};
-
-		spf_core_platform {
-			phandle = <0x479>;
-			compatible = "qcom,spf-core-platform";
-
-			qcom,msm-audio-ion {
-				phandle = <0x47a>;
-				dma-coherent;
-				qcom,smmu-sid-mask = <0x00 0x0f>;
-				qcom,iommu-dma-addr-pool = <0x10000000 0x10000000>;
-				iommus = <0x29 0x1801 0x00>;
-				qcom,smmu-enabled;
-				qcom,smmu-version = <0x02>;
-				compatible = "qcom,msm-audio-ion";
-			};
-
-			qcom,msm-audio-ion-cma {
-				phandle = <0x47b>;
-				compatible = "qcom,msm-audio-ion-cma";
-			};
-
-			lpi_pinctrl@3440000 {
-				phandle = <0x47c>;
-				clocks = <0x40a 0x00 0x40b 0x00>;
-				clock-names = "lpass_core_hw_vote\0lpass_audio_hw_vote";
-				qcom,lpi-slew-offset-tbl = <0x00 0x02 0x04 0x08 0x0a 0x0c 0x00 0x00 0x00 0x00 0x10 0x12 0x00 0x00 0x06 0x14 0x16 0x00 0x00 0x00 0x00 0x00 0x00>;
-				qcom,lpi-offset-tbl = <0x00 0x1000 0x2000 0x3000 0x4000 0x5000 0x6000 0x7000 0x8000 0x9000 0xa000 0xb000 0xc000 0xd000 0xe000 0xf000 0x10000 0x11000 0x12000 0x13000 0x14000 0x15000 0x16000>;
-				#gpio-cells = <0x02>;
-				gpio-controller;
-				qcom,gpios-count = <0x17>;
-				qcom,slew-reg = <0x34da000 0x00>;
-				reg = <0x3440000 0x00>;
-				compatible = "qcom,lpi-pinctrl";
-			};
-
-			lpass-cdc {
-				phandle = <0x47d>;
-				clocks = <0x40a 0x00 0x40b 0x00>;
-				clock-names = "lpass_core_hw_vote\0lpass_audio_hw_vote";
-				compatible = "qcom,lpass-cdc";
-
-				lpass-cdc-clk-rsc-mngr {
-					compatible = "qcom,lpass-cdc-clk-rsc-mngr";
-				};
-
-				va-macro@33F0000 {
-					phandle = <0x47e>;
-
-					va_swr_master {
-						phandle = <0x47f>;
-					};
-				};
-
-				tx-macro@3220000 {
-					phandle = <0x480>;
-				};
-
-				rx-macro@3200000 {
-					phandle = <0x481>;
-
-					rx_swr_master {
-						phandle = <0x482>;
-					};
-				};
-
-				wsa-macro@3240000 {
-					phandle = <0x483>;
-
-					wsa_swr_master {
-						phandle = <0x484>;
-					};
-				};
-
-				wsa2-macro@31E0000 {
-					phandle = <0x485>;
-
-					wsa2_swr_master {
-						phandle = <0x486>;
-					};
-				};
-			};
-
-			sound {
-				phandle = <0x487>;
-				fsa4480-i2c-handle = <0x360>;
-				clocks = <0x40b 0x00>;
-				clock-names = "lpass_audio_hw_vote";
-				qcom,afe-rxtx-lb = <0x00>;
-				qcom,ext-disp-audio-rx = <0x00>;
-				qcom,wcn-bt = <0x00>;
-				qcom,auxpcm-audio-intf = <0x01>;
-				qcom,mi2s-audio-intf = <0x01>;
-				compatible = "qcom,waipio-asoc-snd";
-			};
-		};
-
-		vote_lpass_core_hw {
-			phandle = <0x40a>;
-			#clock-cells = <0x01>;
-			qcom,codec-ext-clk-src = <0x09>;
-			compatible = "qcom,audio-ref-clk";
-		};
-
-		vote_lpass_audio_hw {
-			phandle = <0x40b>;
-			#clock-cells = <0x01>;
-			qcom,codec-ext-clk-src = <0x0b>;
-			compatible = "qcom,audio-ref-clk";
-		};
 	};
 
 	__symbols__ {
+		gmu = "/soc/qcom,gmu@3d69000";
+		gfx3d_secure = "/soc/qcom,kgsl-iommu@3da0000/gfx3d_secure";
+		gfx3d_user = "/soc/qcom,kgsl-iommu@3da0000/gfx3d_user";
+		kgsl_msm_iommu = "/soc/qcom,kgsl-iommu@3da0000";
+		cam_bps = "/soc/qcom,bps@ac2c000";
+		cam_ipe0 = "/soc/qcom,ipe0@ac42000";
+		cre = "/soc/qcom,cre@acfa000";
+		cam_lx7 = "/soc/qcom,lx7";
+		cam_csiphy_tpg14 = "/soc/qcom,tpg14@acf7000";
+		cam_csiphy_tpg13 = "/soc/qcom,tpg13@acf6000";
+		cam_tfe2 = "/soc/qcom,tfe2@ac80000";
+		cam_tfe_csid2 = "/soc/qcom,tfe_csid2@ac80000";
+		cam_tfe1 = "/soc/qcom,tfe1@ac71000";
+		cam_tfe_csid1 = "/soc/qcom,tfe_csid1@ac71000";
+		cam_tfe0 = "/soc/qcom,tfe0@ac62000";
+		cam_tfe_csid0 = "/soc/qcom,tfe_csid0@ac62000";
+		icp0_all_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/icp0-all-rd";
+		cpas_cdm0_all_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/cpas-cdm0-all-rd";
+		cre_all_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/cre-all-wr";
+		cre_all_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/cre-all-rd";
+		ope_in_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/ipe0-in-rd";
+		ope_ref_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/ipe0-ref-rd";
+		bps_all_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/bps0-all-rd";
+		bps_all_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/bps0-all-wr";
+		ope_all_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/ipe0-all-wr";
+		tfe2_rdi_raw_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/tfe2-rdi-pixel-raw-wr";
+		tfe1_rdi_raw_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/tfe1-rdi-pixel-raw-wr";
+		tfe0_rdi_raw_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/tfe0_rdi_raw_wr";
+		tfe2_bayer_stats_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/tfe2-ubwc-wr";
+		tfe1_bayer_stats_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/tfe1-ubwc-wr";
+		tfe0_bayer_stats_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/tfe0_bayer_stats_wr";
+		level1_nrt0_rd1 = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level1-nodes/level1-nrt0-rd1";
+		level1_nrt0_wr1 = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level1-nodes/level1-nrt0-wr1";
+		level1_nrt0_rd0 = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level1-nodes/level1-nrt0-rd0";
+		level1_nrt0_wr0 = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level1-nodes/level1-nrt0-wr0";
+		level1_rt0_wr1 = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level1-nodes/level1-rt0-wr1";
+		level1_rt0_wr0 = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level1-nodes/level1-rt0-wr0";
+		level2_nrt1_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level2-nodes/level2-nrt1-rd";
+		level2_nrt0_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level2-nodes/level2-nrt0-rd";
+		level2_nrt0_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level2-nodes/level2-nrt0-wr";
+		level2_rt0_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level2-nodes/level2-rt0-rd";
+		level2_rt0_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level2-nodes/level2-rt0-wr";
+		level3_nrt1_rd_wr_sum = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level3-nodes/level3-nrt1-rd-wr-sum";
+		level3_nrt0_rd_wr_sum = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level3-nodes/level3-nrt0-rd-wr-sum";
+		level3_rt0_rd_wr_sum = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level3-nodes/level3-rt0-rd-wr-sum";
+		cpas_cdm_iova_mem_map = "/soc/qcom,cam_smmu/msm_cam_smmu_cpas_cdm/iova-mem-map";
+		cre_iova_mem_map = "/soc/qcom,cam_smmu/msm_cam_smmu_cre/iova-mem-map";
+		icp_iova_mem_map = "/soc/qcom,cam_smmu/msm_cam_smmu_icp/iova-mem-map";
+		tfe_iova_mem_map = "/soc/qcom,cam_smmu/msm_cam_smmu_tfe/iova-mem-map";
+		i2c_freq_1Mhz_cci1 = "/soc/qcom,cci1@ac16000/qcom,i2c_fast_plus_mode";
+		i2c_freq_custom_cci1 = "/soc/qcom,cci1@ac16000/qcom,i2c_custom_mode";
+		i2c_freq_400Khz_cci1 = "/soc/qcom,cci1@ac16000/qcom,i2c_fast_mode";
+		i2c_freq_100Khz_cci1 = "/soc/qcom,cci1@ac16000/qcom,i2c_standard_mode";
+		cam_cci1 = "/soc/qcom,cci1@ac16000";
+		i2c_freq_1Mhz_cci0 = "/soc/qcom,cci0@ac15000/qcom,i2c_fast_plus_mode";
+		i2c_freq_custom_cci0 = "/soc/qcom,cci0@ac15000/qcom,i2c_custom_mode";
+		i2c_freq_400Khz_cci0 = "/soc/qcom,cci0@ac15000/qcom,i2c_fast_mode";
+		i2c_freq_100Khz_cci0 = "/soc/qcom,cci0@ac15000/qcom,i2c_standard_mode";
+		cam_cci0 = "/soc/qcom,cci0@ac15000";
+		cam_csiphy3 = "/soc/qcom,csiphy3@acea000";
+		cam_csiphy2 = "/soc/qcom,csiphy2@ace8000";
+		cam_csiphy1 = "/soc/qcom,csiphy1@ace6000";
+		cam_csiphy0 = "/soc/qcom,csiphy0@ace4000";
+		cam_sensor_suspend_rst4 = "/soc/pinctrl@f000000/cam_sensor_suspend_rst4";
+		cam_sensor_active_rst4 = "/soc/pinctrl@f000000/cam_sensor_active_rst4";
+		cam_sensor_suspend_rst3 = "/soc/pinctrl@f000000/cam_sensor_suspend_rst3";
+		cam_sensor_active_rst3 = "/soc/pinctrl@f000000/cam_sensor_active_rst3";
+		cam_sensor_suspend_rst2 = "/soc/pinctrl@f000000/cam_sensor_suspend_rst2";
+		cam_sensor_active_rst2 = "/soc/pinctrl@f000000/cam_sensor_active_rst2";
+		cam_sensor_suspend_rst1 = "/soc/pinctrl@f000000/cam_sensor_suspend_rst1";
+		cam_sensor_active_rst1 = "/soc/pinctrl@f000000/cam_sensor_active_rst1";
+		cam_sensor_suspend_rst0 = "/soc/pinctrl@f000000/cam_sensor_suspend_rst0";
+		cam_sensor_active_rst0 = "/soc/pinctrl@f000000/cam_sensor_active_rst0";
+		cam_sensor_mclk4_suspend = "/soc/pinctrl@f000000/cam_sensor_mclk4_suspend";
+		cam_sensor_mclk4_active = "/soc/pinctrl@f000000/cam_sensor_mclk4_active";
+		cam_sensor_mclk3_suspend = "/soc/pinctrl@f000000/cam_sensor_mclk3_suspend";
+		cam_sensor_mclk3_active = "/soc/pinctrl@f000000/cam_sensor_mclk3_active";
+		cam_sensor_mclk2_suspend = "/soc/pinctrl@f000000/cam_sensor_mclk2_suspend";
+		cam_sensor_mclk2_active = "/soc/pinctrl@f000000/cam_sensor_mclk2_active";
+		cam_sensor_mclk1_suspend = "/soc/pinctrl@f000000/cam_sensor_mclk1_suspend";
+		cam_sensor_mclk1_active = "/soc/pinctrl@f000000/cam_sensor_mclk1_active";
+		cam_sensor_mclk0_suspend = "/soc/pinctrl@f000000/cam_sensor_mclk0_suspend";
+		cam_sensor_mclk0_active = "/soc/pinctrl@f000000/cam_sensor_mclk0_active";
+		cci_scl3_suspend = "/soc/pinctrl@f000000/cci_scl3_suspend";
+		cci_scl3_active = "/soc/pinctrl@f000000/cci_scl3_active";
+		cci_sda3_suspend = "/soc/pinctrl@f000000/cci_sda3_suspend";
+		cci_sda3_active = "/soc/pinctrl@f000000/cci_sda3_active";
+		cci_scl2_suspend = "/soc/pinctrl@f000000/cci_scl2_suspend";
+		cci_scl2_active = "/soc/pinctrl@f000000/cci_scl2_active";
+		cci_sda2_suspend = "/soc/pinctrl@f000000/cci_sda2_suspend";
+		cci_sda2_active = "/soc/pinctrl@f000000/cci_sda2_active";
+		cci_scl1_suspend = "/soc/pinctrl@f000000/cci_scl1_suspend";
+		cci_scl1_active = "/soc/pinctrl@f000000/cci_scl1_active";
+		cci_sda1_suspend = "/soc/pinctrl@f000000/cci_sda1_suspend";
+		cci_sda1_active = "/soc/pinctrl@f000000/cci_sda1_active";
+		cci_scl0_suspend = "/soc/pinctrl@f000000/cci_scl0_suspend";
+		cci_scl0_active = "/soc/pinctrl@f000000/cci_scl0_active";
+		cci_sda0_suspend = "/soc/pinctrl@f000000/cci_sda0_suspend";
+		cci_sda0_active = "/soc/pinctrl@f000000/cci_sda0_active";
 		audio_prm = "/soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr/q6prm";
 		audio_gpr = "/soc/remoteproc-adsp@03000000/glink-edge/qcom,gpr";
 		lpass_audio_hw_vote = "/soc/vote_lpass_audio_hw";
@@ -17123,105 +17222,6 @@
 		non_secure_cb = "/soc/qcom,vidc@aa00000/non_secure_cb";
 		iommu_region_partition = "/soc/qcom,vidc@aa00000/iommu_region_partition";
 		msm_vidc = "/soc/qcom,vidc@aa00000";
-		gmu = "/soc/qcom,gmu@3d69000";
-		gfx3d_secure = "/soc/qcom,kgsl-iommu@3da0000/gfx3d_secure";
-		gfx3d_user = "/soc/qcom,kgsl-iommu@3da0000/gfx3d_user";
-		kgsl_msm_iommu = "/soc/qcom,kgsl-iommu@3da0000";
-		cam_bps = "/soc/qcom,bps@ac2c000";
-		cam_ipe0 = "/soc/qcom,ipe0@ac42000";
-		cre = "/soc/qcom,cre@acfa000";
-		cam_lx7 = "/soc/qcom,lx7";
-		cam_csiphy_tpg14 = "/soc/qcom,tpg14@acf7000";
-		cam_csiphy_tpg13 = "/soc/qcom,tpg13@acf6000";
-		cam_tfe2 = "/soc/qcom,tfe2@ac80000";
-		cam_tfe_csid2 = "/soc/qcom,tfe_csid2@ac80000";
-		cam_tfe1 = "/soc/qcom,tfe1@ac71000";
-		cam_tfe_csid1 = "/soc/qcom,tfe_csid1@ac71000";
-		cam_tfe0 = "/soc/qcom,tfe0@ac62000";
-		cam_tfe_csid0 = "/soc/qcom,tfe_csid0@ac62000";
-		icp0_all_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/icp0-all-rd";
-		cpas_cdm0_all_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/cpas-cdm0-all-rd";
-		cre_all_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/cre-all-wr";
-		cre_all_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/cre-all-rd";
-		ope_in_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/ipe0-in-rd";
-		ope_ref_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/ipe0-ref-rd";
-		bps_all_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/bps0-all-rd";
-		bps_all_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/bps0-all-wr";
-		ope_all_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/ipe0-all-wr";
-		tfe2_rdi_raw_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/tfe2-rdi-pixel-raw-wr";
-		tfe1_rdi_raw_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/tfe1-rdi-pixel-raw-wr";
-		tfe0_rdi_raw_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/tfe0_rdi_raw_wr";
-		tfe2_bayer_stats_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/tfe2-ubwc-wr";
-		tfe1_bayer_stats_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/tfe1-ubwc-wr";
-		tfe0_bayer_stats_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level0-nodes/tfe0_bayer_stats_wr";
-		level1_nrt0_rd1 = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level1-nodes/level1-nrt0-rd1";
-		level1_nrt0_wr1 = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level1-nodes/level1-nrt0-wr1";
-		level1_nrt0_rd0 = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level1-nodes/level1-nrt0-rd0";
-		level1_nrt0_wr0 = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level1-nodes/level1-nrt0-wr0";
-		level1_rt0_wr1 = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level1-nodes/level1-rt0-wr1";
-		level1_rt0_wr0 = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level1-nodes/level1-rt0-wr0";
-		level2_nrt1_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level2-nodes/level2-nrt1-rd";
-		level2_nrt0_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level2-nodes/level2-nrt0-rd";
-		level2_nrt0_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level2-nodes/level2-nrt0-wr";
-		level2_rt0_rd = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level2-nodes/level2-rt0-rd";
-		level2_rt0_wr = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level2-nodes/level2-rt0-wr";
-		level3_nrt1_rd_wr_sum = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level3-nodes/level3-nrt1-rd-wr-sum";
-		level3_nrt0_rd_wr_sum = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level3-nodes/level3-nrt0-rd-wr-sum";
-		level3_rt0_rd_wr_sum = "/soc/qcom,cam-cpas@ac13000/camera-bus-nodes/level3-nodes/level3-rt0-rd-wr-sum";
-		cpas_cdm_iova_mem_map = "/soc/qcom,cam_smmu/msm_cam_smmu_cpas_cdm/iova-mem-map";
-		cre_iova_mem_map = "/soc/qcom,cam_smmu/msm_cam_smmu_cre/iova-mem-map";
-		icp_iova_mem_map = "/soc/qcom,cam_smmu/msm_cam_smmu_icp/iova-mem-map";
-		tfe_iova_mem_map = "/soc/qcom,cam_smmu/msm_cam_smmu_tfe/iova-mem-map";
-		i2c_freq_1Mhz_cci1 = "/soc/qcom,cci1@ac16000/qcom,i2c_fast_plus_mode";
-		i2c_freq_custom_cci1 = "/soc/qcom,cci1@ac16000/qcom,i2c_custom_mode";
-		i2c_freq_400Khz_cci1 = "/soc/qcom,cci1@ac16000/qcom,i2c_fast_mode";
-		i2c_freq_100Khz_cci1 = "/soc/qcom,cci1@ac16000/qcom,i2c_standard_mode";
-		cam_cci1 = "/soc/qcom,cci1@ac16000";
-		i2c_freq_1Mhz_cci0 = "/soc/qcom,cci0@ac15000/qcom,i2c_fast_plus_mode";
-		i2c_freq_custom_cci0 = "/soc/qcom,cci0@ac15000/qcom,i2c_custom_mode";
-		i2c_freq_400Khz_cci0 = "/soc/qcom,cci0@ac15000/qcom,i2c_fast_mode";
-		i2c_freq_100Khz_cci0 = "/soc/qcom,cci0@ac15000/qcom,i2c_standard_mode";
-		cam_cci0 = "/soc/qcom,cci0@ac15000";
-		cam_csiphy3 = "/soc/qcom,csiphy3@acea000";
-		cam_csiphy2 = "/soc/qcom,csiphy2@ace8000";
-		cam_csiphy1 = "/soc/qcom,csiphy1@ace6000";
-		cam_csiphy0 = "/soc/qcom,csiphy0@ace4000";
-		cam_sensor_suspend_rst4 = "/soc/pinctrl@f000000/cam_sensor_suspend_rst4";
-		cam_sensor_active_rst4 = "/soc/pinctrl@f000000/cam_sensor_active_rst4";
-		cam_sensor_suspend_rst3 = "/soc/pinctrl@f000000/cam_sensor_suspend_rst3";
-		cam_sensor_active_rst3 = "/soc/pinctrl@f000000/cam_sensor_active_rst3";
-		cam_sensor_suspend_rst2 = "/soc/pinctrl@f000000/cam_sensor_suspend_rst2";
-		cam_sensor_active_rst2 = "/soc/pinctrl@f000000/cam_sensor_active_rst2";
-		cam_sensor_suspend_rst1 = "/soc/pinctrl@f000000/cam_sensor_suspend_rst1";
-		cam_sensor_active_rst1 = "/soc/pinctrl@f000000/cam_sensor_active_rst1";
-		cam_sensor_suspend_rst0 = "/soc/pinctrl@f000000/cam_sensor_suspend_rst0";
-		cam_sensor_active_rst0 = "/soc/pinctrl@f000000/cam_sensor_active_rst0";
-		cam_sensor_mclk4_suspend = "/soc/pinctrl@f000000/cam_sensor_mclk4_suspend";
-		cam_sensor_mclk4_active = "/soc/pinctrl@f000000/cam_sensor_mclk4_active";
-		cam_sensor_mclk3_suspend = "/soc/pinctrl@f000000/cam_sensor_mclk3_suspend";
-		cam_sensor_mclk3_active = "/soc/pinctrl@f000000/cam_sensor_mclk3_active";
-		cam_sensor_mclk2_suspend = "/soc/pinctrl@f000000/cam_sensor_mclk2_suspend";
-		cam_sensor_mclk2_active = "/soc/pinctrl@f000000/cam_sensor_mclk2_active";
-		cam_sensor_mclk1_suspend = "/soc/pinctrl@f000000/cam_sensor_mclk1_suspend";
-		cam_sensor_mclk1_active = "/soc/pinctrl@f000000/cam_sensor_mclk1_active";
-		cam_sensor_mclk0_suspend = "/soc/pinctrl@f000000/cam_sensor_mclk0_suspend";
-		cam_sensor_mclk0_active = "/soc/pinctrl@f000000/cam_sensor_mclk0_active";
-		cci_scl3_suspend = "/soc/pinctrl@f000000/cci_scl3_suspend";
-		cci_scl3_active = "/soc/pinctrl@f000000/cci_scl3_active";
-		cci_sda3_suspend = "/soc/pinctrl@f000000/cci_sda3_suspend";
-		cci_sda3_active = "/soc/pinctrl@f000000/cci_sda3_active";
-		cci_scl2_suspend = "/soc/pinctrl@f000000/cci_scl2_suspend";
-		cci_scl2_active = "/soc/pinctrl@f000000/cci_scl2_active";
-		cci_sda2_suspend = "/soc/pinctrl@f000000/cci_sda2_suspend";
-		cci_sda2_active = "/soc/pinctrl@f000000/cci_sda2_active";
-		cci_scl1_suspend = "/soc/pinctrl@f000000/cci_scl1_suspend";
-		cci_scl1_active = "/soc/pinctrl@f000000/cci_scl1_active";
-		cci_sda1_suspend = "/soc/pinctrl@f000000/cci_sda1_suspend";
-		cci_sda1_active = "/soc/pinctrl@f000000/cci_sda1_active";
-		cci_scl0_suspend = "/soc/pinctrl@f000000/cci_scl0_suspend";
-		cci_scl0_active = "/soc/pinctrl@f000000/cci_scl0_active";
-		cci_sda0_suspend = "/soc/pinctrl@f000000/cci_sda0_suspend";
-		cci_sda0_active = "/soc/pinctrl@f000000/cci_sda0_active";
 		nfc_enable_suspend = "/soc/pinctrl@f000000/nfc/nfc_enable_suspend";
 		nfc_enable_active = "/soc/pinctrl@f000000/nfc/nfc_enable_active";
 		nfc_int_suspend = "/soc/pinctrl@f000000/nfc/nfc_int_suspend";

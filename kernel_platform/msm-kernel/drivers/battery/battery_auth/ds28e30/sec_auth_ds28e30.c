@@ -86,6 +86,8 @@ int pass_count;
 #endif
 
 static struct sec_auth_ds28e30_data *g_sec_auth_ds28e30;
+struct mutex ds_cmd_lock;
+
 
 // QOS_cpu_and_devfreq related
 extern int sec_auth_cpu_related_things_init(void);
@@ -1223,7 +1225,7 @@ static int get_ow_read(void)
 	unsigned char flag=false;
 	
 	for (i = 0; i < SEC_AUTH_RETRY; i++) {
-		flag = OWReadROM();
+		flag = OWReadROM(Active_Device);
 		if(flag)
 			break;
 	}
@@ -1901,15 +1903,37 @@ static int eur_slave_detection(struct device_node *np)
 	return 0;
 }
 
+#if !IS_ENABLED(CONFIG_BATTERY_AUTH_SLE956681)
+static void configure_pinctrl(struct sec_auth_ds28e30_platform_data *pdata, char *state_name)
+{
+	int ret = 0;
+	struct pinctrl_state *state;
+
+	if (IS_ERR_OR_NULL(pdata->p)) {
+		auth_err("%s: failed to get pinctrl\n", __func__);
+		return;
+	}
+	state = pinctrl_lookup_state(pdata->p, state_name);
+	if (IS_ERR_OR_NULL(state)) {
+		auth_err("%s: could not find pull up state (%li)\n", __func__, PTR_ERR(state));
+		return;
+	}
+	ret = pinctrl_select_state(pdata->p, state);
+	if (ret) {
+		auth_info("%s: pinctrl_select_state failed (%d)\n", __func__, ret);
+		return;
+	}
+	auth_info("%s: success\n", __func__);
+}
+#endif
+
 static int check_authic_supported(struct device_node *np, struct sec_auth_ds28e30_platform_data *pdata)
 {
 	int ret = 0;
 	int eur_det_gpio = 0;
 	int sub6_det_gpios[3];
 	int gpio_val[3] = {-1, -1, -1};
-#if !IS_ENABLED(CONFIG_BATTERY_AUTH_SLE956681)
-	struct pinctrl_state *state;
-#endif
+
 	/* Method 1 : sub6_det_gpios */
 	sub6_det_gpios[0] = of_get_named_gpio(np, "ds28e30,sub6_det_gpio1", 0); // gpio_r1
 	sub6_det_gpios[1] = of_get_named_gpio(np, "ds28e30,sub6_det_gpio2", 0); // gpio_r2
@@ -1949,18 +1973,7 @@ static int check_authic_supported(struct device_node *np, struct sec_auth_ds28e3
 		 * because External PD is present
 		 */
 #if !IS_ENABLED(CONFIG_BATTERY_AUTH_SLE956681)
-		if (!IS_ERR_OR_NULL(pdata->p)) {
-			state = pinctrl_lookup_state(pdata->p, "pulldown");
-			if (IS_ERR_OR_NULL(state)) {
-				auth_err("could not find pull down state (%li)\n", PTR_ERR(state));
-			} else {
-				ret = pinctrl_select_state(pdata->p, state);
-				if (ret)
-					auth_err("%s: Pinctrl state selection fail %d\n", __func__, ret);
-			}
-		} else {
-			auth_err("No valid pinctrl state\n");
-		}
+		configure_pinctrl(pdata, "pulldown");
 #endif
 		goto AUTH_IC_DEVICE;
 	}
@@ -3896,6 +3909,7 @@ static const struct power_supply_desc sec_auth_2nd_power_supply_desc = {
 	.set_property = sec_auth_2nd_set_property,
 };
 
+
 static int sec_auth_ds28e30_parse_dt(struct device *dev,
 	struct sec_auth_ds28e30_platform_data *pdata)
 {
@@ -3910,12 +3924,18 @@ static int sec_auth_ds28e30_parse_dt(struct device *dev,
 	} else {
 		pdata->p = devm_pinctrl_get(dev);
 		if (IS_ERR_OR_NULL(pdata->p)) {
-			auth_err("Failed to get pinctrl\n");
+			auth_err("%s: failed to get pinctrl from the device node\n", __func__);
 		}
 		// check if authic supported or not
 		ret = check_authic_supported(np, pdata);
 		if (ret) {
-			auth_info("%s: Auth IC not supported, return\n", __func__);
+			auth_info("%s: Auth IC not supported\n", __func__);
+#if !IS_ENABLED(CONFIG_BATTERY_AUTH_SLE956681)
+			/* For Global model if external pull up is missing
+			 * change BAT_SWI internal configuration to PULL UP
+			 */
+			configure_pinctrl(pdata, "swi_pullup");
+#endif
 			return -EINVAL;
 		}
 
@@ -4129,6 +4149,7 @@ static int sec_auth_ds28e30_probe(struct platform_device *pdev)
 	struct power_supply_config psy_sec_auth_2nd = {};
 	int ret = 0;
 	int i = 0;
+	int count = 0;
 
 #if IS_ENABLED(CONFIG_BATTERY_AUTH_SLE956681)
 	if (!sle956681_init_complete) {
@@ -4175,6 +4196,7 @@ static int sec_auth_ds28e30_probe(struct platform_device *pdev)
 
 // mutex init
 	mutex_init(&sec_auth_ds28e30->sec_auth_mutex);
+	mutex_init(&ds_cmd_lock);
 
 /* create poll work queue */
 	sec_auth_ds28e30->sec_auth_poll_wqueue =
@@ -4256,7 +4278,12 @@ static int sec_auth_ds28e30_probe(struct platform_device *pdev)
 				init_decrement_counter();
 
 			//Init page data buffers
+			count = 0;
+			while (!is_page_buf_init2 && count < 10) {
+				count++;
+				auth_info("%s : Retrying init page data buffer 2 retry count = %d\n", __func__, count);
 				init_page_data_buffers();
+			}
 
 			//Init_page_lock_status
 				init_page_lock_status();
@@ -4295,7 +4322,12 @@ static int sec_auth_ds28e30_probe(struct platform_device *pdev)
 				init_decrement_counter();
 
 			//Init page data buffers
+			count = 0;
+			while (!is_page_buf_init && count < 10) {
+				count++;
+				auth_info("%s : Retrying init page data buffer retry count = %d\n", __func__, count);
 				init_page_data_buffers();
+			}
 
 			//Init_page_lock_status
 				init_page_lock_status();
@@ -4307,6 +4339,7 @@ static int sec_auth_ds28e30_probe(struct platform_device *pdev)
 
 err_free:
 	mutex_destroy(&sec_auth_ds28e30->sec_auth_mutex);
+	mutex_destroy(&ds_cmd_lock);
 err_sec_auth_free:
 	kfree(sec_auth_ds28e30);
 

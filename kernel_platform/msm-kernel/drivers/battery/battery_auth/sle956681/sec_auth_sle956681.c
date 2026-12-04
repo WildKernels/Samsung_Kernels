@@ -259,6 +259,27 @@ extern AuthOn_Enumeration authon_enumeration;
 static struct cpumask my_cpumask;
 static struct cpumask cpu_allowed;
 
+static void configure_pinctrl(struct authon_driver_platform_data *pdata, char *state_name)
+{
+	int ret = 0;
+	struct pinctrl_state *state;
+
+	if (IS_ERR_OR_NULL(pdata->p)) {
+		pr_err("%s: failed to get pinctrl\n", __func__);
+		return;
+	}
+	state = pinctrl_lookup_state(pdata->p, state_name);
+	if (IS_ERR_OR_NULL(state)) {
+		pr_err("%s: could not find pull up state (%li)\n", __func__, PTR_ERR(state));
+		return;
+	}
+	ret = pinctrl_select_state(pdata->p, state);
+	if (ret) {
+		pr_info("%s: pinctrl_select_state failed (%d)\n", __func__, ret);
+		return;
+	}
+	pr_info("%s: success\n", __func__);
+}
 
 static int check_authic_supported(struct device_node *np, struct authon_driver_platform_data *pdata)
 {
@@ -266,7 +287,7 @@ static int check_authic_supported(struct device_node *np, struct authon_driver_p
 	int eur_det_gpio = 0;
 	int sub6_det_gpios[3];
 	int gpio_val[3] = {-1, -1, -1};
-	struct pinctrl_state *state;
+
 	/* Method 1 : sub6_det_gpios */
 	sub6_det_gpios[0] = of_get_named_gpio(np, "authon,sub6_det_gpio1", 0); // gpio_r1
 	sub6_det_gpios[1] = of_get_named_gpio(np, "authon,sub6_det_gpio2", 0); // gpio_r2
@@ -305,18 +326,7 @@ static int check_authic_supported(struct device_node *np, struct authon_driver_p
 		/* EUR device found -> Change gpio internal configuration to PD
 		 * because External PD is present
 		 */
-		if (!IS_ERR_OR_NULL(pdata->p)) {
-			state = pinctrl_lookup_state(pdata->p, "pull_down");
-			if (IS_ERR_OR_NULL(state)) {
-				pr_err("could not find pull down state (%li)\n", PTR_ERR(state));
-			} else {
-				ret = pinctrl_select_state(pdata->p, state);
-				if (ret)
-					pr_err("%s: Pinctrl state selection fail %d\n", __func__, ret);
-			}
-		} else {
-			pr_err("No valid pinctrl state\n");
-		}
+		configure_pinctrl(pdata, "pull_down");
 
 		goto AUTH_IC_DEVICE;
 	}
@@ -1333,13 +1343,17 @@ static int authon_driver_parse_dt(struct device *dev, struct authon_driver_platf
 	} else {
 		pdata->p = devm_pinctrl_get(dev);
 		if (IS_ERR_OR_NULL(pdata->p)) {
-			pr_err("Failed to get pinctrl\n");
+			pr_err("%s: failed to get pinctrl from the device node\n", __func__);
 		}
 
 		// check if authic supported or not
 		ret = check_authic_supported(np, pdata);
 		if (ret) {
-			pr_info("%s: Auth IC not supported, return\n", __func__);
+			pr_info("%s: Auth IC not supported\n", __func__);
+			/* For Global model if external pull up is missing
+			 * change BAT_SWI internal configuration to PULL UP
+			 */
+			configure_pinctrl(pdata, "swi_pullup");
 			return -EINVAL;
 		}
 
@@ -1509,6 +1523,10 @@ int platform_init(void)
 		pr_info("SWI GPIO %d is valid\n", SWI_GPIO_PIN);
 		if (gpio_request(SWI_GPIO_PIN, "sle956681_swi_gpio") < 0) {
 			pr_err("ERROR: GPIO %d request\n", SWI_GPIO_PIN);
+			return -1;
+		}
+		if (!gpio_get_value(SWI_GPIO_PIN)) {
+			pr_err("%s: ERROR: GPIO %d default LOW\n", __func__, SWI_GPIO_PIN);
 			return -1;
 		}
 	}
@@ -3799,6 +3817,7 @@ static int authon_probe(struct platform_device *pdev)
 		if (ret != SDK_SUCCESS) {
 			pr_err("%s | Error: init platform GPIO fails, ret=0x%X\r\n", __func__, ret);
 			ret = SDK_INIT;
+			gpio_free(SWI_GPIO_PIN);
 			continue;
 		}
 

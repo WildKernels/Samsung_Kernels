@@ -171,6 +171,7 @@ extern int ds28e30_computeAndVerifyECDSA_NoRead(int pg, int anon, uchar *mempage
 //DS28E30 application functions
 extern int verifyECDSACertificateOfDevice(uchar *sig_r, uchar *sig_s, uchar *pub_key_x, uchar *pub_key_y, uchar *SECONDARY_ROMID, uchar *SECONDARY_MANID, uchar *system_level_pub_key_x, uchar *system_level_pub_key_y);
 extern int Authenticate_DS28E30(int PageNumber);
+extern void correct_first_received_CRC16(unsigned char *pkt, unsigned char pkt_len);
 
 
 

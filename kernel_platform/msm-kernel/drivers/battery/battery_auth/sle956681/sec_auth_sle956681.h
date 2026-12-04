@@ -256,7 +256,6 @@ struct authon_driver_platform_data {
 	int swi_gpio[MAX_SWI_GPIO];
 	int swi_gpio_cnt;
 	struct pinctrl *p;
-	struct pinctrl_state *pin_init;
 };
 
 struct authon_driver_data {

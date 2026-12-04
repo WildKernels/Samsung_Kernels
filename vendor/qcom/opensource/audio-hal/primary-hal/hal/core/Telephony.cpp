@@ -753,9 +753,19 @@ void Telephony::updateSecCallState(const int state) {
 #endif
 }
 
+bool Telephony::isValidVSID(VSID vsid)
+{
+    if (vsid == VSID::VSID_1 ||
+        vsid == VSID::VSID_2)
+        return true;
+    else
+        return false;
+}
+
 void Telephony::updateSecVSID(const int vsid) {
     std::scoped_lock lock{mLock};
     Telephony::SetUpdates newUpdates{};
+    newUpdates.mVSID = VSID::VSID_INIT;
 
     if (vsid == SIM_FORCE_UPDATE) {
         // For emergency call
@@ -769,6 +779,11 @@ void Telephony::updateSecVSID(const int vsid) {
         newUpdates.mVSID = VSID::VSID_1;
     } else if (vsid == SIM2_VSID2) {
         newUpdates.mVSID = VSID::VSID_2;
+    }
+
+    if (!isValidVSID(newUpdates.mVSID)) {
+        LOG(ERROR) << __func__ << ": invalid vsid " << newUpdates.mVSID;
+        return;
     }
 
     if ((mSetUpdates.mCallState == CallState::ACTIVE && mPalHandle != nullptr)
@@ -787,7 +802,10 @@ void Telephony::updateSecVSID(const int vsid) {
                 reconfigure(newUpdates);
                 mLock.lock();
             }
+        }
+        if (mCurVSID != newUpdates.mVSID) {
             mCurVSID = newUpdates.mVSID;
+            LOG(DEBUG) << __func__ << ": mCurVSID to " << mCurVSID;
         }
     }
 }

@@ -35,7 +35,9 @@
 #include <linux/io.h>
 #include "1wire_protocol.h"
 #include "sec_auth_ds28e30.h"
-
+#if IS_ENABLED(CONFIG_A36XQ_AUTH_WA)
+#include <linux/time64.h>
+#endif
 
 // Spinlock controls
 spinlock_t spinlock_swi_gpio;
@@ -253,6 +255,37 @@ int ow_reset(void)
 //
 void write_bit(unsigned char bitval)
 {
+#if IS_ENABLED(CONFIG_A36XQ_AUTH_WA)
+	struct timespec64 w_start_ns, w_middle_ns;
+	long w_diff_ns;
+
+	set_active_dev_param();
+	w_start_ns = ktime_to_timespec64(ktime_get_boottime());
+	//for (i = 0; i < write_out_low_loop_cnt; i++)
+		OUT_LOW;					//output '0'
+	OUT_LOW;
+	OUT_LOW;
+	OUT_LOW;
+	OUT_LOW;
+	OUT_LOW;
+	OUT_LOW;
+	//udelay(1);				//keeping logic low for 1 us
+	//ndelay(600);
+	//ndelay(1500);
+
+	w_middle_ns = ktime_to_timespec64(ktime_get_boottime());
+	w_diff_ns = w_middle_ns.tv_nsec - w_start_ns.tv_nsec;
+	if (w_diff_ns < 250)
+		ndelay(300);
+
+	if (bitval != 0)
+		OUT_HIGH;				// set 1-wire to logic high if bitval='1'
+
+	udelay(8);					// waiting for 10us
+	OUT_HIGH;					// restore 1-wire dat pin to high
+	//udelay(6);					// waiting for 5us to recover to logic high
+	udelay(9);
+#else
 	unsigned char i = 0;
 	set_active_dev_param();
 
@@ -265,6 +298,7 @@ void write_bit(unsigned char bitval)
 	udelay(8);					// waiting for 10us
 	OUT_HIGH;					// restore 1-wire dat pin to high
 	udelay(6);					// waiting for 5us to recover to logic high
+#endif
 }
 
 //--------------------------------------------------------------------------
@@ -276,6 +310,44 @@ void write_bit(unsigned char bitval)
 unsigned char read_bit(void)
 {
 	unsigned char vamm = 0, i = 0;
+#if IS_ENABLED(CONFIG_A36XQ_AUTH_WA)
+	struct timespec64 r_start_ns, r_middle_ns;
+	long r_diff_ns;
+
+	set_active_dev_param();
+	config_out();                 //set 1-wire as output
+	r_start_ns = ktime_to_timespec64(ktime_get_boottime());
+	//for (i = 0; i < read_out_low_loop_cnt; i++)
+		OUT_LOW;                    //output '0'
+	OUT_LOW;
+	OUT_LOW;
+	OUT_LOW;
+	OUT_LOW;
+	OUT_LOW;
+	r_middle_ns = ktime_to_timespec64(ktime_get_boottime());
+	r_diff_ns = r_middle_ns.tv_nsec - r_start_ns.tv_nsec;
+	if (r_diff_ns < 200)
+		ndelay(200);
+	//udelay(1);                //keeping 1us to generate read bit clock
+	//ndelay(600);
+	config_in();                  // set 1-wire as input
+	//udelay(1);                //keeping 1us to generate read bit clock
+	//ndelay(300);
+
+	for (i = 0; i < 7; i++)
+		vamm += READ_GPIO_IN;
+	if (vamm > read_bit_vamm_cnt)
+		vamm = 1;
+	else
+		vamm = 0;
+
+	udelay(5);                  //Keep GPIO at the input state
+	OUT_HIGH;                   // prepare to output logic '1'
+	config_out();                 //set 1-wire as output
+	//udelay(6);                  //Keep GPIO at the output state
+	udelay(9);
+	return vamm;               // return value of 1-wire dat pin
+#else
 	set_active_dev_param();
 	config_out();                 //set 1-wire as output
 
@@ -300,6 +372,7 @@ unsigned char read_bit(void)
 	config_out();                 //set 1-wire as output
 	udelay(6);                  //Keep GPIO at the output state
 	return vamm;               // return value of 1-wire dat pin
+#endif
 }
 
 
@@ -360,10 +433,12 @@ unsigned char read_byte(void)
 //                       in the global ROM, CRC8 valid
 //            FALSE (0): OWReset did not have presence or CRC8 invalid
 //
-int OWReadROM(void)
+int OWReadROM(unsigned char Device_NO)
 {
 	uchar buf[16];
 	int i;
+	mutex_lock(&ds_cmd_lock);
+
 
 	if (ow_reset() == 1) {
 		write_byte(0x33); // READ ROM command
@@ -376,10 +451,11 @@ int OWReadROM(void)
 
 		if ((crc8 == 0) && (buf[0] != 0)) {
 			memcpy(ROM_NO[Active_Device - 1], &buf[0], 8);
+			mutex_unlock(&ds_cmd_lock);
 			return TRUE;
 		}
 	}
-
+	mutex_unlock(&ds_cmd_lock);
 	return FALSE;
 }
 

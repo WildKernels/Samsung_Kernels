@@ -42,8 +42,10 @@ spinlock_t spinlock_swi_gpio;
 unsigned long spinlock_swi_gpio_flag;
 
 static int ow_gpio;
-static void __iomem *control_reg_addr, *data_reg_addr;
-static u32 ctrl_bit_pos, data_bit_pos;
+static void __iomem *control_reg_addr, *data_reg_addr, *control_reg_addr1, *data_reg_addr1,
+				*control_reg_addr2, *data_reg_addr2;
+static u32 ctrl_bit_pos, ctrl_bit_pos1, ctrl_bit_pos2;
+static u32 data_bit_pos, data_bit_pos1, data_bit_pos2;
 
 
 // misc utility functions
@@ -54,6 +56,21 @@ unsigned char docrc8(unsigned char value);
 #define OUT_HIGH  writel_relaxed((1 << data_bit_pos), data_reg_addr)
 #define OUT_LOW  writel_relaxed((0 << data_bit_pos), data_reg_addr)
 #define READ_GPIO  (unsigned char)((readl_relaxed(data_reg_addr) >> data_bit_pos) & 0x01)
+
+static void set_active_dev_param(void)
+{
+	if (Active_Device == 1) {
+		control_reg_addr = control_reg_addr1;
+		data_reg_addr = data_reg_addr1;
+		ctrl_bit_pos = ctrl_bit_pos1;
+		data_bit_pos = data_bit_pos1;
+	} else if (Active_Device == 2) {
+		control_reg_addr = control_reg_addr2;
+		data_reg_addr = data_reg_addr2;
+		ctrl_bit_pos = ctrl_bit_pos2;
+		data_bit_pos = data_bit_pos2;
+	}
+}
 
 //---------------------------------------------------------------------------
 //-------- GPIO operation subroutines for 1-Wire interface
@@ -66,6 +83,7 @@ uint8_t GPIO_read(void)
 {
 	unsigned char val = 0;
 
+	set_active_dev_param();
 	spin_lock_irqsave(&spinlock_swi_gpio, spinlock_swi_gpio_flag);
 	val = READ_GPIO;
 	spin_unlock_irqrestore(&spinlock_swi_gpio, spinlock_swi_gpio_flag);
@@ -79,6 +97,8 @@ uint8_t GPIO_read(void)
 */
 void GPIO_write(uint8_t level)
 {
+
+	set_active_dev_param();
 	spin_lock_irqsave(&spinlock_swi_gpio, spinlock_swi_gpio_flag);
 	if (level == GPIO_LEVEL_HIGH) {
 		OUT_HIGH;	// Output High
@@ -95,6 +115,8 @@ void GPIO_write(uint8_t level)
 */
 void GPIO_set_dir(uint8_t dir)
 {
+
+	set_active_dev_param();
 	spin_lock_irqsave(&spinlock_swi_gpio, spinlock_swi_gpio_flag);
 	if (dir == GPIO_DIRECTION_IN) {
 		CONFIG_IN;	// set gpio as input
@@ -156,6 +178,7 @@ void delayms(unsigned int T)    //1 milisecond
 int ow_reset(void)
 {
 	unsigned char presence = 0;
+	set_active_dev_param();
 	spin_lock_irqsave(&spinlock_swi_gpio, spinlock_swi_gpio_flag);
 	CONFIG_OUT;        // set 1-Wire Data Pin to output
 	OUT_LOW;           // 0
@@ -178,13 +201,16 @@ int ow_reset(void)
 //
 void write_bit(unsigned char bitval)
 {
+
+	set_active_dev_param();
+	OUT_LOW;  //output '0'
 	OUT_LOW;  //output '0'
 	//udelay(1);                                //keeping logic low for 1 us
 	if (bitval != 0)
 		OUT_HIGH;         // set 1-wire to logic high if bitval='1'
-	udelay(10);                              // waiting for 10us
+	udelay(8);                              // waiting for 10us
 	OUT_HIGH;                        // restore 1-wire dat pin to high
-	udelay(5);                              // waiting for 5us to recover to logic high
+	udelay(6);                              // waiting for 5us to recover to logic high
 }
 
 //--------------------------------------------------------------------------
@@ -195,14 +221,23 @@ void write_bit(unsigned char bitval)
 //
 unsigned char read_bit(void)
 {
-	unsigned char vamm;
+	unsigned char vamm = 0, i;
 
+	set_active_dev_param();
 	CONFIG_OUT;       //set 1-wire as output
+	OUT_HIGH;         // set 1-wire to logic high if bitval='1'
 	OUT_LOW;         //output '0'
 	// udelay(1);                //keeping 1us to generate read bit clock
 	CONFIG_IN;       // set 1-wire as input
 	// udelay(1);
-	vamm = READ_GPIO;
+	for (i = 0; i < 7; i++)
+		vamm += READ_GPIO;
+
+	if (vamm > 6)
+		vamm = 1;         //set threshold to justify logic '1' or '0'
+	else
+		vamm = 0;
+
 	udelay(5);                //Keep GPIO at the input state
 	OUT_HIGH;         // prepare to output logic '1'
 	CONFIG_OUT;        //set 1-wire as output
@@ -226,6 +261,7 @@ void write_byte(unsigned char val)
     unsigned char i;
     unsigned char temp;
 
+	set_active_dev_param();
 	spin_lock_irqsave(&spinlock_swi_gpio, spinlock_swi_gpio_flag);
 	CONFIG_OUT;        //set 1-wire as output
     for (i = 0; i < 8; i++)     // writes byte, one bit at a time
@@ -248,6 +284,7 @@ unsigned char read_byte(void)
     unsigned char i;
     unsigned char value = 0;
 
+	set_active_dev_param();
 	spin_lock_irqsave(&spinlock_swi_gpio, spinlock_swi_gpio_flag);
     for (i = 0; i < 8; i++)
     {
@@ -268,28 +305,27 @@ unsigned char read_byte(void)
 //                       in the global ROM, CRC8 valid
 //            FALSE (0): OWReset did not have presence or CRC8 invalid
 //
-int OWReadROM(void)
+int OWReadROM(unsigned char Device_NO)
 {
-   uchar buf[16];
-   int i;
+	uchar buf[16];
+	int i;
 
-   if (ow_reset() == 1)
-   {
-      write_byte(0x33); // READ ROM command
-      for(i=0;i<8;i++) buf[i]=read_byte();
-      // verify CRC8
-      crc8 = 0;
-      for (i = 0; i < 8; i++)
-         docrc8(buf[i]);
+	if (ow_reset() == 1) {
+		write_byte(0x33); // READ ROM command
+		for (i = 0; i < 8; i++)
+			buf[i] = read_byte();
+		// verify CRC8
+		crc8 = 0;
+		for (i = 0; i < 8; i++)
+			docrc8(buf[i]);
 
-      if ((crc8 == 0) && (buf[0] != 0))
-      {
-         memcpy(ROM_NO,&buf[0],8);
-         return TRUE;
-      }
-   }
+		if ((crc8 == 0) && (buf[0] != 0)) {
+			memcpy(ROM_NO[Device_NO-1], &buf[0], 8);
+			return TRUE;
+		}
+	}
 
-   return FALSE;
+	return FALSE;
 }
 
 
@@ -348,21 +384,23 @@ void set_1wire_ow_gpio(struct sec_auth_ds28e30_platform_data *pdata)
 {
 	void __iomem *auth_base = NULL;
 
+	pr_info("%s: 1wire exynos\n", __func__);
+
 	if (Active_Device == 1) {
 		ow_gpio = pdata->swi_gpio[0];
 		pr_info("%s: Active_Device (%d), Gpio(%d)\n", __func__, Active_Device, ow_gpio);
 		auth_base = ioremap(pdata->base_phys_addr_and_size[0], pdata->base_phys_addr_and_size[1]);
-		control_reg_addr = auth_base + pdata->control_and_data_offset[0];
-		data_reg_addr = auth_base + pdata->control_and_data_offset[1];
-		ctrl_bit_pos = pdata->control_and_data_bit[0];
-		data_bit_pos = pdata->control_and_data_bit[1];
+		control_reg_addr1 = auth_base + pdata->control_and_data_offset[0];
+		data_reg_addr1 = auth_base + pdata->control_and_data_offset[1];
+		ctrl_bit_pos1 = pdata->control_and_data_bit[0];
+		data_bit_pos1 = pdata->control_and_data_bit[1];
 	} else if (Active_Device == 2) {
 		ow_gpio = pdata->swi_gpio[1];
 		pr_info("%s: Active_Device (%d), Gpio(%d)\n", __func__, Active_Device, ow_gpio);
 		auth_base = ioremap(pdata->base_phys_addr_and_size2[0], pdata->base_phys_addr_and_size2[1]);
-		control_reg_addr = auth_base + pdata->control_and_data_offset2[0];
-		data_reg_addr = auth_base + pdata->control_and_data_offset2[1];
-		ctrl_bit_pos = pdata->control_and_data_bit2[0];
-		data_bit_pos = pdata->control_and_data_bit2[1];
+		control_reg_addr2 = auth_base + pdata->control_and_data_offset2[0];
+		data_reg_addr2 = auth_base + pdata->control_and_data_offset2[1];
+		ctrl_bit_pos2 = pdata->control_and_data_bit2[0];
+		data_bit_pos2 = pdata->control_and_data_bit2[1];
 	}
 }
