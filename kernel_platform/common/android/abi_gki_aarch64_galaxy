@@ -224,3 +224,6 @@
   gserial_resume
   gserial_suspend
   usb_gstrings_attach
+  kdp_set_cred_non_rcu
+  kdp_usecount_dec_and_test
+  kdp_usecount_inc
