@@ -67,6 +67,8 @@
 #include <linux/mm.h>
 #include <linux/pgsize_migration.h>
 #include <linux/swap.h>
+#include <linux/task_integrity.h>
+#include <linux/proca.h>
 #include <linux/rcupdate.h>
 #include <linux/kallsyms.h>
 #include <linux/stacktrace.h>
@@ -101,8 +103,6 @@
 #include <linux/ksm.h>
 #include <linux/cpufreq_times.h>
 #include <linux/dma-buf.h>
-#include <linux/task_integrity.h>
-#include <linux/proca.h>
 #include <trace/events/oom.h>
 #include <trace/hooks/sched.h>
 #include "internal.h"
