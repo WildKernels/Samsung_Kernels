@@ -53,6 +53,9 @@
 #include "debug.h"
 #include "xhci.h"
 #include "debug-ipc.h"
+#if IS_ENABLED(CONFIG_USB_NOTIFY_LAYER)
+#include <linux/usb_notify.h>
+#endif
 
 #define NUM_LOG_PAGES   12
 #define DWC3_MINIDUMP	0x10000
@@ -5107,7 +5110,7 @@ static ssize_t mode_store(struct device *dev, struct device_attribute *attr,
 	else if (sysfs_streq(buf, "host"))
 		role = USB_ROLE_HOST;
 
-#ifdef CONFIG_USB_NOTIFIER
+#if IS_ENABLED(CONFIG_USB_NOTIFY_LAYER)
 	if (role == USB_ROLE_DEVICE) {
 		if (is_blocked(get_otg_notify(), NOTIFY_BLOCK_TYPE_CLIENT)) {
 			dev_err(dev, "blocked peripheral mode\n");
