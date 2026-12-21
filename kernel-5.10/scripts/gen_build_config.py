@@ -79,7 +79,7 @@ def main(**args):
     elif os.path.exists('%s/arch/arm64/configs/%s' % (abs_kernel_dir, project_defconfig_name)):
         defconfig_dir = 'arch/arm64/configs'
     else:
-        print (Error: cannot find project defconfig file under ' + abs_kernel_dir)
+        print ('Error: cannot find project defconfig file under ' + abs_kernel_dir)
         sys.exit(2)
     project_defconfig = '%s/%s/%s' % (abs_kernel_dir, defconfig_dir, project_defconfig_name)
 
@@ -110,7 +110,7 @@ def main(**args):
                 kernel_dir = result.group(1).strip('')
         file_handle.close()
     else:
-        print (Error: cannot get build.config under ' + abs_kernel_dir + '.')
+        print ('Error: cannot get build.config under ' + abs_kernel_dir + '.')
         print (Please check whether ' + project_defconfig + ' defined CONFIG_BUILD_CONFIG_FILE.)
         sys.exit(2)
 
