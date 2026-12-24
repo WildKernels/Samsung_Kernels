@@ -16,6 +16,8 @@
 #include <linux/namei.h>
 #include <linux/security.h>
 #include <linux/cred.h>
+#include <linux/delay.h>
+#include <linux/fslog.h>
 #include <linux/idr.h>
 #include <linux/init.h>		/* init_rootfs */
 #include <linux/fs_struct.h>	/* get_fs_root et.al. */
@@ -32,8 +34,6 @@
 #include <linux/fs_context.h>
 #include <linux/shmem_fs.h>
 #include <linux/mnt_idmapping.h>
-#include <linux/delay.h>
-#include <linux/fslog.h>
 
 #include "pnode.h"
 #include "internal.h"
