@@ -73,6 +73,9 @@ on boot
     setprop vendor.usb.address 17900000
     setprop sys.usb.mtp.device_type 3
 
+    setprop sys.acm.enable "enable"
+    setprop sys.acm.disable_ready 0
+
 # For factory binary
 on boot && property:ro.factory.factory_binary=factory
     chmod 0777 /config/usb_gadget/g1
@@ -515,8 +518,25 @@ on property:sys.boot_completed=1 && property:sys.usb.ffs.ready=1 && property:sys
     write /config/usb_gadget/g1/UDC ${sys.usb.controller}
     setprop sys.usb.state ${sys.usb.config}
 
-on property:sys.boot_completed=1 && property:sys.usb.config=sec_charging
-    write /config/usb_gadget/g1/configs/b.1/strings/0x409/configuration "mtp"
+on property:sys.boot_completed=1 && property:sys.usb.scrlck_stat=ul
+    setprop sys.acm.disable_ready 0
+	write /config/usb_gadget/g1/functions/accessory.gs2/restrict 0
+
+on property:sys.boot_completed=1 && property:sys.usb.scrlck_stat=lc
+	write /config/usb_gadget/g1/functions/accessory.gs2/restrict 1
+
+on property:sys.boot_completed=1 && property:sys.usb.scrlck_stat=lc && property:sys.acm.enable=enable && property:sys.usb.configured=none
+    setprop sys.acm.disable_ready 1
+
+on property:sys.boot_completed=1 && property:sys.usb.scrlck_stat=lc && property:sys.acm.disable_ready=1 && property:sys.usb.configured=configured
+    setprop sys.acm.enable "disable"
+    setprop sys.acm.disable_ready 0
+
+on property:sys.boot_completed=1 && property:sys.usb.scrlck_stat=ul && property:sys.acm.enable=disable
+    setprop sys.acm.enable "enable"
+
+on property:sys.boot_completed=1 && property:sys.usb.config=sec_charging && property:sys.acm.enable=enable
+    write /config/usb_gadget/g1/configs/b.1/strings/0x409/configuration "sec_acm"
     rm /config/usb_gadget/g1/configs/b.1/f1
     rm /config/usb_gadget/g1/configs/b.1/f2
     rm /config/usb_gadget/g1/configs/b.1/f3
@@ -531,11 +551,26 @@ on property:sys.boot_completed=1 && property:sys.usb.config=sec_charging
     write /config/usb_gadget/g1/UDC ${sys.usb.controller}
     setprop sys.usb.state ${sys.usb.config}
 
+on property:sys.boot_completed=1 && property:sys.usb.config=sec_charging && property:sys.acm.enable=disable
+    write /config/usb_gadget/g1/configs/b.1/strings/0x409/configuration "sec"
+    rm /config/usb_gadget/g1/configs/b.1/f1
+    rm /config/usb_gadget/g1/configs/b.1/f2
+    rm /config/usb_gadget/g1/configs/b.1/f3
+    rm /config/usb_gadget/g1/configs/b.1/f4
+    rm /config/usb_gadget/g1/configs/b.1/f5
+    write /config/usb_gadget/g1/idVendor 0x04E8
+    write /config/usb_gadget/g1/idProduct 0x6860
+    symlink /config/usb_gadget/g1/configs/b.1 /config/usb_gadget/g1/os_desc/b.1
+    symlink /config/usb_gadget/g1/functions/ffs.mtp /config/usb_gadget/g1/configs/b.1/f1
+    symlink /config/usb_gadget/g1/functions/ss_mon.mtp /config/usb_gadget/g1/configs/b.1/f5
+    write /config/usb_gadget/g1/UDC ${sys.usb.controller}
+    setprop sys.usb.state ${sys.usb.config}
+
 on property:sys.boot_completed=1 && property:sys.usb.config=sec_charging,adb
     start adbd
 
-on property:sys.boot_completed=1 && property:sys.usb.ffs.ready=1 && property:sys.usb.config=sec_charging,adb
-    write /config/usb_gadget/g1/configs/b.1/strings/0x409/configuration "mtp_adb"
+on property:sys.boot_completed=1 && property:sys.usb.ffs.ready=1 && property:sys.usb.config=sec_charging,adb && property:sys.acm.enable=enable
+    write /config/usb_gadget/g1/configs/b.1/strings/0x409/configuration "sec_acm_adb"
     rm /config/usb_gadget/g1/configs/b.1/f1
     rm /config/usb_gadget/g1/configs/b.1/f2
     rm /config/usb_gadget/g1/configs/b.1/f3
@@ -546,6 +581,22 @@ on property:sys.boot_completed=1 && property:sys.usb.ffs.ready=1 && property:sys
     symlink /config/usb_gadget/g1/configs/b.1 /config/usb_gadget/g1/os_desc/b.1
     symlink /config/usb_gadget/g1/functions/ffs.mtp /config/usb_gadget/g1/configs/b.1/f1
     symlink /config/usb_gadget/g1/functions/acm.gs6 /config/usb_gadget/g1/configs/b.1/f2
+    symlink /config/usb_gadget/g1/functions/ffs.adb /config/usb_gadget/g1/configs/b.1/f3
+    symlink /config/usb_gadget/g1/functions/ss_mon.mtp /config/usb_gadget/g1/configs/b.1/f5
+    write /config/usb_gadget/g1/UDC ${sys.usb.controller}
+    setprop sys.usb.state ${sys.usb.config}
+
+on property:sys.boot_completed=1 && property:sys.usb.ffs.ready=1 && property:sys.usb.config=sec_charging,adb && property:sys.acm.enable=disable
+    write /config/usb_gadget/g1/configs/b.1/strings/0x409/configuration "sec_adb"
+    rm /config/usb_gadget/g1/configs/b.1/f1
+    rm /config/usb_gadget/g1/configs/b.1/f2
+    rm /config/usb_gadget/g1/configs/b.1/f3
+    rm /config/usb_gadget/g1/configs/b.1/f4
+    rm /config/usb_gadget/g1/configs/b.1/f5
+    write /config/usb_gadget/g1/idVendor 0x04E8
+    write /config/usb_gadget/g1/idProduct 0x6860
+    symlink /config/usb_gadget/g1/configs/b.1 /config/usb_gadget/g1/os_desc/b.1
+    symlink /config/usb_gadget/g1/functions/ffs.mtp /config/usb_gadget/g1/configs/b.1/f1
     symlink /config/usb_gadget/g1/functions/ffs.adb /config/usb_gadget/g1/configs/b.1/f3
     symlink /config/usb_gadget/g1/functions/ss_mon.mtp /config/usb_gadget/g1/configs/b.1/f5
     write /config/usb_gadget/g1/UDC ${sys.usb.controller}
