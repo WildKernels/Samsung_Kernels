@@ -43,7 +43,6 @@
 #include <linux/highmem.h>
 #include <linux/spinlock.h>
 #include <linux/task_integrity.h>
-#include <linux/coredump.h>
 #include <linux/key.h>
 #include <linux/personality.h>
 #include <linux/binfmts.h>
