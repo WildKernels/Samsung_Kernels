@@ -12,10 +12,13 @@ then
   build_scope=customer
 fi
 
+# Default to kernel-only build (skip modules and DLKM images)
+# To build modules instead, set TARGET explicitly before running
 if [ -z ${TARGET} ]
 then
-  TARGET=${build_scope}_modules_install
-  KLEAF_BUILD_TARGET=//${DEVICE_MODULES_DIR}:${PROJECT}_${TARGET}.${MODE}
+  TARGET=${PROJECT}_kernel_aarch64
+  KLEAF_BUILD_TARGET=//${DEVICE_MODULES_DIR}:${TARGET}.${MODE}
+  SKIP_DIST=1
 else
   KLEAF_BUILD_TARGET=${TARGET}.${MODE}
 fi
@@ -31,9 +34,11 @@ set -x
 (
   export ${BAZEL_EXPORT_ENV} && \
 	tools/bazel ${KLEAF_OUT} build ${KLEAF_ARGS} ${KLEAF_BUILD_TARGET}
-  export ${BAZEL_EXPORT_ENV} && \
-	tools/bazel ${KLEAF_OUT} run ${KLEAF_ARGS} \
-	--nokmi_symbol_list_violations_check ${KLEAF_DIST_TARGET} -- --dist_dir=${OUT_DIR}/dist
+  # Skip dist target for kernel-only build (dist bundles kernel + modules)
+  if [ -z ${SKIP_DIST} ]; then
+    export ${BAZEL_EXPORT_ENV} && \
+	  tools/bazel ${KLEAF_OUT} run ${KLEAF_ARGS} \
+	  --nokmi_symbol_list_violations_check ${KLEAF_DIST_TARGET} -- --dist_dir=${OUT_DIR}/dist
+  fi
 )
 set +x
-
