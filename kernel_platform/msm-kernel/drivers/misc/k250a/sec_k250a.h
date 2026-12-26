@@ -18,7 +18,7 @@
 #ifndef __SEC_K250A__H
 #define __SEC_K250A__H
 
-#define POWER_ON_DELAY_MS 20
+#define POWER_ON_DELAY_MS 25
 #define POWER_OF_DELAY_US 15000
 
 #endif

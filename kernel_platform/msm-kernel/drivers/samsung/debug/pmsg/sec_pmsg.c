@@ -68,6 +68,16 @@ static inline void __pmsg_logger(const char *buf, size_t size)
 	size_t f_len, s_len, remain_space;
 	size_t idx;
 
+	/* NOTE: 'size' reaches here from a userspace write() and pstore does
+	 * not cap it against this carveout, so more than a bufferful is
+	 * possible. The second memcpy below is not bounded by 'pmsg_size', and
+	 * only the tail could survive the wrap anyway.
+	 */
+	if (unlikely(size > pmsg_size)) {
+		buf += size - pmsg_size;
+		size = pmsg_size;
+	}
+
 	idx = pmsg_idx % pmsg_size;
 	remain_space = pmsg_size - idx;
 	f_len = min(size, remain_space);
@@ -269,8 +279,10 @@ static __always_inline int __pmsg_write_user(struct pstore_record *record,
 	}
 
 	err = __copy_from_user(buffer, buf, count);
-	if (unlikely(err))
+	if (unlikely(err)) {
+		kfree(big_buffer);
 		return -EFAULT;
+	}
 
 	switch (count) {
 	case sizeof(struct ss_pmsg_log_header_t):
@@ -331,21 +343,27 @@ static int __pmsg_parse_dt_memory_region(struct builder *bd,
 	struct device *dev = bd->dev;
 	struct device_node *mem_np;
 	struct reserved_mem *rmem;
+	int err = 0;
 
 	mem_np = of_parse_phandle(np, "memory-region", 0);
 	if (!mem_np)
 		return -EINVAL;
 
+	/* NOTE: 'of_parse_phandle' hands back a reference. It has to be dropped
+	 * on every path, and after 'mem_np->name' is done with.
+	 */
 	rmem = of_reserved_mem_lookup(mem_np);
 	if (!rmem) {
 		dev_warn(dev, "failed to get a reserved memory (%s)\n",
 				mem_np->name);
-		return -EFAULT;
+		err = -EFAULT;
+	} else {
+		drvdata->rmem = rmem;
 	}
 
-	drvdata->rmem = rmem;
+	of_node_put(mem_np);
 
-	return 0;
+	return err;
 }
 
 static bool __pmsg_is_in_reserved_mem_bound(
@@ -431,6 +449,8 @@ static int __pmsg_parse_dt_test_no_map(struct builder *bd,
 		__pmsg_memcpy_toio = ____pmsg_memcpy_toio;
 		drvdata->nomap = true;
 	}
+
+	of_node_put(mem_np);
 
 	return 0;
 }

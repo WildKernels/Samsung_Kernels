@@ -158,7 +158,7 @@ static int k250a_poweron(void)
 		usleep_range(1000, 2000);
 		gpio_set_value(g_k250a.reset_gpio, 1);
 
-		msleep(20);
+		msleep(25);
 		return 0;
 	}
 
@@ -182,7 +182,7 @@ static int k250a_poweron(void)
 	}
 #endif
 
-	msleep(20);
+	msleep(25);
 
 	return 0;
 }
