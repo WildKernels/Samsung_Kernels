@@ -1,0 +1,30 @@
+// SPDX-License-Identifier: (GPL-2.0 OR MIT)
+/*
+ * Copyright (C) 2020 MediaTek Inc.
+ */
+
+/* TOUCH start */
+
+&spi1 {
+	status = "okay";
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	jadard_chipset@0 {
+		compatible = "jadard,jdcommon";
+		reg = <0x0>;
+		spi-max-frequency = <10000000>;
+		spi-cpha;
+		interrupt-parent = <&pio>;
+		interrupts = <5 0x2002>;
+		jadard,panel-sense-nums = <0x20 0x32>;
+		jadard,panel-coords = <0x0 0x4b0 0x0 0x780>;
+		jadard,panel-max-points = <0xa>;
+		jadard,int-is-edge = <0x1>;
+		jadard,irq-gpio = <&pio 5 0x2002>;
+		jadard,rst-gpio = <&pio 4 0x1>;
+	};
+};
+
+/* TOUCH end */
+
