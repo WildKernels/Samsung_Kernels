@@ -48,7 +48,7 @@
 };
 
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/input/sec_input_2024/keyboard/stm32/dts/input-mtk-keyboard-stm32.gts10u(wifi).dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/input/sec_input_2024/keyboard/stm32/dts/input-mtk-keyboard-stm32.gts10u(wifi).dtsi */
 &keyboard_stm {
 	stm32,fw_name = "keyboard_stm/stm32_gts10family.bin";
 	stm32,fota_fw_path = "";

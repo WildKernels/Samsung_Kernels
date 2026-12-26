@@ -17,6 +17,9 @@ mgk_module_outs = get_gki_modules_list("arm64") + [
     "drivers/thermal/thermal-generic-adc.ko",
     "net/wireless/cfg80211.ko",
     "net/mac80211/mac80211.ko",
+    "drivers/net/phy/smsc.ko",
+    "drivers/net/usb/smsc75xx.ko",
+    "drivers/net/usb/smsc95xx.ko",
 ]
 
 mgk_module_eng_outs = [

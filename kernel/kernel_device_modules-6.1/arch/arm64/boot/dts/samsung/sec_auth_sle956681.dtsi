@@ -26,7 +26,7 @@
 			};
 };
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/battery/suwon/battery_auth/sle956681/gts10u/sec_auth_sle956681.dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/battery/suwon/battery_auth/sle956681/gts10u/sec_auth_sle956681.dtsi */
 &sec_auth_sle956681 {
 	authon,1tau_value = <60>;
 	authon,3tau_value = <180>;

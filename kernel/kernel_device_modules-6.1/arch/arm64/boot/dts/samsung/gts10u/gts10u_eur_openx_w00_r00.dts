@@ -69,7 +69,7 @@
 	};
 };
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/battery/suwon/fuelgauge/sm5714/sm5714_fuelgauge.gts10u(wifi).dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/battery/suwon/fuelgauge/sm5714/sm5714_fuelgauge.gts10u(wifi).dtsi */
 /*
  * Gts9u battery device tree common
  *
@@ -979,7 +979,7 @@
 	};
 };
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/sensorhub/mtk/mt6989_shub/dts/sensorhub_mt6989_shub.gts10u.dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/sensorhub/mtk/mt6989_shub/dts/sensorhub_mt6989_shub.gts10u.dtsi */
 / {
 	fragment@model {
 		target-path = "/";
@@ -1023,7 +1023,7 @@
 	};
 };
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/battery/suwon/charger/sm5714/sm5714_charger.gts10u(wifi).dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/battery/suwon/charger/sm5714/sm5714_charger.gts10u(wifi).dtsi */
 &sm5714_charger {
 	sm5714,chg_float_voltage_down_en = <1>;
 	sm5714,chg_float_voltage_down_offset_mv = <20>;
@@ -1113,7 +1113,7 @@
 
 #define infracfg_ao_clk pericfg_ao_clk
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/ap/mtk/mt6989/ap_mtk_mt6989.gts10u.00.dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/ap/mtk/mt6989/ap_mtk_mt6989.gts10u.00.dtsi */
 #include "../../mediatek/k6989v1_64_titan_golddragon_24u/Board_00.dts"
 #include "../../mediatek/k6989v1_64_titan_golddragon_24u/gpio00_ultra.dtsi"
 
@@ -2331,7 +2331,7 @@
 	};
 };
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/sec_pm/sec_thermistor/dts/sec_thermistor_mtk.gts10u.dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/sec_pm/sec_thermistor/dts/sec_thermistor_mtk.gts10u.dtsi */
 &sec_ap_thermistor {
 	adc_array = <2005 2399 2859 3394 4025 4778 5653 6680 7844 9175
 				10686 12315 14090 15964 17918 19880 21798 23735 25329 26761
@@ -2398,7 +2398,7 @@
 };
 
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/battery/suwon/battery_auth/ds28e30/gts10u/sec_auth_ds28e30.dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/battery/suwon/battery_auth/ds28e30/gts10u/sec_auth_ds28e30.dtsi */
 #if 1
 &pio {
 		sec_auth_gpio_init: sec_auth_gpio_init {
@@ -3099,7 +3099,7 @@
 			};
 };
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/battery/suwon/battery_auth/sle956681/gts10u/sec_auth_sle956681.dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/battery/suwon/battery_auth/sle956681/gts10u/sec_auth_sle956681.dtsi */
 &sec_auth_sle956681 {
 	authon,1tau_value = <60>;
 	authon,3tau_value = <180>;
@@ -3174,7 +3174,7 @@
 	};
 };
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/input/sec_input_2024/touchscreen/goodix/berlin/dts/input-mtk-tsp-berlin.gts10u(wifi).dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/input/sec_input_2024/touchscreen/goodix/berlin/dts/input-mtk-tsp-berlin.gts10u(wifi).dtsi */
 
 &tsp_goodix {
 	sec,max_coords = <1848 2960>;
@@ -3269,7 +3269,7 @@
 	};
 };
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/input/sec_input_2024/wacom/wez01_tablet/dts/input-mtk-wacom.gts10u(wifi).dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/input/sec_input_2024/wacom/wez01_tablet/dts/input-mtk-wacom.gts10u(wifi).dtsi */
 &wacom {
 	sec,firmware_name = "wez01_gts10u.bin";
 	sec,max_coords = <19590 31377>;
@@ -3396,7 +3396,7 @@
 	};
 };
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/battery/suwon/charger/sm5440/sm5440_charger.gts10u(wifi).dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/battery/suwon/charger/sm5440/sm5440_charger.gts10u(wifi).dtsi */
 &sm5440_charger {
 	sm5440,freq = <450>;
 	sm5440,r_ttl = <500000>;
@@ -4167,7 +4167,7 @@
 	};
 };
 #endif
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/sensors/a96t396/dts/a96t396_hwparam.gts10u.dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/sensors/a96t396/dts/a96t396_hwparam.gts10u.dtsi */
 #if 1
 &grip_i2c_sda {
 	pins_cmd_dat {
@@ -4294,7 +4294,7 @@
 };
 
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/input/sec_input_2024/keyboard/stm32/dts/input-mtk-keyboard-stm32.gts10u(wifi).dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/input/sec_input_2024/keyboard/stm32/dts/input-mtk-keyboard-stm32.gts10u(wifi).dtsi */
 &keyboard_stm {
 	stm32,fw_name = "keyboard_stm/stm32_gts10family.bin";
 	stm32,fota_fw_path = "";
@@ -4351,7 +4351,7 @@
 };
 
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/battery/suwon/common/sec_direct_charger/dts/gts10u/sec_direct_charger.dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/battery/suwon/common/sec_direct_charger/dts/gts10u/sec_direct_charger.dtsi */
 
 &smd {
 	sec-direct-charger {
@@ -4898,7 +4898,7 @@
 	};
 };
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/battery/suwon/common/dts/gts10u/battery_common.dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/battery/suwon/common/dts/gts10u/battery_common.dtsi */
 #include <dt-bindings/battery/sec-battery.h>
 
 #define MAX_FV 4440

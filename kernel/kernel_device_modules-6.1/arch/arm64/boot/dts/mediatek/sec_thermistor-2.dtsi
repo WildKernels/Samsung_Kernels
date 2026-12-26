@@ -18,7 +18,7 @@
 	};
 };
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/sec_pm/sec_thermistor/dts/sec_thermistor_mtk.gts10u.dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/sec_pm/sec_thermistor/dts/sec_thermistor_mtk.gts10u.dtsi */
 &sec_ap_thermistor {
 	adc_array = <2005 2399 2859 3394 4025 4778 5653 6680 7844 9175
 				10686 12315 14090 15964 17918 19880 21798 23735 25329 26761

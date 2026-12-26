@@ -14,7 +14,7 @@
 };
 
 
-/* /home/dpi/qb5_8814/workspace/P4_1716/android/kernel/kmodule/battery/suwon/battery_auth/ds28e30/gts10u/sec_auth_ds28e30.dtsi */
+/* /home/dpi/qb5_8815/workspace/P4_1716/android/kernel/kmodule/battery/suwon/battery_auth/ds28e30/gts10u/sec_auth_ds28e30.dtsi */
 #if 1
 &pio {
 		sec_auth_gpio_init: sec_auth_gpio_init {
