@@ -1,0 +1,472 @@
+// SPDX-License-Identifier: (GPL-2.0 OR MIT)
+/*
+ * Copyright (C) 2022 MediaTek Inc.
+ */
+
+#include <dt-bindings/interrupt-controller/arm-gic.h>
+#include <dt-bindings/interrupt-controller/irq.h>
+#include <dt-bindings/phy/phy.h>
+#include <dt-bindings/pinctrl/mt6878-pinfunc.h>
+
+#if 0
+#include <dt-bindings/pinctrl/mt6897-pinfunc.h>
+#endif
+#include "mediatek/bat_setting/tb8775p1_64_titan_whitesnake_25b/battery_prop.dtsi"
+
+&chosen {
+bootargs_ext = "";
+};
+
+&clkbuf_ctrl {
+	compatible = "mediatek,mt8775-clkbuf";
+};
+
+&mt6685_clkbuf {
+	compatible = "mediatek,mt6685-tb-clkbuf";
+};
+
+&mtkheap_page_svp {
+	status = "ok";
+};
+
+&mtkheap_page_wfd {
+	status = "ok";
+};
+
+&mtkheap_region_svp {
+	status = "ok";
+};
+
+&mtkheap_region_wfd {
+	status = "ok";
+};
+
+&mtee_svp {
+	mtee: MTEE {
+		compatible = "mediatek,mtk_svp_on_mtee_support";
+	};
+
+	svp: SecureVideoPath {
+		compatible = "mediatek,mtk_sec_video_path_support";
+	};
+};
+
+&pdc {
+	pd-vbus-upper-bound = <9000000>;
+};
+
+&mt6363keys {
+	mediatek,long-press-mode = <2>;
+	pinctrl-names = "kpcol0_mode";
+	pinctrl-0 = <&kpcol0_pins_gpio_mode>;
+	home {
+		linux,keycodes = <114>;
+	};
+};
+
+&lk_charger {
+	/* ALPS07387291 Power off when rebooting at low voltage */
+	boot-battery-voltage = <3380000>;
+};
+
+&mt6375_chg {
+	cv = <4350>;
+	ieoc = <350>;
+	batteryid-gpio = <&pio 30 0>; /* BAT_ID */
+	ircmp-v-0 = <64>;
+	ircmp-r-0 = <33400>; /* for BAT_ID 0 */
+	ircmp-r-1 = <50100>; /* for BAT_ID 1 */
+	ircmp-v-1 = <96>;
+};
+
+&charger{
+	battery-cv = <4350000>;
+};
+
+&low_battery_throttling {
+	lvsys-thd-volt-l = <3100>;
+	lvsys-thd-volt-h = <3300>;
+};
+
+&gpio_keys {
+	volumedown {
+		label = "Volume_Up";
+		linux,code = <115>;
+		linux,input-type = <1>;
+		gpios = <&pio 50 1>;
+		wakeup-source;
+		debounce-interval = <15>;
+	};
+};
+
+/* KEY GPIO standardization start */
+&key_gpio_default {
+	pins-cmd1-dat {
+		pinmux = <PINMUX_GPIO50__FUNC_GPIO50>;
+		input-enable;
+		bias-pull-up;
+	};
+};
+/* KEY GPIO standardization end */
+
+&pio {
+	kpcol0_pins_gpio_mode: gpio-mode {
+		pins-cmd-dat {
+			pinmux = <PINMUX_GPIO54__FUNC_GPIO54>;
+			input-enable;
+			bias-pull-up;
+		};
+	};
+};
+
+&pbm {
+	status = "disabled";
+};
+
+&low_battery_throttling {
+	lvsys-thd-volt-l = <3100>;
+	lvsys-thd-volt-h = <3300>;
+};
+
+&connfem {
+/* Enable epa_elna node to support Wifi & BT ePA/eLNA FEM on customer load */
+
+	epa-elna {
+		parts = <&nofem &nofem>;
+			};
+};
+
+/* GPS GPIO standardization start */
+&pio {
+	gps_pins_default: gps-default {
+	};
+	gps_l1_lna_pins_ol: gps-l1-lna0 {
+		pins-cmd-dat {
+			pinmux = <PINMUX_GPIO33__FUNC_GPIO33>;
+			output-low;
+		};
+	};
+	gps_l1_lna_pins_dsp_ctrl: gps-l1-lna1 {
+		pins-cmd-dat {
+			pinmux = <PINMUX_GPIO33__FUNC_GPS_L1_ELNA_EN>;
+		};
+	};
+	gps_l1_lna_pins_oh: gps-l1-lna2 {
+		pins-cmd-dat {
+			pinmux = <PINMUX_GPIO33__FUNC_GPIO33>;
+			output-high;
+		};
+	};
+	gps_l5_lna_pins_ol: gps-l5-lna0 {
+		pins-cmd-dat {
+			pinmux = <PINMUX_GPIO144__FUNC_GPIO144>;
+			output-low;
+		};
+	};
+	gps_l5_lna_pins_dsp_ctrl: gps-l5-lna1 {
+		pins-cmd-dat {
+			pinmux = <PINMUX_GPIO144__FUNC_GPS_L5_ELNA_EN>;
+		};
+	};
+	gps_l5_lna_pins_oh: gps-l5-lna2 {
+		pins-cmd-dat {
+			pinmux = <PINMUX_GPIO144__FUNC_GPIO144>;
+			output-high;
+		};
+	};
+};
+&gps {
+	pinctrl-names = "default",
+		"gps_l1_lna_disable",
+		"gps_l1_lna_dsp_ctrl",
+		"gps_l1_lna_enable",
+		"gps_l5_lna_disable",
+		"gps_l5_lna_dsp_ctrl",
+		"gps_l5_lna_enable";
+	pinctrl-0 = <&gps_pins_default>;
+	pinctrl-1 = <&gps_l1_lna_pins_ol>;
+	pinctrl-2 = <&gps_l1_lna_pins_dsp_ctrl>;
+	pinctrl-3 = <&gps_l1_lna_pins_oh>;
+	pinctrl-4 = <&gps_l5_lna_pins_ol>;
+	pinctrl-5 = <&gps_l5_lna_pins_dsp_ctrl>;
+	pinctrl-6 = <&gps_l5_lna_pins_oh>;
+	status = "okay";
+};
+/* GPS GPIO standardization end */
+
+&i2c6 {
+	spk: speaker-amp@5c {
+		compatible = "richtek,rt5512";
+		#address-cells = <1>;
+		#size-cells = <0>;
+		#sound-dai-cells = <0>;
+		reg = <0x5c>;
+		status = "okay";
+		sound-name-prefix = "Left";
+	};
+};
+
+&sound {
+	mediatek,spk-i2s = <25 24>;
+	mediatek,speaker-codec {
+		sound-dai = <&spk>;
+	};
+};
+
+&accdet {
+	headset-mode-setting = <0x500 0x500 1 0x1f0
+				0x2000 0x800 0x2000 0x44
+				0x0 0x7
+				0xe 0x9 0x9 0xd 0xe>;
+	no-use-comparator = <1>;
+	/*min_3pole--max_3pole--min_4pole--max_4pole--vol_bias*/
+	headset-vol-threshold = <0 590 591 2000 2600>;
+	headset-key-mode = <1>;
+	/*0--MD_MAX--UP_MAX--DW_MAX*/
+	headset-three-key-threshold = <0 163 278 501>;
+	/*0--MD_MAX--VOICE_MAX--UP_MAX--DW_MAX*/
+	headset-four-key-threshold = <0 163 196 278 501>;
+
+	/* moisture HW mode config start. Enable moisture detection or not */
+	/* default use HW mode for moisture detection */
+	moisture-detect-enable = <1>;
+	/* enable eint detection mode, if moisture detection enable */
+	/* eint_detect_mode = moisture_detect_mode;otherwise, select */
+	/* eint_detect_mode = 4 as DEFAULT */
+	eint-detect-mode = <6>;
+	/* enable moisture detection mode, if moisture detection enable */
+	/* eint_detect_mode = moisture_detect_mode */
+	moisture-detect-mode = <6>;
+	/* select 0: 2.8V; 1: 2.4V; 2: 2V; 3: VTH=MVTH(VTH2) */
+	moisture-comp-vth = <1>;
+	/* vref2 voltage for different water impedance */
+	moisture-comp-vref2 = <0>;
+	/* moisture HW mode config end */
+	/* moisture SW mode config start, use external resister or not. */
+	/* DEFAULT NOT NEED */
+	moisture-use-ext-res = <0>;
+	/* moisture external resister ohm, SW mode by auxadc */
+	moisture-external-r = <2000000>;
+	/* moisture internal resister ohm, SW mode by auxadc */
+	moisture-internal-r = <47000>;
+	/* moisture of water resister ohm, SW mode by auxadc*/
+	moisture-water-r = <10000>;
+	/* moisture SW mode config end */
+};
+
+&mtkfb {
+	pinctrl-names = "lcd_bias_enp1_gpio", "lcd_bias_enp0_gpio",
+		"lcd_bias_enn1_gpio", "lcd_bias_enn0_gpio",
+		"lcm_rst_out1_gpio", "lcm_rst_out0_gpio";
+	pinctrl-0 = <&mtkfb_pins_lcd_bias_enp1>;
+	pinctrl-1 = <&mtkfb_pins_lcd_bias_enp0>;
+	pinctrl-2 = <&mtkfb_pins_lcd_bias_enn1>;
+	pinctrl-3 = <&mtkfb_pins_lcd_bias_enn0>;
+	pinctrl-4 = <&mtkfb_pins_lcm_rst_out1_gpio>;
+	pinctrl-5 = <&mtkfb_pins_lcm_rst_out0_gpio>;
+
+	status = "okay";
+};
+
+&pio {
+	mtkfb_pins_lcd_bias_enp1: lcd-bias-enp1-gpio {
+		pins-cmd-dat {
+			pinmux = <PINMUX_GPIO114__FUNC_GPIO114>;
+			slew-rate = <1>;
+			output-high;
+		};
+	};
+
+	mtkfb_pins_lcd_bias_enp0: lcd-bias-enp0-gpio {
+		pins-cmd-dat {
+			pinmux = <PINMUX_GPIO114__FUNC_GPIO114>;
+			slew-rate = <1>;
+			output-low;
+		};
+	};
+
+	mtkfb_pins_lcd_bias_enn1: lcd-bias-enn1-gpio {
+		pins-cmd-dat {
+			pinmux = <PINMUX_GPIO115__FUNC_GPIO115>;
+			slew-rate = <1>;
+			output-high;
+		};
+	};
+
+	mtkfb_pins_lcd_bias_enn0: lcd-bias-enn0-gpio {
+		pins-cmd-dat {
+			pinmux = <PINMUX_GPIO115__FUNC_GPIO115>;
+			slew-rate = <1>;
+			output-low;
+		};
+	};
+
+	mtkfb_pins_lcm_rst_out1_gpio: lcm-rst-out1-gpio {
+		pins-cmd-dat {
+			pinmux = <PINMUX_GPIO90__FUNC_GPIO90>;
+			slew-rate = <1>;
+			output-high;
+		};
+	};
+
+	mtkfb_pins_lcm_rst_out0_gpio: lcm-rst-out0-gpio {
+		pins-cmd-dat {
+			pinmux = <PINMUX_GPIO90__FUNC_GPIO90>;
+			slew-rate = <1>;
+			output-low;
+		};
+	};
+};
+
+&dsi0 {
+	status = "okay";
+	#address-cells = <1>;
+	#size-cells = <0>;
+	panel1@0 {
+		compatible = "samsung,mcd-panel-samsung-drv";
+		reg = <0>;
+		port {
+			panel_in1: endpoint {
+				remote-endpoint = <&dsi_out>;
+			};
+		};
+	};
+
+	ports {
+		port {
+			dsi_out: endpoint@0 {
+				remote-endpoint = <&panel_in1>;
+			};
+		};
+	};
+};
+
+&audio_sram {
+	reg = <0 0x11059000 0 0xc000>;
+	mode-size = <0xc000 0x11300>;
+};
+
+&audio_xhci_sram {
+	reg = <0 0x11065000 0 0x3900>;
+	mode-size = <0x3900>;
+	afe-reserved;
+};
+
+&mt6363_vbuck1 {
+	regulator-always-on;
+};
+
+&mt6363_vbuck2 {
+	regulator-always-on;
+};
+
+&mt6363_vsram_digrf {
+	regulator-always-on;
+};
+
+&mt6363_vcn15 {
+	regulator-always-on;
+};
+
+&scp {
+	/* id, mbox, send_size*/
+	send-table =
+	< 0 0  11>,/* IPI_OUT_AUDIO_VOW_1 */
+	<14 0  1>,/* IPI_OUT_DVFS_SET_FREQ_1 */
+	<15 0  2>,/* IPI_OUT_C_SLEEP_1 */
+	<16 0  1>,/* IPI_OUT_TEST_1 */
+	<18 0  2>,/* IPI_OUT_SCPCTL_1 */
+	<46 0  1>,/* IPI_OUT_SCP_PM_NOTIFY_1 */
+	//<24 0  6>,/* IPI_OUT_SCP_MPOOL_1 */
+	//<29 1 16>,/* IPI_OUT_SENSOR_CTRL */
+	//<31 1  7>,/* IPI_OUT_SENSOR_NOTIFY */
+	<11 1  34>,/* IPI_OUT_SCP_MPOOL_0 */
+	<17 2  6>,/* IPI_OUT_LOGGER_CTRL */
+	< 4 2  1>,/* IPI_OUT_DVFS_SET_FREQ_0 */
+	< 5 2  2>,/* IPI_OUT_C_SLEEP_0 */
+	< 6 2  1>,/* IPI_OUT_TEST_0 */
+	//<33 2  16>,/* IPI_OUT_SCP_CONNSYS */
+	< 3 3  4>,/* IPI_OUT_APCCCI_0 */
+	<37 3  1>,/* IPI_OUT_SCP_AOD */
+	<26 3  9>,/* IPI_OUT_AUDIO_ULTRA_SND_0 */
+	<35 3  2>,/* IPI_OUT_C_SCP_HWVOTER_DEBUG */
+	<39 3  4>,/* IPI_OUT_AOV_SCP */
+	<43 3  4>,/* IPI_OUT_NPU_SCP */
+	<45 3  1>;/* IPI_OUT_SCP_PM_NOTIFY_0 */
+
+	#recv-cells-mode = <1>;
+	/* mode 0 or no defined #recv-cells-mode => 4 elements : id, mbox,
+	 * recv_size, recv_opt
+	 */
+	/* mode 1 => 7 elements : id, mbox, recv_size, recv_opt, lock, buf_full_opt,
+	 * cb_ctx_opt
+	 */
+	recv-table =
+	< 1 0  2 0 0 0 0>,/* IPI_IN_AUDIO_VOW_ACK_1 */
+	< 2 0 26 0 0 0 0>,/* IPI_IN_AUDIO_VOW_1 */
+	<36 0  1 0 0 0 0>,/* IPI_IN_AUDIO_ACDDET_1 */
+	<15 0  1 1 0 0 0>,/* IPI_OUT_C_SLEEP_1 */
+	<22 0  1 0 0 0 0>,/* IPI_IN_SCP_READY_1 */
+	//<25 0 6 0 0 0 0>,/* IPI_IN_SCP_MPOOL_1 */
+	//<30 1  2 0 0 0 0>,/* IPI_IN_SENSOR_CTRL */
+	//<32 1  7 0 0 0 0>,/* IPI_IN_SENSOR_NOTIFY */
+	<12 1 30 0 0 0 0>,/* IPI_IN_SCP_MPOOL_0 */
+	<20 2 10 0 0 0 0>,/* IPI_IN_SCP_ERROR_INFO_1 */
+	<21 2  6 0 0 0 0>,/* IPI_IN_LOGGER_CTRL */
+	< 5 2  1 1 0 0 0>,/* IPI_OUT_C_SLEEP_0 */
+	< 8 2 10 0 0 0 0>,/* IPI_IN_SCP_ERROR_INFO_0 */
+	//<34 2 16 0 0 0 0>,/* IPI_IN_SCP_CONNSYS */
+	< 7 3  2 0 0 0 0>,/* IPI_IN_APCCCI_0 */
+	<38 3  1 0 0 0 0>,/* IPI_IN_SCP_AOD */
+	<28 3  5 0 0 0 0>,/* IPI_IN_AUDIO_ULTRA_SND_0 */
+	<27 3  2 0 0 0 0>,/* IPI_IN_AUDIO_ULTRA_SND_ACK_0 */
+	<35 3  4 1 0 0 0>,/* IPI_OUT_C_SCP_HWVOTER_DEBUG */
+	<40 3  4 0 0 0 0>,/* IPI_IN_SCP_AOV */
+	<44 3  4 0 0 0 0>;/* IPI_IN_SCP_NPU */
+
+	legacy-table =	<11>, /* out_id_0 IPI_OUT_SCP_MPOOL_0 */
+			<24>, /* out_id_1 IPI_OUT_SCP_MPOOL_1 */
+			<12>, /* in_id_0 IPI_IN_SCP_MPOOL_0 */
+			<12>, /* in_id_1 IPI_IN_SCP_MPOOL_0 */
+			<34>, /* out_size */
+			<30>; /* in_size */
+
+	/* feature, frequecy, coreid */
+	scp-feature-tbl =
+				< 0  40 0>,	/* vow */
+				< 1   0 0>,	/* sensor */
+				< 2  26 0>,	/* flp */
+				< 3 400 0>,	/* rtos */
+				< 4 200 0>,	/* speaker */
+				< 5   0 0>,	/* vcore */
+				< 6 135 0>,	/* barge in */
+				< 7  10 0>,	/* vow dump */
+				< 8  80 0>,	/* vow vendor M */
+				< 9  43 0>,	/* vow vendor A */
+				<10  22 0>,	/* vow vendor G */
+				<11  20 0>,	/* vow dual mic */
+				<12 100 0>,	/* vow dual mic barge in */
+				<13 200 0>;	/* ultrasound */
+};
+
+&rt5133_gpio1 {
+	status = "disabled";
+};
+
+&rt5133_gpio2 {
+	status = "disabled";
+};
+
+&rt5133_gpio3 {
+	status = "disabled";
+};
+
+&rt5133 {
+	status = "disabled";
+};
+
+//#include "mediatek/tb8775p1_64_titan_whitesnake_25b/gpio00.dtsi"
+//#include "mediatek/tb8775p1_64_titan_whitesnake_25b/cust_mt6878_touch_jadard_1200x1920.dtsi"
+//#include "mediatek/tb8775p1_64_titan_whitesnake_25b/cust_mt6878_camera_v4l2.dtsi"
+#include "mediatek/cust_k6878_connfem.dtsi"
+/*End of this file, DO NOT ADD ANYTHING HERE*/

@@ -1,0 +1,35 @@
+// SPDX-License-Identifier: (GPL-2.0 OR MIT)
+/*
+ * Copyright (C) 2020 MediaTek Inc.
+ */
+
+/* TOUCH start */
+
+&spi1 {
+	status = "okay";
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	novatek@0 {
+		compatible = "novatek,NVT-ts-spi";
+		reg = <0>; //Same as CS ID
+		status = "ok";
+
+		spi-max-frequency = <9600000>;	//4800000,9600000,15000000,19200000
+		novatek,irq-gpio = <&pio 5 0x2001>;
+		novatek,reset-gpio = <&pio 4 0x0>;
+
+		//novatek,firmware-name = "NT36523N_CSOT_1095_SEC_A11_PID726F_V00_20250606_TP.bin";
+
+		//novatek,pen-support;
+
+		novatek,swrst-n8-addr = <0x03f0fe>;
+		//novatek,spi-rd-fast-addr = <0x03F310>;
+
+		/* MP */
+		//novatek,mp-support-dt;
+	};
+};
+
+/* TOUCH end */
+

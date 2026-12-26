@@ -1,0 +1,9 @@
+name: "Mali Bifrost GPU Kernel Driver"
+third_party {
+  url {
+    type: HOMEPAGE
+    value: "https://developer.arm.com/graphics/mali-drivers/kernel"
+  }
+  version: "r39p0-01eac0"
+}
+
